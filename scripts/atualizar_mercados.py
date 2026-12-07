@@ -82,7 +82,11 @@ try:
             points.append({"data":row["observation_date"],"valor":float(v)})
     save("treasury10",points[-30:],"% a.a.","FRED / US Treasury",3)
 except Exception as exc:
-    print("Falha treasury10",str(exc),"- dado anterior preservado")
+    print("FRED indisponível",str(exc),"- tentando rendimento US10Y")
+    try:
+        save("treasury10", yahoo("^TNX"), "% a.a.", "Yahoo Finance / US10Y", 3)
+    except Exception as second:
+        print("Falha treasury10",str(second),"- dado anterior preservado")
 
 state["consultado_em"]=now.isoformat(timespec="minutes")
 DEST.parent.mkdir(parents=True,exist_ok=True)
