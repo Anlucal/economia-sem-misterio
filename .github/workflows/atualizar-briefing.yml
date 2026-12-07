@@ -1,5 +1,9 @@
 name: Atualizar noticias do briefing
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/atualizar-briefing.yml'
   schedule:
     - cron: '10 11 * * 1-5'
   workflow_dispatch:
