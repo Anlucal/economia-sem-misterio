@@ -18,7 +18,7 @@ jobs:
           python-version: '3.12'
       - name: Consultar fontes e montar resumo de manchetes
         run: python scripts/atualizar_briefing.py
-      - name: Gerar análise econômica com IA (se configurada)
+      - name: Consultar indicadores oficiais\n        run: python scripts/atualizar_indicadores.py\n      - name: Gerar análise econômica com IA (se configurada)
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python scripts/gerar_analise.py
@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "economia-sem-misterio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/briefing-auto.json
+          git add data/briefing-auto.json data/indicadores-auto.json
           if [ -f data/analise-auto.json ]; then git add data/analise-auto.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Atualizar manchetes do briefing"
