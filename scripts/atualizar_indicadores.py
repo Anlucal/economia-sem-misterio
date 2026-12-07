@@ -24,7 +24,15 @@ series = {
 for key, (code, label, unit, source) in series.items():
     try:
         url = f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados/ultimos/30?formato=json"
-        rows = get(url)
+        try:
+            rows = get(url)
+        except Exception:
+            # Alternativa com datas explícitas, caso /ultimos seja recusado.
+            start = (now - dt.timedelta(days=45)).strftime("%d/%m/%Y")
+            end = now.strftime("%d/%m/%Y")
+            from urllib.parse import urlencode
+            base = f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados"
+            rows = get(base + "?" + urlencode({"formato": "json", "dataInicial": start, "dataFinal": end}))
         if not rows: raise ValueError("série vazia")
         valid = [x for x in rows if x.get("valor") not in ("", None)]
         row = valid[-1]
