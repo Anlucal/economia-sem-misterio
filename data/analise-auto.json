@@ -1,16 +1,16 @@
 {
-  "titulo": "Mercado financeiro eleva projeções de inflação e mantém Selic em patamar alto para 2026-2028",
-  "resumo_executivo": "Com base nas manchetes coletadas, o mercado financeiro no Brasil revisou para cima as projeções de inflação para os anos de 2026, 2027 e 2028. O Copom deve manter a taxa Selic em 13,75% na última reunião de 2026, refletindo preocupação com a inflação elevada. O Boletim Focus também sinaliza aumento da inflação para 2026 e corte na projeção do PIB para 2027. No âmbito global, economistas preveem altas consecutivas de juros nos EUA, e o Banco do Japão planeja subir juros com cautela. A análise foi feita exclusivamente a partir das manchetes, sem acesso aos textos completos.",
-  "mundo": "Economistas esperam que o Federal Reserve eleve os juros duas vezes consecutivas, aumentando incertezas no mercado global. O Banco do Japão também pretende aumentar os juros em dezembro, porém com cautela quanto a uma sequência de elevações. O mercado acompanha essas decisões diante de expectativa por pacotes fiscais e seus impactos, refletidos até no preço do ouro, que apresentou estabilidade aguardando a decisão do Fed.",
-  "brasil": "No Brasil, as projeções de inflação foram elevadas para os próximos anos, enquanto o crescimento econômico (PIB) para 2027 foi revisado para baixo. O Copom deve manter a taxa Selic em 13,75%, valor considerado elevado, em sua última reunião de 2026. A preocupação do mercado financeiro com a inflação e o desempenho da economia brasileira tem aumentado, gerando alertas sobre possíveis deteriorações.",
-  "impacto_pessoal": "A manutenção da Selic em patamar elevado e as projeções de inflação mais altas indicam que o custo do crédito e os preços ao consumidor podem continuar pressionados. Isso pode afetar o poder de compra das famílias e o custo de financiamento para consumidores e empresas, embora detalhes sobre impactos específicos não estejam disponíveis apenas pelas manchetes.",
+  "titulo": "Mercado antecipa manutenção da Selic em 13,75% com projeções de inflação elevadas para os próximos anos",
+  "resumo_executivo": "Análise baseada em manchetes recentes indica que o mercado financeiro brasileiro aumentou as projeções para a inflação de 2026 a 2028. A expectativa majoritária é de que o Copom mantenha a taxa Selic em 13,75% na última reunião de 2026, alinhada às estimativas do boletim Focus. Há também menções à deterioração da economia brasileira devido à alta da inflação. No âmbito internacional, economistas preveem possíveis novas altas nos juros pelo Fed e aumento cauteloso no Japão, enquanto o mercado acompanha decisões importantes para o cenário global de juros.",
+  "mundo": "Nos Estados Unidos, o mercado vê grande probabilidade de duas altas consecutivas na taxa de juros pelo Federal Reserve em dezembro, refletindo preocupações com o controle da inflação. No Japão, o Banco Central deve elevar juros, porém com cautela quanto a aumentos consecutivos. Esses movimentos indicam um contexto de política monetária global mais rigorosa, que impacta mercados e commodities como o ouro, que opera próximo da estabilidade diante das expectativas para as decisões.",
+  "brasil": "No Brasil, as projeções de inflação para 2026, 2027 e 2028 foram elevadas pelo mercado financeiro, enquanto o boletim Focus também indica aumento da inflação e redução das estimativas para o PIB em 2027. A taxa Selic deve ser mantida em 13,75% na última reunião do ano, segundo consenso entre analistas. Há relatos de preocupações com a deterioração econômica brasileira em decorrência do aumento da inflação. Ademais, aguarda-se a decisão do governo sobre um pacote fiscal de até R$ 80 bilhões, que juntamente com as decisões sobre juros, mantém o mercado em alerta.",
+  "impacto_pessoal": "O cenário de inflação elevada e manutenção dos juros altos aponta para custos maiores no crédito e menor poder de compra no curto prazo para a população. A cautela dos bancos centrais globais tende a influenciar o ambiente econômico nacional, podendo afetar investimentos e financiamento. O mercado está atento às decisões do Copom e ao pacote fiscal anunciado, que poderão alterar perspectivas de atividade econômica e inflação no país. Consumidores e investidores devem acompanhar essas novidades para entender possíveis alterações no orçamento e no mercado financeiro.",
   "pontos_atencao": [
-    "Projeções de inflação para 2026-2028 foram elevadas pelo mercado brasileiro",
-    "Copom deve manter Selic em 13,75% na última reunião de 2026",
-    "Boletim Focus indica inflação maior para 2026 e revisão para baixo do PIB em 2027",
-    "Economistas preveem duas altas consecutivas de juros pelo Fed nos EUA"
+    "Projeções elevadas de inflação para 2026 a 2028 no Brasil",
+    "Possível manutenção da Selic em 13,75% pelo Copom em dezembro de 2026",
+    "Expectativa de duas altas consecutivas nos juros pelo Fed nos EUA",
+    "Decisão do Banco Central do Japão sobre aumento cauteloso dos juros"
   ],
-  "atualizado_em": "2026-12-07T18:40-03:00",
+  "atualizado_em": "2026-12-07T18:41-03:00",
   "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
