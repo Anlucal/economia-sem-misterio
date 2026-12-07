@@ -1,18 +1,25 @@
 {
-  "titulo": "Copom deve manter juros em 13,75% ao passo que inflação preocupa mercado brasileiro; Fed e BC do Japão indicam alta de juros",
-  "resumo_executivo": "O Copom deve manter a taxa Selic em 13,75% na última reunião de 2026, segundo previsões do mercado. Contudo, as projeções de inflação para o ano subiram, aumentando as preocupações com a deterioração da economia brasileira. Internacionalmente, o Federal Reserve dos EUA sinaliza possibilidade de duas altas consecutivas nos juros, enquanto o Banco Central do Japão planeja elevar os juros, mas adota postura cautelosa. O mercado monitora também pacote fiscal expressivo no Brasil e decisões monetárias globais.",
-  "mundo": "Economistas esperam que o Federal Reserve dos EUA eleve a taxa de juros em duas ocasiões consecutivas, refletindo preocupação com inflação e estímulos econômicos. O Banco Central do Japão deve aumentar os juros em dezembro, porém com cautela, evitando aumentos consecutivos imediatos. O ouro apresenta estabilidade diante das expectativas para o Fed. O cenário mundial permanece atento às decisões de política monetária, que afetam mercados globais e fluxos de capitais.",
-  "brasil": "No Brasil, o foco está na decisão do Copom, que deve manter a Selic em 13,75% na última reunião do ano. Entretanto, o Boletim Focus destaca elevação nas projeções de inflação para 2026 e reduz a expectativa de crescimento do PIB para 2027. A disparada da inflação traz inquietação para o mercado financeiro e para a economia, que enfrenta risco de deterioração. Além disso, o mercado acompanha um pacote fiscal com potencial de até R$ 80 bilhões, que pode influenciar expectativas econômicas.",
-  "impacto_pessoal": "Para os cidadãos, a manutenção da Selic alta e a elevação da inflação podem resultar em crédito mais caro, aumento no custo de vida e menor poder de compra. Empresas e investidores enfrentam ambiente de maior cautela devido às incertezas econômicas tanto no Brasil quanto no cenário internacional. O acompanhamento das decisões dos bancos centrais é importante para entender possíveis mudanças no custo do dinheiro e impacto nos preços do dia a dia.",
+  "titulo": "Mercado financeiro eleva projeções de inflação e mantém Selic em patamar alto para 2026-2028",
+  "resumo_executivo": "Com base nas manchetes coletadas, o mercado financeiro no Brasil revisou para cima as projeções de inflação para os anos de 2026, 2027 e 2028. O Copom deve manter a taxa Selic em 13,75% na última reunião de 2026, refletindo preocupação com a inflação elevada. O Boletim Focus também sinaliza aumento da inflação para 2026 e corte na projeção do PIB para 2027. No âmbito global, economistas preveem altas consecutivas de juros nos EUA, e o Banco do Japão planeja subir juros com cautela. A análise foi feita exclusivamente a partir das manchetes, sem acesso aos textos completos.",
+  "mundo": "Economistas esperam que o Federal Reserve eleve os juros duas vezes consecutivas, aumentando incertezas no mercado global. O Banco do Japão também pretende aumentar os juros em dezembro, porém com cautela quanto a uma sequência de elevações. O mercado acompanha essas decisões diante de expectativa por pacotes fiscais e seus impactos, refletidos até no preço do ouro, que apresentou estabilidade aguardando a decisão do Fed.",
+  "brasil": "No Brasil, as projeções de inflação foram elevadas para os próximos anos, enquanto o crescimento econômico (PIB) para 2027 foi revisado para baixo. O Copom deve manter a taxa Selic em 13,75%, valor considerado elevado, em sua última reunião de 2026. A preocupação do mercado financeiro com a inflação e o desempenho da economia brasileira tem aumentado, gerando alertas sobre possíveis deteriorações.",
+  "impacto_pessoal": "A manutenção da Selic em patamar elevado e as projeções de inflação mais altas indicam que o custo do crédito e os preços ao consumidor podem continuar pressionados. Isso pode afetar o poder de compra das famílias e o custo de financiamento para consumidores e empresas, embora detalhes sobre impactos específicos não estejam disponíveis apenas pelas manchetes.",
   "pontos_atencao": [
-    "Copom deve manter Selic em 13,75%, mas inflação prevista para 2026 sobe",
-    "Projeção do PIB brasileiro para 2027 foi revisada para baixo pelo Boletim Focus",
-    "Fed pode realizar duas altas de juros consecutivas em breve",
-    "BC do Japão prepara aumento de juros em dezembro, porém de forma cautelosa"
+    "Projeções de inflação para 2026-2028 foram elevadas pelo mercado brasileiro",
+    "Copom deve manter Selic em 13,75% na última reunião de 2026",
+    "Boletim Focus indica inflação maior para 2026 e revisão para baixo do PIB em 2027",
+    "Economistas preveem duas altas consecutivas de juros pelo Fed nos EUA"
   ],
-  "atualizado_em": "2026-12-07T18:21-03:00",
+  "atualizado_em": "2026-12-07T18:40-03:00",
   "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
+    {
+      "area": "Brasil",
+      "titulo": "Mercado financeiro eleva projeções de inflação para 2026, 2027 e 2028 - UOL Economia",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmZyR0h2QU5HQy1CZ0Rra0xLYlFKZFFEM0N6ZEtDbVI5RXZ6aDRhc3gzVDN2RnRnWF9uTUo1cm5OM3cwbXRlQkNHY0lnbVMtVFpUeXlObTFrMkQza1FXbUp6S011blVyT2VkWEZpMEh2eFRHaVE4eURidzlwQTg3bGFiOXJtZzU5elVlNjdVUjB4NXpo?oc=5",
+      "publicado": "Mon, 07 Dec 2026 11:42:27 GMT"
+    },
     {
       "area": "Brasil",
       "titulo": "Copom deve manter Selic em 13,75% na última reunião de 2026 - Investidor10",
@@ -26,13 +33,6 @@
       "fonte": "ISTOÉ DINHEIRO",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDE1Wnc1VEdZQ0tmUGxtbm1KTUhiNnUwdUNGR2V4UmxvSHlISThELUxoT3dKck1iOXZkaUF0UWVPZkdVRW4zSTB6TkU2NU1XeXQ1TVpLSDg2NVlMMThWVlhhUlJPaTJ5bXBUdXJzVnJsZXZrVkpUeU85TGMwemQxamgtSnQ?oc=5",
       "publicado": "Mon, 07 Dec 2026 11:47:14 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Boletim Focus eleva projeções de inflação e mantém Selic em 13,75% - ADVFN",
-      "fonte": "ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLU1xYkRMcWVSN214SWJvTjgtRDVxQ3JXdHo1bHlDMEE0U0xjclAtLUFrempubmF4eTdYOGVnRkhlSjdEcUtqb0ZmSUlJMEJCU1hranh1M0E0aDBkRTJlZVdfUTJMWWl0YWYtMFVIdUtselVBVlgtOW5WZTZHX2F1VW9mSmEycE1FaE5hU0dTQkF6anNGcmhOTFMtRkdILUtPU3B3?oc=5",
-      "publicado": "Mon, 07 Dec 2026 12:43:00 GMT"
     },
     {
       "area": "Brasil",

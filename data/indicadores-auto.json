@@ -1,0 +1,63 @@
+{
+  "indicadores": {
+    "ipca": {
+      "nome": "IPCA mensal",
+      "valor": 0.14,
+      "unidade": "%",
+      "referencia": "10/2026",
+      "fonte": "IBGE / SIDRA",
+      "url_fonte": "https://sidra.ibge.gov.br/tabela/1737",
+      "historico": [
+        {
+          "data": "202511",
+          "valor": 0.18
+        },
+        {
+          "data": "202512",
+          "valor": 0.33
+        },
+        {
+          "data": "202601",
+          "valor": 0.33
+        },
+        {
+          "data": "202602",
+          "valor": 0.7
+        },
+        {
+          "data": "202603",
+          "valor": 0.88
+        },
+        {
+          "data": "202604",
+          "valor": 0.67
+        },
+        {
+          "data": "202605",
+          "valor": 0.58
+        },
+        {
+          "data": "202606",
+          "valor": 0.16
+        },
+        {
+          "data": "202607",
+          "valor": 0.07
+        },
+        {
+          "data": "202608",
+          "valor": -0.32
+        },
+        {
+          "data": "202609",
+          "valor": 0.82
+        },
+        {
+          "data": "202610",
+          "valor": 0.14
+        }
+      ]
+    }
+  },
+  "consultado_em": "2026-12-07T18:40-03:00"
+}
