@@ -18,7 +18,9 @@ jobs:
           python-version: '3.12'
       - name: Consultar fontes e montar resumo de manchetes
         run: python scripts/atualizar_briefing.py
-      - name: Consultar indicadores oficiais\n        run: python scripts/atualizar_indicadores.py\n      - name: Gerar análise econômica com IA (se configurada)
+      - name: Consultar indicadores oficiais
+        run: python scripts/atualizar_indicadores.py
+      - name: Gerar análise econômica com IA (se configurada)
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python scripts/gerar_analise.py
