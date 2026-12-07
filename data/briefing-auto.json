@@ -1,7 +1,14 @@
 {
-  "atualizado_em": "2026-12-07T18:41-03:00",
+  "atualizado_em": "2026-12-07T20:08-03:00",
   "tipo": "manchetes",
   "noticias": [
+    {
+      "area": "Brasil",
+      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
+      "fonte": "Nord Investimentos",
+      "publicado": "Mon, 07 Dec 2026 22:16:01 GMT"
+    },
     {
       "area": "Brasil",
       "titulo": "Mercado financeiro eleva projeções de inflação para 2026, 2027 e 2028 - UOL Economia",
@@ -31,18 +38,18 @@
       "publicado": "Mon, 07 Dec 2026 11:55:00 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Inflação dispara e mercado se preocupa com deteriorização da economia brasileira - MundoBA",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMXFkQnFCdy1UNVNXUGF3aDB4VVpWWkZIY2FVRTZCRTc4UVBTMkxTT3dJeUVPd0F4QW9OOUJwRzhFM0ljZXRlNkZxM2U1VFN1cVN3ZjA5YUE4X1JrLWRkN196YzdNakxWb1dFMkZGM3FDdnRoZzRVNEZyeXVXM2owdWdDajlSRFhUam5jRVVxc3Jteld2OHdMUW5sUE0yRVJJWU0yWnllcHg4eTNSTVdldWpnZw?oc=5",
-      "fonte": "MundoBA",
-      "publicado": "Mon, 07 Dec 2026 19:20:00 GMT"
-    },
-    {
       "area": "Mundo",
       "titulo": "Economistas preveem duas altas consecutivas de juros pelo Fed - Folha de S.Paulo",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTWQ0S09oMzd4MG54bFpOYWR4dlhwb3VJY29BR2o1SEYydVlWQnRxb2ZQeEQwUDltdmNjRkpEU1hnd1E4ZHBKanpmVnQ2UFdEYUR3NlV5NGEtYndIbG5MeDJVQWw4MWxCMFVCb1h4UVBKSzQxdWZRUkphX2pSNjlwSUdLUDM0ekVkdXdWUHVCZnhuQ3NaeGlybTRCbTliay1TN191d2VCM1lsazZyZ08xSWNEbw?oc=5",
       "fonte": "Folha de S.Paulo",
       "publicado": "Mon, 07 Dec 2026 14:30:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeUtWb1lDbU9DZWNaWlNMTDc0QXdoWTBlYVpqeDVYT2hIYnBSVjdsVndpUW5zbGdTazFZQUg5ZC11V09EdkpFSE5QUDVjUWtDa1pES05ReDJrV2NfbG9Ic2Q4cXZ2LXhONGlQN1oya1kteERhYUFTa2haeDJzbmVxNmZuSDRYZ2I0QUFtb1ZhNVMzWUZneXBEcE80b2YxTU5DQXRFRGpfSXV0NVhCdmhFVElfbWNEOWdxMGFFQzRNU0oxZTVTeG1mQ3VqM3phX3dSMzQydWFNclItWDFMS25UVV9R?oc=5",
+      "fonte": "Times Brasil | CNBC",
+      "publicado": "Mon, 07 Dec 2026 22:19:00 GMT"
     },
     {
       "area": "Mundo",
@@ -64,13 +71,6 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzhJTk5XMGQ0czFjSWM3WTB1cjJpLXpybGprRnI1VWVzNUZfUkZ5M0pBNVYyQ1gtbUlLc25keTM1Qm1HWVdoWF9NWkNJdHZpY0F6WjVJa3lld2xabmRCM2tWMno2T3V2MFE0amFqZ2QyWnVxUXpSa1Vua1MzMlBJdlhkdkhBczlUbmEyRFBRbGpzTTB0UzNYSXlhc01Ldi1mQ3NMTkVVUTl2ZXBXY05vQTQ4emkyX2VPSUsyeHUwTW8xc1F0SjNCWHplNmRibVB6b3hUVXRPSXVzSEZSSExGcVRucw?oc=5",
       "fonte": "radiocidadesc.com.br",
       "publicado": "Mon, 07 Dec 2026 13:45:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Fed juros dezembro: mercado vê 93% de chance de alta na Super Quarta - TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc0tGdW5pbjRJNlhvbXgxcXJBdGJxYVI0RHpfN093V1RCMlJlRGRuOWpVUlQzeUp0YjAzOWVianlrS1JSR2o3OTNYUzNXNUJmZG9uem0xcnNvNVdIYVNFZURSQnFmMkdKSHFZYmRGbE1hb2l1bVlXYjhXd3BpZmNvamlQdlhBZUtxM2NwdTF3RUJFdER0OE9GTlBQYVM5Y2Zsdm1IMEEtV1Y3aE9mc1FoUnlLT1VPWUU?oc=5",
-      "fonte": "TV Sim Brasil",
-      "publicado": "Mon, 07 Dec 2026 09:47:50 GMT"
     }
   ]
 }
