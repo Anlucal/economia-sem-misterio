@@ -28,8 +28,13 @@ titulo, resumo_executivo, mundo, brasil, impacto_pessoal, pontos_atencao (array 
 Escreva em português claro, sem Markdown e sem recomendações financeiras individuais.
 Você só recebeu títulos e metadados de notícias, NÃO os artigos integrais.
 Não invente cotações, percentuais, resultados, datas de decisões ou fatos não contidos
-explicitamente nos títulos. Diferencie acontecimentos confirmados de expectativas e
-incertezas. Quando títulos não permitirem conclusões, diga que faltam dados.
+explicitamente nos títulos. Trate toda previsão, expectativa, possibilidade ou opinião
+como atribuição à fonte, nunca como decisão oficial ou fato consumado. Não extrapole
+uma manchete para afirmar tendência de inflação, juros ou crescimento; não use palavras
+como "disparada", "crise", "alta confirmada" sem dado verificável. Se fontes divergirem,
+registre a divergência sem escolher uma versão. Não transforme previsão de juros do Fed
+em decisão confirmada. Quando títulos não permitirem conclusões, diga que faltam dados.
+Deixe explícito no resumo que a análise é baseada em manchetes, sem checagem independente.
 Cada campo de texto tem no máximo 650 caracteres. Não inclua links nos textos."""
 payload = {"model": os.environ.get("OPENAI_MODEL", "gpt-4.1-mini"),
            "instructions": instructions,
