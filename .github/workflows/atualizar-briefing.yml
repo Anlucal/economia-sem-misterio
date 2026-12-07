@@ -40,5 +40,11 @@ jobs:
           if [ -f data/analise-auto.json ]; then git add data/analise-auto.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Atualizar manchetes do briefing"
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then break; fi
+              if [ "$attempt" = 3 ]; then exit 1; fi
+              sleep 3
+            done
           fi
