@@ -1,7 +1,28 @@
 {
-  "atualizado_em": "2026-12-07T20:08-03:00",
+  "atualizado_em": "2026-12-08T08:48-03:00",
   "tipo": "manchetes",
   "noticias": [
+    {
+      "area": "Brasil",
+      "titulo": "Copom abre reunião nesta terça sob expectativa de manter Selic em 13,75% - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjhWX0pBRDM1WWN1SFBpMGRWTW1Bdy1IZXRjMGNpSnBZRzhOQllFQ3Y4c0ZJakZHV1FZTmpQRjdWVmVrNW1kUTZLQzZCMlFfRElldVlISHBHaVdnSkd3bzVIVVJta1NnbHBSU1d4Ulpwbno2TkJtak81dC1xemNGS3ZMZGRhdHN0bnd0X2ZfbTR2UQ?oc=5",
+      "fonte": "UOL Economia",
+      "publicado": "Tue, 08 Dec 2026 08:30:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom? - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5",
+      "fonte": "InfoMoney",
+      "publicado": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Super Quarta: Copom e Fed decidem juros pela última vez em 2026; veja o que esperar - tmc.com.br",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52Q0RuSVZqelVSNFY2cUJaRUp3YjFfVnQ3M0Z2MTF6ZmE5Z3FFdGdpUkFYNExHWTE0TU96cW1rdC1zNEN6T0dqVHp0RXI1MVBGTkVZcWMwbVV1WkN1cHprQWtIOVN0Q0gzeEozZzBzRWFuU2Mt?oc=5",
+      "fonte": "tmc.com.br",
+      "publicado": "Tue, 08 Dec 2026 09:49:09 GMT"
+    },
     {
       "area": "Brasil",
       "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
@@ -11,31 +32,10 @@
     },
     {
       "area": "Brasil",
-      "titulo": "Mercado financeiro eleva projeções de inflação para 2026, 2027 e 2028 - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmZyR0h2QU5HQy1CZ0Rra0xLYlFKZFFEM0N6ZEtDbVI5RXZ6aDRhc3gzVDN2RnRnWF9uTUo1cm5OM3cwbXRlQkNHY0lnbVMtVFpUeXlObTFrMkQza1FXbUp6S011blVyT2VkWEZpMEh2eFRHaVE4eURidzlwQTg3bGFiOXJtZzU5elVlNjdVUjB4NXpo?oc=5",
-      "fonte": "UOL Economia",
-      "publicado": "Mon, 07 Dec 2026 11:42:27 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Copom deve manter Selic em 13,75% na última reunião de 2026 - Investidor10",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOEdaNnlDSEFMOFdSM3VWQXpwR1NYbmZaR3FwWUJpZjBlSm1zNFV5cklreExsZUpKSGFHdmRjMXpMWW9Ga1AyZ2Qtdk1QSlJwT0N3QTRtVnowVmJPdEpvWWgtUkZJRUp2VHZXMGZrdW5nMmI1MkRzektUbTVGV1Y5eFN6RHRHM1o4VFBCZ1p0NUZtNEROdVFJQzdXQzFOX2pOTUhaUDl2bm9IRWvSAasBQVVfeXFMTThHWjZ5Q0hBTDhXUjN1VkF6cEdTWG5mWkdxcFlCaWYwZUptczRVeXJJa3hMbGVKSkhhR3ZkYzF6TFlvRmtQMmdkLXZNUEpScE9Dd0E0bVZ6MFZiT3RKb1loLVJGSUVKdlR2VzBma3VuZzJiNTJEc3pLVG01RldWOXhTekR0RzNaOFRQQmdadDVGbTRETnVRSUM3V0MxTl9qTk1IWlA5dm5vSEVr?oc=5",
-      "fonte": "Investidor10",
-      "publicado": "Mon, 07 Dec 2026 09:06:07 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Focus: Selic prevista em 13,75% e inflação de 2026 sobe - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDE1Wnc1VEdZQ0tmUGxtbm1KTUhiNnUwdUNGR2V4UmxvSHlISThELUxoT3dKck1iOXZkaUF0UWVPZkdVRW4zSTB6TkU2NU1XeXQ1TVpLSDg2NVlMMThWVlhhUlJPaTJ5bXBUdXJzVnJsZXZrVkpUeU85TGMwemQxamgtSnQ?oc=5",
-      "fonte": "ISTOÉ DINHEIRO",
-      "publicado": "Mon, 07 Dec 2026 11:47:14 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Boletim Focus eleva inflação e corta PIB de 2027 antes do Copom - TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORFlGSzVXM05ZZmwxeHBvbHh0cHhtb19wVlFjV1cycWNWOWp2RnM4NFIyMUYxX2JYVUZKeFJlY1ZVb2lsdUxBczFSSWtkT01PVGNLYzRzMTlzLWx1eHdyVWR2djBJRHd0djlvelNudUEtaS1oNUFNUHpxVktrYUFaWTV1Z3plY1NESGo2SnpWT2YwY0l2V1RTRzBwdUNlV0g3ZXlJbXdiQi12MlZhYmNSYndxSXVJNFZK?oc=5",
-      "fonte": "TV Sim Brasil",
-      "publicado": "Mon, 07 Dec 2026 11:55:00 GMT"
+      "titulo": "Copom deve manter Selic em 13,75% e encerrar 2026 sem sinalizar novos cortes - Exame",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVERUU1plazI4Z210M3VnbVhrQ2FrQnlMcF95ZzRYUGNtUlkyc3RieTNlbHRMWEE5bWgyamxLYmxERkN0YTlyeHFRVDZxZ20yNEVTYnRmX043SFU2MDBPeTVuc2ZYbDU1MU1IeTBLZnVhSG5hUldISGxwdi1jQlBmdWgwUk5pZVRHanRfU08yLURzaE9YTUFLRmNIb1ZsRnVEUndwdA?oc=5",
+      "fonte": "Exame",
+      "publicado": "Tue, 08 Dec 2026 09:02:11 GMT"
     },
     {
       "area": "Mundo",
@@ -67,10 +67,10 @@
     },
     {
       "area": "Mundo",
-      "titulo": "Pacote fiscal de até R$ 80 bilhões e decisões sobre juros colocam mercado financeiro em alerta nesta semana - radiocidadesc.com.br",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzhJTk5XMGQ0czFjSWM3WTB1cjJpLXpybGprRnI1VWVzNUZfUkZ5M0pBNVYyQ1gtbUlLc25keTM1Qm1HWVdoWF9NWkNJdHZpY0F6WjVJa3lld2xabmRCM2tWMno2T3V2MFE0amFqZ2QyWnVxUXpSa1Vua1MzMlBJdlhkdkhBczlUbmEyRFBRbGpzTTB0UzNYSXlhc01Ldi1mQ3NMTkVVUTl2ZXBXY05vQTQ4emkyX2VPSUsyeHUwTW8xc1F0SjNCWHplNmRibVB6b3hUVXRPSXVzSEZSSExGcVRucw?oc=5",
-      "fonte": "radiocidadesc.com.br",
-      "publicado": "Mon, 07 Dec 2026 13:45:00 GMT"
+      "titulo": "Dólar hoje: cotação recua para R$ 5,70 com pacote fiscal no radar - Jornal da Orla",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXZ3Qk8xYl9sdldsOWhvNHRxY29OV2dLcFhOSGF0WWNrakZIMEtEY2R2YWYyUmM3UEN1V1l0MWJoVHM0VDRybjVlLU5wbDA3blVkYkFlTlBZMHREWks5dmVqM25rTmhEQ2RxTUNuOVRqc1hwS0NLQXJRTGVual9Lc2VqOEo?oc=5",
+      "fonte": "Jornal da Orla",
+      "publicado": "Mon, 07 Dec 2026 15:42:00 GMT"
     }
   ]
 }

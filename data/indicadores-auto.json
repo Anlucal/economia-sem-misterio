@@ -261,10 +261,6 @@
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
         {
-          "data": "23/10/2026",
-          "valor": 0.050788
-        },
-        {
           "data": "26/10/2026",
           "valor": 0.050788
         },
@@ -387,10 +383,6 @@
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
         {
-          "data": "23/10/2026",
-          "valor": 5.0371
-        },
-        {
           "data": "26/10/2026",
           "valor": 5.4998
         },
@@ -509,5 +501,5 @@
       ]
     }
   },
-  "consultado_em": "2026-12-07T20:08-03:00"
+  "consultado_em": "2026-12-08T08:48-03:00"
 }

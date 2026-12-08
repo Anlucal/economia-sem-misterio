@@ -1,18 +1,39 @@
 {
-  "titulo": "Mercados atentos a manutenção da Selic e ao aumento da inflação no Brasil enquanto Fed pondera novas altas de juros",
-  "resumo_executivo": "Com base nas manchetes coletadas em 7 de dezembro de 2026, o cenário econômico global e brasileiro destaca expectativas de estabilidade na taxa Selic em 13,75% para o Brasil, apesar de aumento nas projeções de inflação para 2026 a 2028. No âmbito internacional, economistas esperam duas novas altas consecutivas de juros pelo Fed, que, junto ao Copom, deve manter juros elevados. Ocorreram também sinalizações cautelosas do Banco Central do Japão sobre possíveis elevações de juros.",
-  "mundo": "Globalmente, as atenções estão voltadas para o Federal Reserve dos EUA, com previsões de duas altas consecutivas de juros. Adicionalmente, o Banco Central do Japão deve elevar juros em dezembro, porém com cautela para possíveis novos aumentos consecutivos. Essas decisões influenciam perspectivas econômicas globais para 2027, com impacto sobre mercados e commodities como o ouro, que tem se mantido relativamente estável à espera dessas decisões.",
-  "brasil": "No Brasil, o Banco Central (Copom) deve manter a taxa Selic em 13,75% na última reunião do ano. Entretanto, o mercado financeiro elevou projeções de inflação para os anos de 2026, 2027 e 2028, enquanto as estimativas para o PIB de 2027 sofreram revisões para baixo. Essas projeções indicam uma atenção maior às pressões inflacionárias, mesmo diante da manutenção da taxa básica de juros.",
-  "impacto_pessoal": "Para os investidores e consumidores brasileiros, a manutenção da Selic em patamar elevado indica que os investimentos de renda fixa vão continuar oferecendo retorno em condições atuais, porém com pressões inflacionárias crescentes que podem reduzir o poder de compra. É importante acompanhar os desdobramentos das decisões do Fed e do Copom, pois elas influenciam o custo do crédito e o cenário econômico geral no Brasil.",
+  "titulo": "Copom e Fed movimentam expectativas de juros no Brasil e no mundo em dezembro de 2026",
+  "resumo_executivo": "Este panorama baseia-se nas manchetes divulgadas em 7 e 8 de dezembro de 2026 sobre as decisões iminentes de política monetária tanto do Comitê de Política Monetária (Copom) do Brasil quanto do Federal Reserve (Fed) dos Estados Unidos. As notícias indicam expectativa de manutenção dos juros no Brasil, contrastando com previsões de possíveis aumentos pelo Fed. Observa-se também análise sobre impactos no mercado financeiro e na economia global. As informações limitam-se às manchetes, sem checagem detalhada dos dados.",
+  "mundo": "A expectativa global é de que o Federal Reserve possa aplicar duas altas consecutivas de juros neste período, segundo economistas citados pela Folha de S.Paulo. Enquanto isso, o Banco Central do Japão deve elevar os juros, mas com cautela para consecutivos aumentos, conforme fontes do Money Times. As decisões do Fed e de outros bancos centrais têm gerado impacto em mercados como o ouro e no câmbio, com o dólar mostrando recuo frente ao real, refletindo fatores fiscais, segundo o Jornal da Orla.",
+  "brasil": "No Brasil, o Copom inicia reunião com expectativa predominante de manter a taxa Selic em 13,75%, conforme UOL Economia e Exame. A decisão deve encerrar 2026 sem sinais claros de cortes futuros. A conjuntura inclui queda do PIB e as pressões vindas da política monetária externa, citadas pelo InfoMoney e tmc.com.br, o que motiva debate sobre os potenciais impactos no cenário econômico local e investimento. A taxa Selic atual e seu reflexo nos investimentos são discutidos pela Nord Investimentos.",
+  "impacto_pessoal": "A manutenção da Selic em patamar elevado influencia os custos de crédito e a rentabilidade de investimentos remunerados pela taxa básica, afetando desde financiamentos pessoais até aplicações em renda fixa. Por outro lado, possíveis aumentos de juros nos EUA podem repercutir no câmbio e na inflação doméstica, alterando o poder de compra e planejamentos financeiros. O panorama indica volatilidade e necessidade de atenção aos anúncios oficiais e ao ambiente econômico global e local.",
   "pontos_atencao": [
-    "Mercado projeta aumento da inflação para 2026 a 2028 no Brasil.",
-    "Copom deve manter a Selic em 13,75% na última reunião de 2026.",
-    "Economistas preveem duas altas consecutivas de juros pelo Fed nos EUA.",
-    "Banco Central do Japão planeja aumentar juros, mas com cautela para futuros aumentos."
+    "Manutenção da Selic em 13,75% pelo Copom e ausência de sinalização para cortes futuros.",
+    "Previsões de altas consecutivas de juros pelo Federal Reserve durante dezembro.",
+    "Impacto das decisões das políticas monetárias externas na economia brasileira e no câmbio.",
+    "Alertas sobre cautela em aumentos seguidos pelo Banco Central do Japão e influência global nas commodities como o ouro."
   ],
-  "atualizado_em": "2026-12-07T20:08-03:00",
+  "atualizado_em": "2026-12-08T08:48-03:00",
   "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
+    {
+      "area": "Brasil",
+      "titulo": "Copom abre reunião nesta terça sob expectativa de manter Selic em 13,75% - UOL Economia",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjhWX0pBRDM1WWN1SFBpMGRWTW1Bdy1IZXRjMGNpSnBZRzhOQllFQ3Y4c0ZJakZHV1FZTmpQRjdWVmVrNW1kUTZLQzZCMlFfRElldVlISHBHaVdnSkd3bzVIVVJta1NnbHBSU1d4Ulpwbno2TkJtak81dC1xemNGS3ZMZGRhdHN0bnd0X2ZfbTR2UQ?oc=5",
+      "publicado": "Tue, 08 Dec 2026 08:30:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom? - InfoMoney",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5",
+      "publicado": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Super Quarta: Copom e Fed decidem juros pela última vez em 2026; veja o que esperar - tmc.com.br",
+      "fonte": "tmc.com.br",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52Q0RuSVZqelVSNFY2cUJaRUp3YjFfVnQ3M0Z2MTF6ZmE5Z3FFdGdpUkFYNExHWTE0TU96cW1rdC1zNEN6T0dqVHp0RXI1MVBGTkVZcWMwbVV1WkN1cHprQWtIOVN0Q0gzeEozZzBzRWFuU2Mt?oc=5",
+      "publicado": "Tue, 08 Dec 2026 09:49:09 GMT"
+    },
     {
       "area": "Brasil",
       "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
@@ -22,31 +43,10 @@
     },
     {
       "area": "Brasil",
-      "titulo": "Mercado financeiro eleva projeções de inflação para 2026, 2027 e 2028 - UOL Economia",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmZyR0h2QU5HQy1CZ0Rra0xLYlFKZFFEM0N6ZEtDbVI5RXZ6aDRhc3gzVDN2RnRnWF9uTUo1cm5OM3cwbXRlQkNHY0lnbVMtVFpUeXlObTFrMkQza1FXbUp6S011blVyT2VkWEZpMEh2eFRHaVE4eURidzlwQTg3bGFiOXJtZzU5elVlNjdVUjB4NXpo?oc=5",
-      "publicado": "Mon, 07 Dec 2026 11:42:27 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Copom deve manter Selic em 13,75% na última reunião de 2026 - Investidor10",
-      "fonte": "Investidor10",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOEdaNnlDSEFMOFdSM3VWQXpwR1NYbmZaR3FwWUJpZjBlSm1zNFV5cklreExsZUpKSGFHdmRjMXpMWW9Ga1AyZ2Qtdk1QSlJwT0N3QTRtVnowVmJPdEpvWWgtUkZJRUp2VHZXMGZrdW5nMmI1MkRzektUbTVGV1Y5eFN6RHRHM1o4VFBCZ1p0NUZtNEROdVFJQzdXQzFOX2pOTUhaUDl2bm9IRWvSAasBQVVfeXFMTThHWjZ5Q0hBTDhXUjN1VkF6cEdTWG5mWkdxcFlCaWYwZUptczRVeXJJa3hMbGVKSkhhR3ZkYzF6TFlvRmtQMmdkLXZNUEpScE9Dd0E0bVZ6MFZiT3RKb1loLVJGSUVKdlR2VzBma3VuZzJiNTJEc3pLVG01RldWOXhTekR0RzNaOFRQQmdadDVGbTRETnVRSUM3V0MxTl9qTk1IWlA5dm5vSEVr?oc=5",
-      "publicado": "Mon, 07 Dec 2026 09:06:07 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Focus: Selic prevista em 13,75% e inflação de 2026 sobe - ISTOÉ DINHEIRO",
-      "fonte": "ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDE1Wnc1VEdZQ0tmUGxtbm1KTUhiNnUwdUNGR2V4UmxvSHlISThELUxoT3dKck1iOXZkaUF0UWVPZkdVRW4zSTB6TkU2NU1XeXQ1TVpLSDg2NVlMMThWVlhhUlJPaTJ5bXBUdXJzVnJsZXZrVkpUeU85TGMwemQxamgtSnQ?oc=5",
-      "publicado": "Mon, 07 Dec 2026 11:47:14 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Boletim Focus eleva inflação e corta PIB de 2027 antes do Copom - TV Sim Brasil",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORFlGSzVXM05ZZmwxeHBvbHh0cHhtb19wVlFjV1cycWNWOWp2RnM4NFIyMUYxX2JYVUZKeFJlY1ZVb2lsdUxBczFSSWtkT01PVGNLYzRzMTlzLWx1eHdyVWR2djBJRHd0djlvelNudUEtaS1oNUFNUHpxVktrYUFaWTV1Z3plY1NESGo2SnpWT2YwY0l2V1RTRzBwdUNlV0g3ZXlJbXdiQi12MlZhYmNSYndxSXVJNFZK?oc=5",
-      "publicado": "Mon, 07 Dec 2026 11:55:00 GMT"
+      "titulo": "Copom deve manter Selic em 13,75% e encerrar 2026 sem sinalizar novos cortes - Exame",
+      "fonte": "Exame",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVERUU1plazI4Z210M3VnbVhrQ2FrQnlMcF95ZzRYUGNtUlkyc3RieTNlbHRMWEE5bWgyamxLYmxERkN0YTlyeHFRVDZxZ20yNEVTYnRmX043SFU2MDBPeTVuc2ZYbDU1MU1IeTBLZnVhSG5hUldISGxwdi1jQlBmdWgwUk5pZVRHanRfU08yLURzaE9YTUFLRmNIb1ZsRnVEUndwdA?oc=5",
+      "publicado": "Tue, 08 Dec 2026 09:02:11 GMT"
     },
     {
       "area": "Mundo",
@@ -78,10 +78,10 @@
     },
     {
       "area": "Mundo",
-      "titulo": "Pacote fiscal de até R$ 80 bilhões e decisões sobre juros colocam mercado financeiro em alerta nesta semana - radiocidadesc.com.br",
-      "fonte": "radiocidadesc.com.br",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzhJTk5XMGQ0czFjSWM3WTB1cjJpLXpybGprRnI1VWVzNUZfUkZ5M0pBNVYyQ1gtbUlLc25keTM1Qm1HWVdoWF9NWkNJdHZpY0F6WjVJa3lld2xabmRCM2tWMno2T3V2MFE0amFqZ2QyWnVxUXpSa1Vua1MzMlBJdlhkdkhBczlUbmEyRFBRbGpzTTB0UzNYSXlhc01Ldi1mQ3NMTkVVUTl2ZXBXY05vQTQ4emkyX2VPSUsyeHUwTW8xc1F0SjNCWHplNmRibVB6b3hUVXRPSXVzSEZSSExGcVRucw?oc=5",
-      "publicado": "Mon, 07 Dec 2026 13:45:00 GMT"
+      "titulo": "Dólar hoje: cotação recua para R$ 5,70 com pacote fiscal no radar - Jornal da Orla",
+      "fonte": "Jornal da Orla",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXZ3Qk8xYl9sdldsOWhvNHRxY29OV2dLcFhOSGF0WWNrakZIMEtEY2R2YWYyUmM3UEN1V1l0MWJoVHM0VDRybjVlLU5wbDA3blVkYkFlTlBZMHREWks5dmVqM25rTmhEQ2RxTUNuOVRqc1hwS0NLQXJRTGVual9Lc2VqOEo?oc=5",
+      "publicado": "Mon, 07 Dec 2026 15:42:00 GMT"
     }
   ]
 }
