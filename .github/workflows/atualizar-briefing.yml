@@ -7,7 +7,7 @@ on:
       - 'scripts/atualizar_indicadores.py'
       - 'scripts/atualizar_mercados.py'
   schedule:
-    - cron: '10 11 * * 1-5'
+    - cron: '30 11 * * 1-5'
   workflow_dispatch:
 permissions:
   contents: write
