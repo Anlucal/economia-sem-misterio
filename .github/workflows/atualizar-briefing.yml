@@ -7,7 +7,8 @@ on:
       - 'scripts/atualizar_indicadores.py'
       - 'scripts/atualizar_mercados.py'
   schedule:
-    - cron: '30 11 * * 1-5'
+    - cron: '45 10 * * *'
+    - cron: '15,45 11-23 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,12 +24,14 @@ jobs:
         with:
           python-version: '3.12'
       - name: Consultar fontes e montar resumo de manchetes
+        if: github.event_name != 'schedule' || github.event.schedule == '45 10 * * *'
         run: python scripts/atualizar_briefing.py
       - name: Consultar indicadores oficiais
         run: python scripts/atualizar_indicadores.py
       - name: Consultar mercados globais
         run: python scripts/atualizar_mercados.py
       - name: Gerar análise econômica com IA (se configurada)
+        if: github.event_name != 'schedule' || github.event.schedule == '45 10 * * *'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python scripts/gerar_analise.py
