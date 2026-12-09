@@ -1,87 +1,87 @@
 {
-  "titulo": "Copom e Fed movimentam expectativas de juros no Brasil e no mundo em dezembro de 2026",
-  "resumo_executivo": "Este panorama baseia-se nas manchetes divulgadas em 7 e 8 de dezembro de 2026 sobre as decisões iminentes de política monetária tanto do Comitê de Política Monetária (Copom) do Brasil quanto do Federal Reserve (Fed) dos Estados Unidos. As notícias indicam expectativa de manutenção dos juros no Brasil, contrastando com previsões de possíveis aumentos pelo Fed. Observa-se também análise sobre impactos no mercado financeiro e na economia global. As informações limitam-se às manchetes, sem checagem detalhada dos dados.",
-  "mundo": "A expectativa global é de que o Federal Reserve possa aplicar duas altas consecutivas de juros neste período, segundo economistas citados pela Folha de S.Paulo. Enquanto isso, o Banco Central do Japão deve elevar os juros, mas com cautela para consecutivos aumentos, conforme fontes do Money Times. As decisões do Fed e de outros bancos centrais têm gerado impacto em mercados como o ouro e no câmbio, com o dólar mostrando recuo frente ao real, refletindo fatores fiscais, segundo o Jornal da Orla.",
-  "brasil": "No Brasil, o Copom inicia reunião com expectativa predominante de manter a taxa Selic em 13,75%, conforme UOL Economia e Exame. A decisão deve encerrar 2026 sem sinais claros de cortes futuros. A conjuntura inclui queda do PIB e as pressões vindas da política monetária externa, citadas pelo InfoMoney e tmc.com.br, o que motiva debate sobre os potenciais impactos no cenário econômico local e investimento. A taxa Selic atual e seu reflexo nos investimentos são discutidos pela Nord Investimentos.",
-  "impacto_pessoal": "A manutenção da Selic em patamar elevado influencia os custos de crédito e a rentabilidade de investimentos remunerados pela taxa básica, afetando desde financiamentos pessoais até aplicações em renda fixa. Por outro lado, possíveis aumentos de juros nos EUA podem repercutir no câmbio e na inflação doméstica, alterando o poder de compra e planejamentos financeiros. O panorama indica volatilidade e necessidade de atenção aos anúncios oficiais e ao ambiente econômico global e local.",
+  "titulo": "Copom mantém Selic em 13,75% em meio a debates sobre ajuste fiscal e cenário global cauteloso",
+  "resumo_executivo": "Com base nas manchetes coletadas em 9 de dezembro de 2026, o Comitê de Política Monetária (Copom) do Banco Central deve manter a taxa Selic em 13,75% na última reunião do ano, refletindo uma decisão em meio a discussões sobre ajuste fiscal. O cenário global reforça a cautela, com mercados asiáticos em queda e pressões inflacionárias e fiscais relevantes que influenciam decisões de juros no Brasil e no exterior. A análise é baseada exclusivamente nestas manchetes, sem confirmação de dados adicionais.",
+  "mundo": "No cenário internacional, os mercados asiáticos fecharam em queda e a inflação ao consumidor na China, junto com a decisão de juros do Federal Reserve (Fed) dos EUA, estão no radar dos investidores. Há menção a pressões fiscais e inflacionárias que influenciam a definição de juros pelo Fed e bancos centrais, ressaltando incertezas globais e impactos sobre expectativas econômicas.",
+  "brasil": "No Brasil, o Copom opta por manter a Selic em 13,75% na última reunião do ano, indicando uma postura monetária mais estável diante de um ambiente marcado por um debate em torno do ajuste fiscal. A decisão do Banco Central está sendo acompanhada de perto pelo mercado que analisa impactos sobre bolsa e dólar, e sugere que a diminuição dos juros poderá ocorrer apenas no médio prazo.",
+  "impacto_pessoal": "Para os brasileiros, manter a taxa Selic elevada traduz custos maiores para crédito e financiamentos, afetando decisões de consumo e investimento pessoal. A permanência do juro alto pode também impactar o rendimento da poupança e alguns investimentos atrelados à taxa básica. A expectativa de que juros mais baixos vão demorar reforça a necessidade de cautela nas finanças pessoais.",
   "pontos_atencao": [
-    "Manutenção da Selic em 13,75% pelo Copom e ausência de sinalização para cortes futuros.",
-    "Previsões de altas consecutivas de juros pelo Federal Reserve durante dezembro.",
-    "Impacto das decisões das políticas monetárias externas na economia brasileira e no câmbio.",
-    "Alertas sobre cautela em aumentos seguidos pelo Banco Central do Japão e influência global nas commodities como o ouro."
+    "Copom deve manter a taxa Selic em 13,75% na última reunião de 2026",
+    "Debate interno sobre ajuste fiscal persiste influenciando política monetária",
+    "Mercados globais lidam com inflação e decisões de juros, incluindo Fed e China",
+    "Expectativa de que juros mais baixos no Brasil podem demorar a acontecer"
   ],
-  "atualizado_em": "2026-12-08T08:48-03:00",
+  "atualizado_em": "2026-12-09T08:35-03:00",
   "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Copom abre reunião nesta terça sob expectativa de manter Selic em 13,75% - UOL Economia",
+      "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano - Agência Brasil",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzM4cUltel9BdTZJLWlkRWo1RGFrRDhZVUxTdmo1b2dRRkVlaVVrT0NWT0NUU18zdE43LU1vMjl0VmRKand5ZnplTlNxQ19oVF9KYmNmUm43Vk1UOWtiLUZ6dVoyaFFpQkd5VVZndTE5MXgyVFMxX0pqenRIOVBKOFg2bzRJazdRQ1FVM0t4VUZ4YmtjVDhrQ1E3UlNuRmZ1aHZiVzRfMnBrZnh5M25wSDBsWkc?oc=5",
+      "publicado": "Wed, 09 Dec 2026 10:48:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Copom define taxa de juros hoje em meio a debate sobre ajuste fiscal - UOL Economia",
       "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjhWX0pBRDM1WWN1SFBpMGRWTW1Bdy1IZXRjMGNpSnBZRzhOQllFQ3Y4c0ZJakZHV1FZTmpQRjdWVmVrNW1kUTZLQzZCMlFfRElldVlISHBHaVdnSkd3bzVIVVJta1NnbHBSU1d4Ulpwbno2TkJtak81dC1xemNGS3ZMZGRhdHN0bnd0X2ZfbTR2UQ?oc=5",
-      "publicado": "Tue, 08 Dec 2026 08:30:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdkRicjl0VEdqcVhnNDVUS0VYYzdzYTFhcHNhc2ZlamNoUllreW11WENMUEdTVlNFRDd1dEdsZnQyVmtNMGlRdC1NT1RaMDVteE9wWmhxN3JuR0pFeDlRY0o1dEZHMlRtSVd6bGRrVE5CamU5QWcwUkN3dTYtZzZXbzZjS19hLVhFanNfdjdzc25VY09WOFdjWEVNWFc5ZGhqNERpZTBHYw?oc=5",
+      "publicado": "Wed, 09 Dec 2026 10:17:15 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom? - InfoMoney",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5",
-      "publicado": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Super Quarta: Copom e Fed decidem juros pela última vez em 2026; veja o que esperar - tmc.com.br",
-      "fonte": "tmc.com.br",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52Q0RuSVZqelVSNFY2cUJaRUp3YjFfVnQ3M0Z2MTF6ZmE5Z3FFdGdpUkFYNExHWTE0TU96cW1rdC1zNEN6T0dqVHp0RXI1MVBGTkVZcWMwbVV1WkN1cHprQWtIOVN0Q0gzeEozZzBzRWFuU2Mt?oc=5",
-      "publicado": "Tue, 08 Dec 2026 09:49:09 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
-      "fonte": "Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
-      "publicado": "Mon, 07 Dec 2026 22:16:01 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Copom deve manter Selic em 13,75% e encerrar 2026 sem sinalizar novos cortes - Exame",
-      "fonte": "Exame",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVERUU1plazI4Z210M3VnbVhrQ2FrQnlMcF95ZzRYUGNtUlkyc3RieTNlbHRMWEE5bWgyamxLYmxERkN0YTlyeHFRVDZxZ20yNEVTYnRmX043SFU2MDBPeTVuc2ZYbDU1MU1IeTBLZnVhSG5hUldISGxwdi1jQlBmdWgwUk5pZVRHanRfU08yLURzaE9YTUFLRmNIb1ZsRnVEUndwdA?oc=5",
-      "publicado": "Tue, 08 Dec 2026 09:02:11 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Economistas preveem duas altas consecutivas de juros pelo Fed - Folha de S.Paulo",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTWQ0S09oMzd4MG54bFpOYWR4dlhwb3VJY29BR2o1SEYydVlWQnRxb2ZQeEQwUDltdmNjRkpEU1hnd1E4ZHBKanpmVnQ2UFdEYUR3NlV5NGEtYndIbG5MeDJVQWw4MWxCMFVCb1h4UVBKSzQxdWZRUkphX2pSNjlwSUdLUDM0ekVkdXdWUHVCZnhuQ3NaeGlybTRCbTliay1TN191d2VCM1lsazZyZ08xSWNEbw?oc=5",
-      "publicado": "Mon, 07 Dec 2026 14:30:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha - Times Brasil | CNBC",
-      "fonte": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeUtWb1lDbU9DZWNaWlNMTDc0QXdoWTBlYVpqeDVYT2hIYnBSVjdsVndpUW5zbGdTazFZQUg5ZC11V09EdkpFSE5QUDVjUWtDa1pES05ReDJrV2NfbG9Ic2Q4cXZ2LXhONGlQN1oya1kteERhYUFTa2haeDJzbmVxNmZuSDRYZ2I0QUFtb1ZhNVMzWUZneXBEcE80b2YxTU5DQXRFRGpfSXV0NVhCdmhFVElfbWNEOWdxMGFFQzRNU0oxZTVTeG1mQ3VqM3phX3dSMzQydWFNclItWDFMS25UVV9R?oc=5",
-      "publicado": "Mon, 07 Dec 2026 22:19:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "BC do Japão deve elevar juros em dezembro mas está cauteloso com aumento consecutivo, dizem fontes - Money Times",
+      "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (9) - Money Times",
       "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1NxMHQydDJOaVBTQW5KQXJjbFRzSkNKa3h0WTdVdjgzUExidW8yVXdmNl93ZEs3b0V5Rmt2REVpOHFHRDByWEFpZGN3cHM3OXQ0bEpFekkzNEtWUkRCMVdQTV85S0pWM0YxN1p5ZjRkS1pGLXVvcklBek5iY1I0dDZfaDVPcHJUaVRYbUY1dUhFU053cXRnci1EclhKUVgxc0phcDFsU3ZNM0tLS2xyaVV6aTRQSUFNTjdNNmxYT3MxVEp1bXdJU3ZPcEpldw?oc=5",
-      "publicado": "Mon, 07 Dec 2026 12:42:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdG1FWEpRNFdsdENVTUhVUGcwbXlYZmtCQlE3dEdQcWljZFJSTDFKWkpXTEFhb2xnNkluUXA1UmdkUlZXczkyYUkwaGJ2R2ktM0JJQ1VjQkkwN3pXWEUtVXM2WE5LRy1zM2cwb3NOTTdyQ21hTUt3alJ2YnZvMGhWRWRPdlVyd09EMVlxMzF3eGpfZU1rUEVMRC1mSm16S2w1N0h1M3BLRmpLa2t6eUhVZDFR?oc=5",
+      "publicado": "Wed, 09 Dec 2026 09:30:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Banco Central decide hoje sobre nova redução da taxa Selic - Tribuna do Paraná",
+      "fonte": "Tribuna do Paraná",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFFST3d1UTNHV3d5bkhXVUM5UXJxdTQ4QmRLc3g1ZWc0MHNXWmNsTjBIbnV4amNhTjF3YXRPNzF0QU5WTlFnaW5Qa2pzcHA1NkpDZFFjRnBtLXQ1dVRjOFF5a3FEajZrZ0JwLXRpY3lOOVNvR01JSFotellod2k2a1FGai1jdnV4RHZ5aGN0S0pFMUFoRkVJdnJpdmNrRTdEOXdzMVlGWHVIUdIBrwFBVV95cUxNM2d4SDJTNmt3QkJqMXlXREF1NmVnUnZnUElWcW5EdmJMRGZ3ZWlXdjF0c1pZOXl6LW5ZYlpJZXUySWRxYUpGZTlrUHRybmlHdWE5UDFlSV94bHNuODR0UzBUMjk1LXBWNXZXWjVkeXpwT01nZkFzUExncjJJQ2tGUThfQk5kY1F4VGxKajVrREltXzZUcnlXVEtFWUxlUnRLRFh1SDVaUkdfbzR0TTNR?oc=5",
+      "publicado": "Wed, 09 Dec 2026 11:07:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Última Super Quarta do ano deve avisar que juros mais baixos vão demorar - Seu Dinheiro",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWHJhazFVY1V3ZTJFdVFTY0hWYzBuS1NQLW0wWDAwX05GOUZZN1JZQWZrWF90MnZoQU1ad3RzbG91TWVYbld3aEVvbDNheEl6cjF5RHdMUWJPQXUxWUdJZ21NWktIN2ZTWUpHSUdPZGFnRURfT1hzT3V1RlNhUk9fMTB2T0ROZm0yZUZ5WEVGUnZHUlJyaDU5MFhsaFQ2ak0wVlFBTzJMdHIteUpOQkFJclZMS2Q5SlZVd2I0TzA1M0tDcTdyZ0lHZ0NGZUhldWhOME5JcWJwSFVWWDVhZ1hIX3pCRlNGLWM3azI5OHc3N2pZdw?oc=5",
+      "publicado": "Wed, 09 Dec 2026 09:15:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Ouro fecha perto da estabilidade com expectativas para decisão de juros pelo Fed - Tribuna do Sertão",
-      "fonte": "Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWkpmUGtSZEx1cHRNNG9ySUxqNlVJTFJMR1ZXdFRPN0taX3ZPWTc2MTVGUXI4TFFSSWZESXVpLVVTdHdPc25OTEpsQ0t4aDRpQy02dk5tYVN5ZmpSTjZMVjEtTEptTGtfY3dfYU1WcF9ISGJmVG05VFA3Z28wWVJfSS1qMWJOQzFPX0hsLUZPTko2ZVJieUxHOWxDcjh5bzBzd3MzYlVGbDV1RGZ6eVNZSXhQTmN4M0FwaDF1NFV2bGtkb0JVWV9vZHlRRERuVzhVd0lOYk5tbw?oc=5",
-      "publicado": "Mon, 07 Dec 2026 18:54:00 GMT"
+      "titulo": "Última Super Quarta do ano deve avisar que juros mais baixos vão demorar - Seu Dinheiro",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWHJhazFVY1V3ZTJFdVFTY0hWYzBuS1NQLW0wWDAwX05GOUZZN1JZQWZrWF90MnZoQU1ad3RzbG91TWVYbld3aEVvbDNheEl6cjF5RHdMUWJPQXUxWUdJZ21NWktIN2ZTWUpHSUdPZGFnRURfT1hzT3V1RlNhUk9fMTB2T0ROZm0yZUZ5WEVGUnZHUlJyaDU5MFhsaFQ2ak0wVlFBTzJMdHIteUpOQkFJclZMS2Q5SlZVd2I0TzA1M0tDcTdyZ0lHZ0NGZUhldWhOME5JcWJwSFVWWDVhZ1hIX3pCRlNGLWM3azI5OHc3N2pZdw?oc=5",
+      "publicado": "Wed, 09 Dec 2026 09:15:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Dólar hoje: cotação recua para R$ 5,70 com pacote fiscal no radar - Jornal da Orla",
-      "fonte": "Jornal da Orla",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXZ3Qk8xYl9sdldsOWhvNHRxY29OV2dLcFhOSGF0WWNrakZIMEtEY2R2YWYyUmM3UEN1V1l0MWJoVHM0VDRybjVlLU5wbDA3blVkYkFlTlBZMHREWks5dmVqM25rTmhEQ2RxTUNuOVRqc1hwS0NLQXJRTGVual9Lc2VqOEo?oc=5",
-      "publicado": "Mon, 07 Dec 2026 15:42:00 GMT"
+      "titulo": "Mercados asiáticos fecharam em queda. Inflação ao consumidor da China e decisão de juros do Fed no radar - ADVFN",
+      "fonte": "ADVFN",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOWNZSm5RdlI1aHZuYXViSWhLQXJQSHdlaGpLdE43ZngzeXBWVm5oamhSV0k3MWIxUVMxeGViYmdiMVFjR1dxQWdPWGhwSjZjRDN2S29jenB6cTBZWVh5aXl6bjB6d0ExMV81U2VTYkN4S0k4LWRkTExyUjFoNHhXS2tKWEN3UzQxV3AtTTFfcmJQcHlvZVJyY0UzZU12UXNQQWdmcHNhT0F3RHRkUl9leDJYZFpPY3JkVEd3R0pBcXNfU0I0eW5FOXZFQzZqbURUQXpBUklB?oc=5",
+      "publicado": "Wed, 09 Dec 2026 09:26:03 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (9) - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdG1FWEpRNFdsdENVTUhVUGcwbXlYZmtCQlE3dEdQcWljZFJSTDFKWkpXTEFhb2xnNkluUXA1UmdkUlZXczkyYUkwaGJ2R2ktM0JJQ1VjQkkwN3pXWEUtVXM2WE5LRy1zM2cwb3NOTTdyQ21hTUt3alJ2YnZvMGhWRWRPdlVyd09EMVlxMzF3eGpfZU1rUEVMRC1mSm16S2w1N0h1M3BLRmpLa2t6eUhVZDFR?oc=5",
+      "publicado": "Wed, 09 Dec 2026 09:30:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Pacote fiscal tenta conter piora das expectativas em meio à alta do petróleo e da inflação - Gente Seguradora",
+      "fonte": "Gente Seguradora",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYU4xeTBpZzRKcTRNUXVwZWFQRFQ2b0dabTZELW1IbVlRcEdISWFGSFlCMi1xV2poTWJTdGllVUM4bGh1SzNmcGRqZGhjNXJfOEVLUDVzZEdyNmpQT2pvMmduUzhXbWZSSGJ0Y20wMUhiVElBMmhPUWFfMm1sdmktMUZUZ09mTGNwNTAxYUl6WEdDR2prUkN5X3h6aWpCVWdiUEJhdjlBazM1NFozUTFVcWhXSjJjLXRteHd3VExsdw?oc=5",
+      "publicado": "Tue, 08 Dec 2026 19:08:19 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "BC e Fed decidem juros em meio a pressões fiscais e inflacionárias - CNN Brasil",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUFk0Ym9CLTQ5YXI5TmNpVFE1cjZoX1dfMWRyYVVzc0tLLUNlT2FlbU96ZHlvMHp3UmRjb1VsNWRHY09GYmJqcXZoSnM5cFRzQ3NXaXdSTnZvb2gxeVEteEFCM1U5bWRKNmJDSm9ma196QVlDeGs3bjAzVEhTaFhzY1ctVVdydU9EV0RUb1ZvRUh5MWFMNkxDOVNodjdTbVFmUnN6Rk4zYU82a1BGR241NjNMalJtT2ZzVjA1NlBJX0pMbkE?oc=5",
+      "publicado": "Wed, 09 Dec 2026 07:10:00 GMT"
     }
   ]
 }

@@ -62,18 +62,10 @@
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "07/12/2026",
+      "referencia": "09/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "23/10/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "24/10/2026",
-          "valor": 13.75
-        },
         {
           "data": "25/10/2026",
           "valor": 13.75
@@ -249,6 +241,14 @@
         {
           "data": "07/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "08/12/2026",
+          "valor": 13.75
+        },
+        {
+          "data": "09/12/2026",
+          "valor": 13.75
         }
       ]
     },
@@ -256,7 +256,7 @@
       "nome": "CDI diário",
       "valor": 0.050788,
       "unidade": "% a.d.",
-      "referencia": "04/12/2026",
+      "referencia": "07/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
@@ -371,14 +371,18 @@
         {
           "data": "04/12/2026",
           "valor": 0.050788
+        },
+        {
+          "data": "07/12/2026",
+          "valor": 0.050788
         }
       ]
     },
     "dolar": {
       "nome": "Dólar comercial venda",
-      "valor": 5.67,
+      "valor": 5.772,
       "unidade": "R$/US$",
-      "referencia": "07/12/2026",
+      "referencia": "08/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
@@ -497,9 +501,13 @@
         {
           "data": "07/12/2026",
           "valor": 5.67
+        },
+        {
+          "data": "08/12/2026",
+          "valor": 5.772
         }
       ]
     }
   },
-  "consultado_em": "2026-12-08T08:48-03:00"
+  "consultado_em": "2026-12-09T08:35-03:00"
 }
