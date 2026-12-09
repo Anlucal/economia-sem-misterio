@@ -256,7 +256,7 @@
       "nome": "CDI diário",
       "valor": 0.050788,
       "unidade": "% a.d.",
-      "referencia": "07/12/2026",
+      "referencia": "08/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
@@ -374,6 +374,10 @@
         },
         {
           "data": "07/12/2026",
+          "valor": 0.050788
+        },
+        {
+          "data": "08/12/2026",
           "valor": 0.050788
         }
       ]
@@ -509,5 +513,5 @@
       ]
     }
   },
-  "consultado_em": "2026-12-09T08:35-03:00"
+  "consultado_em": "2026-12-09T10:07-03:00"
 }
