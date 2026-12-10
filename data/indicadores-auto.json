@@ -62,14 +62,10 @@
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "09/12/2026",
+      "referencia": "10/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "25/10/2026",
-          "valor": 13.75
-        },
         {
           "data": "26/10/2026",
           "valor": 13.75
@@ -249,6 +245,10 @@
         {
           "data": "09/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "10/12/2026",
+          "valor": 13.75
         }
       ]
     },
@@ -256,7 +256,7 @@
       "nome": "CDI diário",
       "valor": 0.050788,
       "unidade": "% a.d.",
-      "referencia": "08/12/2026",
+      "referencia": "09/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
@@ -378,6 +378,10 @@
         },
         {
           "data": "08/12/2026",
+          "valor": 0.050788
+        },
+        {
+          "data": "09/12/2026",
           "valor": 0.050788
         }
       ]
@@ -517,5 +521,5 @@
       ]
     }
   },
-  "consultado_em": "2026-12-09T21:24-03:00"
+  "consultado_em": "2026-12-10T09:14-03:00"
 }
