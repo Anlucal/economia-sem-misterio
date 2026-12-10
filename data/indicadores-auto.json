@@ -388,9 +388,9 @@
     },
     "dolar": {
       "nome": "Dólar comercial venda",
-      "valor": 5.6847,
+      "valor": 5.7338,
       "unidade": "R$/US$",
-      "referencia": "09/12/2026",
+      "referencia": "10/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
@@ -517,9 +517,13 @@
         {
           "data": "09/12/2026",
           "valor": 5.6847
+        },
+        {
+          "data": "10/12/2026",
+          "valor": 5.7338
         }
       ]
     }
   },
-  "consultado_em": "2026-12-10T12:04-03:00"
+  "consultado_em": "2026-12-10T13:54-03:00"
 }
