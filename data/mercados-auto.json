@@ -1,10 +1,10 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 165251.3125,
+      "valor": 165053.45312,
       "unidade": "pontos",
       "referencia": "10/12/2026",
-      "variacao": -1.7,
+      "variacao": -1.82,
       "decimais": 2,
       "historico": [
         {
@@ -125,16 +125,16 @@
         },
         {
           "data": "10/12/2026",
-          "valor": 165251.3125
+          "valor": 165053.45312
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "sp500": {
-      "valor": 7120.29004,
+      "valor": 7065.72998,
       "unidade": "pontos",
       "referencia": "10/12/2026",
-      "variacao": -1.9,
+      "variacao": -2.65,
       "decimais": 2,
       "historico": [
         {
@@ -255,16 +255,16 @@
         },
         {
           "data": "10/12/2026",
-          "valor": 7120.29004
+          "valor": 7065.72998
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3762.8999,
+      "valor": 3743.3999,
       "unidade": "US$",
       "referencia": "10/12/2026",
-      "variacao": -1.02,
+      "variacao": -1.54,
       "decimais": 2,
       "historico": [
         {
@@ -385,16 +385,16 @@
         },
         {
           "data": "10/12/2026",
-          "valor": 3762.8999
+          "valor": 3743.3999
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 89.53,
+      "valor": 89.75,
       "unidade": "US$",
       "referencia": "10/12/2026",
-      "variacao": -0.19,
+      "variacao": 0.06,
       "decimais": 2,
       "historico": [
         {
@@ -515,16 +515,16 @@
         },
         {
           "data": "10/12/2026",
-          "valor": 89.53
+          "valor": 89.75
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 47570.0,
+      "valor": 47390.99,
       "unidade": "US$",
       "referencia": "10/12/2026",
-      "variacao": 0.57,
+      "variacao": 0.19,
       "decimais": 2,
       "historico": [
         {
@@ -645,16 +645,16 @@
         },
         {
           "data": "10/12/2026",
-          "valor": 47570.0
+          "valor": 47390.99
         }
       ],
       "fonte_interna": "CoinGecko"
     },
     "treasury10": {
-      "valor": 4.919,
+      "valor": 4.911,
       "unidade": "% a.a.",
       "referencia": "10/12/2026",
-      "variacao": -0.36,
+      "variacao": -0.53,
       "decimais": 3,
       "historico": [
         {
@@ -775,11 +775,11 @@
         },
         {
           "data": "10/12/2026",
-          "valor": 4.919
+          "valor": 4.911
         }
       ],
       "fonte_interna": "Yahoo Finance / US10Y"
     }
   },
-  "consultado_em": "2026-12-10T13:54-03:00"
+  "consultado_em": "2026-12-10T15:41-03:00"
 }
