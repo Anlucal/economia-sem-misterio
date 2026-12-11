@@ -2,16 +2,12 @@
   "indicadores": {
     "ipca": {
       "nome": "IPCA mensal",
-      "valor": 0.14,
+      "valor": 0.36,
       "unidade": "%",
-      "referencia": "10/2026",
+      "referencia": "11/2026",
       "fonte": "IBGE / SIDRA",
       "url_fonte": "https://sidra.ibge.gov.br/tabela/1737",
       "historico": [
-        {
-          "data": "202511",
-          "valor": 0.18
-        },
         {
           "data": "202512",
           "valor": 0.33
@@ -55,6 +51,10 @@
         {
           "data": "202610",
           "valor": 0.14
+        },
+        {
+          "data": "202611",
+          "valor": 0.36
         }
       ]
     },
@@ -62,14 +62,10 @@
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "10/12/2026",
+      "referencia": "11/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "26/10/2026",
-          "valor": 13.75
-        },
         {
           "data": "27/10/2026",
           "valor": 13.75
@@ -249,6 +245,10 @@
         {
           "data": "10/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "11/12/2026",
+          "valor": 13.75
         }
       ]
     },
@@ -260,10 +260,6 @@
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
-        {
-          "data": "26/10/2026",
-          "valor": 0.050788
-        },
         {
           "data": "27/10/2026",
           "valor": 0.050788
@@ -395,10 +391,6 @@
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
         {
-          "data": "26/10/2026",
-          "valor": 5.4998
-        },
-        {
           "data": "27/10/2026",
           "valor": 5.334
         },
@@ -525,5 +517,5 @@
       ]
     }
   },
-  "consultado_em": "2026-12-10T21:22-03:00"
+  "consultado_em": "2026-12-11T09:02-03:00"
 }
