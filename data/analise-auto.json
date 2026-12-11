@@ -1,87 +1,51 @@
 {
-  "titulo": "Copom mantém taxa Selic em 13,75% e cenário internacional pressiona decisões econômicas brasileiras",
-  "resumo_executivo": "O Comitê de Política Monetária (Copom) manteve a taxa básica de juros (Selic) em 13,75% ao ano pela segunda vez consecutiva, segundo fontes como Agência Brasil e Folha de S.Paulo. A decisão ocorre diante de um cenário desafiador, com perspectivas de inflação mais alta, conforme destacado pelo Banco Central. Políticos e economistas repercutem ainda um pacote de ajuste fiscal anunciado pelo governo, enquanto setores produtivos e centrais sindicais criticam a manutenção da taxa. No cenário externo, os juros nos EUA foram elevadas para faixa entre 4% e 4,25% pelo Fed, aumentando a atenção dos mercados globais. Esta análise baseia-se apenas em manchetes e não em revisão dos conteúdos integrais ou dados adicionais envolvidos.",
-  "mundo": "Nos Estados Unidos, o Federal Reserve elevou a taxa de juros para intervalo entre 4% e 4,25%, mantendo a vigilância sobre a inflação no país. O aumento impacta os mercados globais, inclusive o Brasil, com repercussões em índices como o Ibovespa. O cenário externo, incluindo a inflação americana e pacotes fiscais internacionais, tem sido observado de perto por agentes econômicos brasileiros, conforme fatos divulgados pelo InfoMoney, Folha de S.Paulo, O GLOBO e outros.",
-  "brasil": "No Brasil, o Copom optou por manter a Selic em 13,75% ao ano, diante de uma inflação projetada em alta e contexto econômico interno desafiador. O governo anunciou um pacote de ajuste fiscal que tem sido objeto de debates e críticas entre políticos, economistas, setor produtivo e centrais sindicais. Essa conjuntura interna é analisada com cautela pelo Banco Central para orientar futuras decisões monetárias.",
-  "impacto_pessoal": "Para o cidadão comum, a manutenção da Selic elevada sugere que o custo do crédito pode permanecer alto, o que afeta financiamentos e empréstimos. A expectativa de inflação maior pode influenciar os preços ao consumidor. Por outro lado, o ajuste fiscal anunciado pelo governo e o cenário internacional instável indicam que variações econômicas ainda podem ocorrer, demandando atenção às mudanças no custo de vida e nas condições de mercado.",
+  "titulo": "Inflação brasileira e cautela global",
+  "resumo_executivo": "Nesta sexta-feira, 11/12, o destaque doméstico é a divulgação prevista do IPCA de novembro. O último resultado confirmado nesta edição é outubro, 0,14%. No exterior, bolsas sofrem pressão após a alta dos juros americanos e diante do risco de paralisação do governo dos EUA.",
+  "mundo": "Segundo o UOL, no fechamento de 10/12 o Dow Jones caiu 3,13%, o Nasdaq 3,03% e o S&P 500 2,91%. O Fed elevou a taxa em 0,25 ponto percentual em 09/12, para 4% a 4,25%.",
+  "brasil": "O IBGE informou em 10/12 que os serviços recuaram 0,3% em outubro ante setembro. A XP estima queda de 0,1% do PIB no quarto trimestre; é uma projeção, não resultado oficial. A Selic meta permanece em 13,75% ao ano.",
+  "impacto_pessoal": "Juros elevados tendem a encarecer crédito e limitar consumo. A inflação mensal mede a variação de uma cesta de bens e serviços, não a experiência idêntica de cada família.",
   "pontos_atencao": [
-    "Estabilidade da Selic em níveis elevados pela segunda vez consecutiva.",
-    "Perspectiva de inflação maior no horizonte próximo conforme o Banco Central.",
-    "Repercussão do pacote de ajuste fiscal no debate político e econômico nacional.",
-    "Impacto do aumento dos juros nos EUA pelo Fed sobre a economia brasileira e mercados locais."
+    "IPCA de novembro: resultado ainda não confirmado no fechamento desta edição.",
+    "Risco de paralisação do governo americano, não fato consumado.",
+    "Reação dos mercados brasileiros após a abertura."
   ],
-  "atualizado_em": "2026-12-10T09:14-03:00",
-  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
+  "atualizado_em": "2026-12-11T08:11:00-03:00",
+  "base": "Comunicado do Fed, calendário e dados do IBGE, Agência Brasil, UOL e ANBIMA; datas originais preservadas.",
   "fontes": [
     {
+      "area": "Mundo",
+      "titulo": "Bolsas globais sob pressão com juros americanos e risco de paralisação do governo",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/11/bolsas-mundiais-11-de-dezembro-de-2026.ghtm",
+      "fonte": "UOL",
+      "publicado": "2026-12-11T07:39:00-03:00"
+    },
+    {
       "area": "Brasil",
-      "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida - Agência Brasil",
+      "titulo": "Indicador da XP sinaliza risco de recessão técnica (projeção)",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/10/xp-passa-a-prever-recessao-tecnica-no-brasil-apos-queda-dos-servicos.ghtm",
+      "fonte": "UOL",
+      "publicado": "2026-12-10T15:23:00-03:00"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "IPCA de novembro tem divulgação prevista para 11/12",
+      "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-de-precos-ao-consumidor-amplo.html",
+      "fonte": "IBGE (agenda)",
+      "publicado": ""
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Copom mantém Selic em 13,75% (decisão de 09/12)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmYyem1hUzJDWmQ3YnlWd0ZlTlItRDM0YmJTajdGc0JWeTh2Z0VGZFRsUTcza0hUZmpUQ2EyYy1Laks4OTUzeFIySFp5NG9oMlUyUFBMbk1FZGRjWE9DM0g2T0RVTUgzT2VNSjY4M2VfMXBrOU1lOHBDVDkwSDZkQ1pQTzVGUmx3aTl3MFdPV21zZlhFUXhxOFFob3lEX3hBSm9GVGZrTWNkS2NUOFUzMHBLaWg1SzB0WWtxbzhyTFc?oc=5",
-      "publicado": "Wed, 09 Dec 2026 21:57:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "BC mantém Selic em 13,75% ao ano pela segunda vez e vê inflação mais alta à frente - Folha de S.Paulo",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGVPT0k0dUZQRUU5RDFnbHRpNk0tZjlEZDlXcDc3bjlwMGZXNzdfQ3d3aHZSd2QyQTFvRVlELVZNbzBPZkdWVFlENHgyODQtVDd4elJaWXdXaHFhZ0drRHZGdWdYdWRXdlVFdjZLQXhLb1ZERWtEV1RKS2VnVFYwUk5Ka2NnN2NuWHhlYzZzcWgzejR3V2ViVVoyRGJjSjhHYWxCalk4RzlKd3IwMmJQVnBleExwb3NKRzlmRDZFZmdWTWRuTndTVGJZaDdaOTd2VFVHNg?oc=5",
-      "publicado": "Wed, 09 Dec 2026 21:54:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Pacote de ajuste fiscal anunciado pelo governo repercute entre políticos e economistas - G1",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzFQQ0Z4dEdRd1BNMk91SHpGQkxOSzg4YS0zeEE5cFRFZlJTQ1BtdGlNRzlLYU51UTdTNFctTUNDX1gtZUZGOS1qLWNxNllXNjNuVHdidmptczZNV0szMlFjcjFrQURMX1ZPR05EX2dVM0VRNFdQLXNYWnBibmJPektyZWJCSHpkRTNBUFFCcWR3ZXk1WWs0MEVnYTUzTkp3Y1pFa1I5T3VqMzBfTXE1cWFFQnlhMXlqQlRKN2VkONIBzgFBVV95cUxNc2pzYW9oTVhtR29SRzJhalk2VnVsWFBFTFdMVTA0b0hjN1Y2TmJzSXE5c25UbEJQV1EwbDZqdHd3WWwxU1E4cXhQUk55SE53RUk1QlRhYmtVT3BaNHV3VENxZkJMMWxDQ1hmYVNiUTdDcTVDbGE3ZzBmVE9remdCQTl5QWtyQUhoczFwM2pYdG9BSGtHSVdxZmdBRFZUTFp4X0FWeTdJcEdoMUo3NE9MRURhN1hNaUVUMWlFR0hzcl9pRUJQcDFUTnlWZzBrUQ?oc=5",
-      "publicado": "Wed, 09 Dec 2026 21:54:31 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Copom mantém Selic em 13,75% e cita cenário desafiador - Jornal do Brasil",
-      "fonte": "Jornal do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNajJYNjQtMHpLTGJVS3hwa2RYN3NpLThuWUF0RDRUci1pczJfTWdvR1ZnakppczBQNzRrYWZ1SV8xZGhxQnJhbUpKNndPVG1yOU9QSVNXR3dMWFpRb09PV0pkVEdGYW1SSW56Wk5uRmhFR29PSlhsSnJrZDRoaEFyNVZvYUgwU0M1YmpMT1BFM3pPaFJzd1JwVXhPMWhUckZnQ1F6YlUyUm9jdl9YcmJZWTVXT054TzNVZUHSAb8BQVVfeXFMTzVlUy1haDB2NU01OVFLb1Vtdmw0LW5McURhNjA3cE8zNS1kVHYwMHZxakkwUTNIU3lsV21FNzBsRktBR0ZLMXdBNEVLak1lR3VoNC0wSTdIMHRmOUpsM0RzYVktYWRRMnRGSTlSb0JGMVFvNEVzMkVNR1lORVRCSzVSeTNoYnNuckZiYjZOS0RCOHZfeGs3R3hyTnJFSmlhSHRMaWttc01HeEpXSEZFMmp2aC1kVjF0TzBYUjNQWmc?oc=5",
-      "publicado": "Wed, 09 Dec 2026 21:57:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic - Money Times",
-      "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnVOcXBXaEtjdnR3dXRhZWNQUFRsX1ltTmlBRmFLbVpkdUZ5WHY5Tkp4ZEpBSExvekZVUTU2VkR4VUlOd0pzT0R5TXhzSm5hckJrV3NQUmVtbXNzZEUzbFc4ZjB3Nk1GaE1DdEVKR0NaYnlYSkJjYU13Y1hmOXptNTNQRTItRkxrb3djbEZEWktBMkp3TVAxbVFBb18xMVM3ZWRxNXFsRkV3QQ?oc=5",
-      "publicado": "Thu, 10 Dec 2026 08:27:00 GMT"
+      "publicado": "2026-12-09T18:57:00-03:00"
     },
     {
       "area": "Mundo",
-      "titulo": "Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta - InfoMoney",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWGU2ZE9odGRoZWxVdjUzeXBoTTBMUG11Q1lKQXFfMlgyWGRWX3pyb3JwWi1CVUQtWURodFZnZm1kSkVzYUtXc2VGZjNhU1BuOG5EQ3Y0U1JBd1JJakRmdlhyMGx3SG1VLXpFZzAwMTZWa0c1SVc0UmJkYjdQZVlaRVRvTXV0ZlZIVWxCb3Y4WEo3ejJkMWfSAZsBQVVfeXFMTm5lbzhuMkFiSnMxWWtkQkZ5dWtTaEZXVkhXUmtydTM4WlEzX2RXUjNzVC1xX0lHTUFmRFpDZ1hrN19vM3Bvck5ES1JkRmN2T2ZkRmNITjVhR3BILVBqcUxoaEs5OXFWd0RZak9zZjRjb2l5R3NReGtLN19jcmhFLWVpempIOEJhblZCXzlvSWxZWVd2WGhhOWQxajA?oc=5",
-      "publicado": "Thu, 10 Dec 2026 09:18:40 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "O quanto o cenário externo impacta os juros no Brasil - Nexo Jornal",
-      "fonte": "Nexo Jornal",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWt2clYxY0JXU1Q3R1pFeWkzR2VaQ0dxUnIxWWpjNW5LRlAtSGJVdnBJcTFFellGaG9td0c1Tm81UHNzSjNadDFFVHV1TEZoV3Z2MHJtYmpzXzl6Z0NkRERQU0pPVzF2UFkyTjV6QkZZSVQ0Q0xDZmlIaUJGVzBOeUlsZ0NuelJBZWloTnhEdncyNzQ4a0s4?oc=5",
-      "publicado": "Wed, 09 Dec 2026 22:39:14 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Fed eleva juros nos EUA para faixa entre 4% e 4,25% e mantém atenção à inflação - Folha de S.Paulo",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOclNod2NqbklLbWlCUDlhUUIzc0J3bUZFVk1UVmROUU41dnZKcDdiRm5pYl90VEV2UUJwb3hnTzFrOG9xVkoxc2M1bklVcnF2R05STUJlamszRUxNc2M1S3FVOFMtWklwM0VkUmJ6bjBYMHA1MFJNdmQ2bW1melRaWG56T1VaVkRka0tmai1GanBxQkxzcHp0TUJpcWxBbzRPQXJleVdJOXhNUWFMemZqOTZyeVJDV012OTJLS0NWc095NzRocEFN?oc=5",
-      "publicado": "Wed, 09 Dec 2026 19:02:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10) - Money Times",
-      "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUkxOVXpHbTBmalMyNGJwWVRSYkdJQVhORzd2QWdpWklGVllXUW5fUVB6ZFc5VjdOSm5nS2FmX2Z0a2dSLWpucm15RENHR01kNDZQX0hhNS1jM2QwQkE5N2J3NHhwS1piSUduNHFGa0dtQjdPTkxNU3VJZm9JZ3JOMWYwRWhqT3RTaUpldVVtYUhScnBCaUNVV3Vnck1Yc1lIX0t6bnBnWmd0X2lzcHo2cTA1M3MtdkNBVmVIQ2JLa2xXTEtjbEF2azJ2R1R5Z3NjSDY4U1VJSGNXdEYxV1NXZg?oc=5",
-      "publicado": "Thu, 10 Dec 2026 10:47:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Fed sobe juros nos EUA, para faixa entre 4 e 4,25%. Entenda impacto no Brasil - O GLOBO",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS0pNNEtlQThDVE5ZOFZuMGNHeURfbzZzZUh0QW5lRURLeUJEOU1SVlZEWGVENlNWRHFJaTNaWVg4bTN3bzJBUWJuR3NPLXBaWkpBa3JBczlhSEJkQmxLSGtzcGVCaEhMREJweEZZdXRuOTJCWVA4amdfT3NlTGkxbG1rZWp1a0NoSUlSX05vRkJiQnM1MGJzZ3JROW9wajRWYUVsNHNhRnlXQUsyX1Q4RmZxdGJvOXE0dnJSTnlLQzJTOEY0MDk3VmhIWDIwQjBJdzlqRUR4a3RVeXBLRk1LcEJ0TmRTc2F1YlBoYy1ScmLSAfABQVVfeXFMT0tKTTRLZUE4Q1ROWThWbjBjR3lEX282c2VIdEFuZUVES3lCRDlNUlZWRFhlRDZTVkRxSWkzWllYOG0zd28yQVFibkdzTy1wWlpKQWtyQXM5YUhCZEJsS0hrc3BlQmhITERCcHhGWXV0bjkyQllQOGpnX09zZUxpMWxta2VqdWtDaElJUl9Ob0ZCYkJzNTBic2dyUTlvcGo0VmFFbDRzYUZ5V0FLMl9UOEZmcXRibzlxNHZyUk55S0MyUzhGNDA5N1ZoSFgyMEIwSXc5akVEeGt0VXlwS0ZNS3BCdE5kU3NhdWJQaGMtUnJi?oc=5",
-      "publicado": "Wed, 09 Dec 2026 19:00:23 GMT"
+      "titulo": "Fed eleva juros para 4% a 4,25% (decisão de 09/12)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "fonte": "Federal Reserve",
+      "publicado": "2026-12-09T14:00:00-05:00"
     }
   ]
 }
