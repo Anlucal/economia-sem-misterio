@@ -1,10 +1,10 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 165670.89062,
+      "valor": 165362.20312,
       "unidade": "pontos",
       "referencia": "11/12/2026",
-      "variacao": 0.06,
+      "variacao": -0.12,
       "decimais": 2,
       "historico": [
         {
@@ -125,16 +125,16 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 165670.89062
+          "valor": 165362.20312
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "sp500": {
-      "valor": 7088.16992,
+      "valor": 7107.70996,
       "unidade": "pontos",
       "referencia": "11/12/2026",
-      "variacao": 0.59,
+      "variacao": 0.87,
       "decimais": 2,
       "historico": [
         {
@@ -255,16 +255,16 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 7088.16992
+          "valor": 7107.70996
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3714.5,
+      "valor": 3733.80005,
       "unidade": "US$",
       "referencia": "11/12/2026",
-      "variacao": -0.84,
+      "variacao": -0.32,
       "decimais": 2,
       "historico": [
         {
@@ -385,16 +385,16 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 3714.5
+          "valor": 3733.80005
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 83.33,
+      "valor": 83.26,
       "unidade": "US$",
       "referencia": "11/12/2026",
-      "variacao": -7.6,
+      "variacao": -7.67,
       "decimais": 2,
       "historico": [
         {
@@ -515,16 +515,16 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 83.33
+          "valor": 83.26
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 46620.93,
+      "valor": 46976.39,
       "unidade": "US$",
       "referencia": "11/12/2026",
-      "variacao": -7.54,
+      "variacao": -6.84,
       "decimais": 2,
       "historico": [
         {
@@ -645,141 +645,141 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 46620.93
+          "valor": 46976.39
         }
       ],
       "fonte_interna": "CoinGecko"
     },
     "treasury10": {
-      "valor": 4.873,
+      "valor": 4.92,
       "unidade": "% a.a.",
-      "referencia": "11/12/2026",
-      "variacao": -1.14,
+      "referencia": "2026-12-09",
+      "variacao": -1.8,
       "decimais": 3,
       "historico": [
         {
-          "data": "30/10/2026",
-          "valor": 4.929
+          "data": "2026-10-27",
+          "valor": 4.99
         },
         {
-          "data": "02/11/2026",
-          "valor": 4.894
+          "data": "2026-10-28",
+          "valor": 5.05
         },
         {
-          "data": "03/11/2026",
-          "valor": 4.952
+          "data": "2026-10-29",
+          "valor": 4.98
         },
         {
-          "data": "04/11/2026",
-          "valor": 4.894
+          "data": "2026-10-30",
+          "valor": 4.94
         },
         {
-          "data": "05/11/2026",
-          "valor": 4.837
+          "data": "2026-11-02",
+          "valor": 4.91
         },
         {
-          "data": "06/11/2026",
-          "valor": 4.859
+          "data": "2026-11-03",
+          "valor": 4.95
         },
         {
-          "data": "09/11/2026",
-          "valor": 4.864
+          "data": "2026-11-04",
+          "valor": 4.9
         },
         {
-          "data": "10/11/2026",
-          "valor": 4.983
+          "data": "2026-11-05",
+          "valor": 4.84
         },
         {
-          "data": "11/11/2026",
-          "valor": 4.998
+          "data": "2026-11-06",
+          "valor": 4.86
         },
         {
-          "data": "12/11/2026",
-          "valor": 5.103
+          "data": "2026-11-09",
+          "valor": 4.88
         },
         {
-          "data": "13/11/2026",
-          "valor": 5.154
+          "data": "2026-11-10",
+          "valor": 4.98
         },
         {
-          "data": "16/11/2026",
-          "valor": 5.121
+          "data": "2026-11-12",
+          "valor": 5.1
         },
         {
-          "data": "17/11/2026",
-          "valor": 5.103
+          "data": "2026-11-13",
+          "valor": 5.15
         },
         {
-          "data": "18/11/2026",
-          "valor": 5.066
+          "data": "2026-11-16",
+          "valor": 5.12
         },
         {
-          "data": "19/11/2026",
-          "valor": 5.052
+          "data": "2026-11-17",
+          "valor": 5.1
         },
         {
-          "data": "20/11/2026",
-          "valor": 4.912
+          "data": "2026-11-18",
+          "valor": 5.07
         },
         {
-          "data": "23/11/2026",
-          "valor": 4.918
+          "data": "2026-11-19",
+          "valor": 5.04
         },
         {
-          "data": "24/11/2026",
-          "valor": 4.904
+          "data": "2026-11-20",
+          "valor": 4.92
         },
         {
-          "data": "25/11/2026",
-          "valor": 4.848
+          "data": "2026-11-23",
+          "valor": 4.92
         },
         {
-          "data": "27/11/2026",
-          "valor": 4.936
+          "data": "2026-11-24",
+          "valor": 4.91
         },
         {
-          "data": "30/11/2026",
-          "valor": 4.923
+          "data": "2026-11-25",
+          "valor": 4.85
         },
         {
-          "data": "01/12/2026",
-          "valor": 5.054
+          "data": "2026-11-27",
+          "valor": 4.94
         },
         {
-          "data": "02/12/2026",
-          "valor": 5.076
+          "data": "2026-11-30",
+          "valor": 4.93
         },
         {
-          "data": "03/12/2026",
-          "valor": 5.076
+          "data": "2026-12-01",
+          "valor": 5.06
         },
         {
-          "data": "04/12/2026",
-          "valor": 5.022
+          "data": "2026-12-02",
+          "valor": 5.07
         },
         {
-          "data": "07/12/2026",
-          "valor": 5.004
+          "data": "2026-12-03",
+          "valor": 5.08
         },
         {
-          "data": "08/12/2026",
-          "valor": 5.004
+          "data": "2026-12-04",
+          "valor": 5.01
         },
         {
-          "data": "09/12/2026",
-          "valor": 4.937
+          "data": "2026-12-07",
+          "valor": 5.01
         },
         {
-          "data": "10/12/2026",
-          "valor": 4.929
+          "data": "2026-12-08",
+          "valor": 5.01
         },
         {
-          "data": "11/12/2026",
-          "valor": 4.873
+          "data": "2026-12-09",
+          "valor": 4.92
         }
       ],
-      "fonte_interna": "Yahoo Finance / US10Y"
+      "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-11T13:14-03:00"
+  "consultado_em": "2026-12-11T14:53-03:00"
 }
