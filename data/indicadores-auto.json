@@ -62,14 +62,10 @@
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "11/12/2026",
+      "referencia": "12/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "27/10/2026",
-          "valor": 13.75
-        },
         {
           "data": "28/10/2026",
           "valor": 13.75
@@ -249,6 +245,10 @@
         {
           "data": "11/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "12/12/2026",
+          "valor": 13.75
         }
       ]
     },
@@ -395,10 +395,6 @@
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
         {
-          "data": "27/10/2026",
-          "valor": 5.334
-        },
-        {
           "data": "28/10/2026",
           "valor": 5.3414
         },
@@ -525,5 +521,5 @@
       ]
     }
   },
-  "consultado_em": "2026-12-12T09:21-03:00"
+  "consultado_em": "2026-12-12T11:06-03:00"
 }
