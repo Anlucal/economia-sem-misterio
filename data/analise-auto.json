@@ -1,87 +1,44 @@
 {
-  "titulo": "Copom mantém Selic em 13,75% ante cenários desafiadores; impactos globais refletem em mercados e dólar",
-  "resumo_executivo": "A partir da análise das manchetes coletadas, o Copom manteve a taxa básica de juros, Selic, em 13,75%, pelo segundo mês consecutivo, reforçando a cautela diante da inflação, pressão cambial, a guerra no Oriente Médio e riscos inflacionários. No cenário externo, o Fed subiu juros e Wall Street sofreu forte queda, enquanto o dólar subiu frente ao real em dia de aversão ao risco. Estas informações são baseadas nas manchetes, sem verificação detalhada dos dados.",
-  "mundo": "As bolsas da Europa caíram diante das expectativas de novas altas de juros pelo Fed e BCE, enquanto a inflação nos EUA desacelerou em novembro, acumulando alta de 3,7% em 12 meses. A bolsa de Nova York registrou forte queda atribuída a temores relativos à inteligência artificial e perspectivas de mais aumentos dos juros, e o dólar valorizou-se contra o real em ambiente de aversão ao risco. Trump criticou o Fed pela queda expressiva das bolsas.",
-  "brasil": "O Copom optou por manter a Selic em 13,75% ao ano, destacando a necessidade de cautela frente à inflação persistente, pressão cambial e as incertezas externas, como o conflito no Oriente Médio. Juros elevados tiveram impacto misto na população, beneficiando parte da classe média que investe, mas também causando dificuldades para muitos. O Sinpro-DF destacou prejuízos associados a essa conjuntura econômica.",
-  "impacto_pessoal": "Juros elevados podem implicar custos maiores para financiamentos e crédito, afetando o orçamento familiar. Por outro lado, podem gerar rendimentos maiores para quem investe em títulos atrelados à Selic. A volatilidade e quedas nos mercados internacionais indicam necessidade de monitoramento constante das condições econômicas e cautela na tomada de decisões financeiras pessoais.",
+  "titulo": "Inflação acima do teto e balanço dos mercados da semana",
+  "resumo_executivo": "Edição de sábado: dados divulgados em 11/12 e fechamento de sexta-feira. IPCA de novembro foi 0,36%, com 4,82% em 12 meses. O Ibovespa perdeu 3% na semana.",
+  "mundo": "No fechamento de 11/12, S&P 500 avançou 0,28%, Nasdaq 1,09% e Dow Jones recuou 0,31%. Brent caiu cerca de 6%, para US$ 84,77, segundo Agência Brasil.",
+  "brasil": "A Selic permanece em 13,75% ao ano, decisão de 09/12. O IBC-Br cresceu 0,1% em outubro; não equivale ao PIB oficial. O Congresso concluiu a votação do pacote fiscal, com PEC promulgada e projeto de arrecadação encaminhado à sanção.",
+  "impacto_pessoal": "Inflação reduz poder de compra; juros altos encarecem crédito e influenciam a remuneração de aplicações pós-fixadas.",
   "pontos_atencao": [
-    "Manutenção da Selic em 13,75% e seu impacto na inflação e crédito no Brasil.",
-    "Pressão cambial e valorização do dólar frente ao real em contexto de aversão ao risco.",
-    "Queda nas bolsas internacionais pelo receio de alta de juros e a influência da inteligência artificial.",
-    "Conflito no Oriente Médio como fator de risco global e local para a economia e mercados."
+    "Inflação em 12 meses acima de 4,5%.",
+    "Efeitos do ajuste fiscal dependem da execução.",
+    "Próximo pregão regular na segunda-feira, 14/12."
   ],
-  "atualizado_em": "2026-12-11T09:02-03:00",
-  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
+  "atualizado_em": "2026-12-12T08:19-03:00",
+  "base": "Fontes consultadas: Ministério da Fazenda, Agência Brasil, UOL e ANBIMA; datas de referência explicitadas.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "BC mantém juros em 13,75% e Galípolo termina mais um ano dando prejuízos ao país - Sinpro-DF",
-      "fonte": "Sinpro-DF",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3dLWGpmeDE1LVluRlVCQk9FTnkzcFljOExkaEFOalppamVOb0p2OWRBcGpVODYtMk9veDhBbmJubEdocFRHcUdCWTVGRVBXbVhpaEwzX1R6M2ZxblVvXzNGa3hkV1NaaGxyRDJITkxfVHFkY0FONXFsbTN3OFROZ05MVkN4TzdmeHRGa2VwcmpSX21uU09TTmNiZDB1WDJ1Ukc2Sk5Yekc5YTQ?oc=5",
-      "publicado": "Thu, 10 Dec 2026 22:50:58 GMT"
+      "titulo": "IPCA de novembro: 0,36%; acumulado em 12 meses chega a 4,82%",
+      "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/inflacao/2026/informativo-ipca-nov2026.html/view",
+      "fonte": "Ministério da Fazenda",
+      "publicado": "Fri, 11 Dec 2026 16:26:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Copom mantém Selic em 13,75% ao ano e reforça cautela com a inflação - Portal do Agronegócio",
-      "fonte": "Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYmpFU3dtODRLcENlcE1ZamN3X01fSkFLcHA3bU1acHZlM2NjcmVnZHcwRnk3R3NiR0tGWkFDZjkxRXNRYlppSUhEUG5VbjQ0TFl1dFp3Ui1pYjMyVUZ4cEhsVlppZ3F1aFJOZ1dtdWtvaDBuQjZqdllFaHRwcXFBVjA5RzQyb3lDU0hWWTlsUy1senJEWjlJVHI2c0l1ZVVyVWIteXh4RzhRelJrYjhORC04a0VhZmhuZ1hZTXNXZk0temE4dkVDdzBVWnEyOE1hdFY5RHVvOGhfYlk?oc=5",
-      "publicado": "Thu, 10 Dec 2026 14:15:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Fed sobe juros e Copom mantém taxa Selic. O que esperar dos investimentos em 2027? - InvesTalk",
-      "fonte": "InvesTalk",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQmMyc3VTdGJGdjZzN09Rd0hCTW5Sc0wzblN5QWp4U0Q0Q2FGbVA4Y3BpRjAwTTBBa0lqQ20zakFlZ2pIaWRrdE01TzhkM193THU5WlJURVhhOFRvZHFORlJobmo3S0hUbU9VTHlxdVd3MEJ2Ml9Nbm0yWnFTY1ZQMlFqaFYzcE10eXNzT0x0a1FfSzJzUTIwYlFmZUtlaGE1NTRhSzZmZVM3QjdlZUJHbG9wZGZVd3FwX0J4enprREhZLUZQ?oc=5",
-      "publicado": "Thu, 10 Dec 2026 14:54:53 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Copom mantém Selic em 13,75% ao ano pela segunda vez consecutiva diante de pressão cambial, guerra no Oriente Médio e riscos inflacionários - Jornal Grande Bahia",
-      "fonte": "Jornal Grande Bahia",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSHlXMFd6c2xXSWVpTkcwS1pOX0daWE1CaUY4djJZS3R2bHhQYk9DWXVSQlNqTTN3SDJVVzVQUkxweHplSGw3OUFoNXFETlhFVS1rWkxpc1AzamhrUEwtSXNPSmxWY0I3WTdsUWV6aXFzSWdTY3lyZ0lwWU1pZFRaa3FWazBJNXFCV25zeExWTjZFR09oMkE5eVpULVdDX25waFVfWDB1QXRvWHV1UWx1ak9IMWJCcHdPZkxiWFBtSy14ejhjUU9kUEMxNlJISFl6eVpZbmVLbnRmUE8xMDdkSE5TSkdqN2VLSjUwRFJqUFY5MFphUThKV2dWX2dMSTczSlJjLWIxQktadw?oc=5",
-      "publicado": "Fri, 11 Dec 2026 06:00:33 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Juros altos no Brasil faz com que a classe média ganhe dinheiro - e também sofra com eles - BBC",
-      "fonte": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96THFRcW1YTWNqVnBZLU5xckh1ejdXR2lwVVpoRWJYWEdXVGx6NkdWaml0cTFxN3hnN2dpeWp5eW9pb0xmQXpZUVRIZkdEQ09wM3FwUFJ4d0VLMjlCV3NnV29vc9IBaEFVX3lxTE1YeDVyQlhyZlNybjZNUlRkcWtOZ2tJNWNqaUV3THdjXzlZZW1TVkpJMExYVDBxZWFoTm1ISk5nUVV5MnZMaU5GSnhobm5RM3NjS3BRYzZ4aE1QZ0pHVFlwQkZPanRKSko3?oc=5",
-      "publicado": "Thu, 10 Dec 2026 12:17:26 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco - Agência Brasil",
+      "titulo": "Dólar recua na sexta, mas sobe na semana; Congresso conclui votação do ajuste fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnJTYXdxdnBNN2VIVmxqbUJMYWlrWTBaRFpYMUR2MVZ0cHRXc2VSSTRBZzFoWE1JazdWdlRkTzN6b1EyaU5FbGZvRkhzN2M1OWJWcjVOVHFldF90YmJpcTAtSW4zWG5XdUczQUlNSWVHblZkb1paYktKalItNWFLSEZDUkE0UklNTE1mR0ZyVVN1SlhQMjdRSVAyTGdNVTVETFdma2FRaTVnckdMVTA2Yi1BdFc0VU41STloNnprQ3RWQQ?oc=5",
-      "publicado": "Thu, 10 Dec 2026 23:15:00 GMT"
+      "publicado": "Fri, 11 Dec 2026 22:49:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Trump culpa Fed por queda de 1.500 pontos e perda de US$ 2,3 trilhões nas bolsas de NY - BPMoney",
-      "fonte": "BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGhMX3h2R1haS2l2ZFlKalZQOHVTM21pZndWYW5GNFN0YUQ0X1JyNTZPeUVGUDlLcV83MFJxSExPX0JjOUVGTTNDN00xTnUtcmRlSXdZSW9saGtfOEJJVllZU2ZwX2tBbHJsRDFNOER5ZXBmOHUzMXRtXzF1aUpJeDU3QjVLNFBuUzhJcFZEdjRDVTRudm16Q3hyOFQ2MzEySmNvQVNQanEwUQ?oc=5",
-      "publicado": "Thu, 10 Dec 2026 21:15:00 GMT"
+      "titulo": "Fechamento de sexta: petróleo cai e Nasdaq avança",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/11/dolarbolsaibovespafechamento11dezembro2026.ghtm",
+      "fonte": "UOL",
+      "publicado": "Sat, 12 Dec 2026"
     },
     {
-      "area": "Mundo",
-      "titulo": "Bolsas da Europa caem com expectativas de novas altas de juros pelo Fed e BCE - Money Times",
-      "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50bnFiZk9QbmRzSkFkbkY0Z1lfY0xqTDAwVE9XM2VXV3l4NXNrU011ZlVkS3JUN3gxMG9yZTJTOVBrb3JTWnBTMkNodTRBOS03NlRXelUzalNvLXA1OXctUw?oc=5",
-      "publicado": "Thu, 10 Dec 2026 17:16:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "CPI: Inflação dos EUA desacelera em novembro, mas acumula alta de 3,7% em 12 meses - Money Times",
-      "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEJza1A4ekRuOGU4VmlLM1gxSUZVRm9SSl9saHU4dXg4b2thOS1TMGhZOFQyVm5yT1psNVZzajNINHRPVlhOYVBISnFrZGlQYW1iZE14NE5vZUpqb3lva0FsTUl6U2dZQVBMUVNkN1ltSDE0TjdjN25CT0l2SGZCMDZnSEd6QTkzZFotZkJZdXY0eUJoeGtWWkREWGhSc2JwUE81Z0RDS3VIamJVVHZMRGZZaF8?oc=5",
-      "publicado": "Thu, 10 Dec 2026 13:42:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Wall St registra forte queda com temores sobre IA e mercado vê mais altas de juros - Terra",
-      "fonte": "Terra",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUGhJSjBqc2pkMXNMS2lQZU9rdDNjM3pxM3hqZGFFQlhkc0xiRFEzWjVYWG1fZVAxRnhULXJoWkJGY21VemxTcm9Odzg2cklkUk1kMGtwc0g3UnQ3cVQ1RElMSW1FSmtMR0pLWTVaM3E2TkRVY2Z0QXlYdHlhZHM5clN3VmFZNDJ0SFVUNk1JX1gtMTc3Rk04SVZmRkFOenRnc2JhUFM0WXBEOEM0YmVsYk5PTlcwOHdWNXdJMm0tbEcwYzFzaS1TS1NkN2N1MU94V2l5OG9NbFdUOTVmOFJqOE5tdW82NHRGRmhDcU1KN1NUYmlv?oc=5",
-      "publicado": "Thu, 10 Dec 2026 21:17:00 GMT"
+      "area": "Brasil",
+      "titulo": "Copom mantém Selic em 13,75% na reunião de 9 de dezembro",
+      "url": "https://40graus.com.br/banco-central-mantem-selic-dezembro-2026/",
+      "fonte": "40 Graus",
+      "publicado": "Fri, 11 Dec 2026"
     }
   ]
 }
