@@ -1,7 +1,7 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 165174.375,
+      "valor": 165174.0,
       "unidade": "pontos",
       "referencia": "11/12/2026",
       "variacao": -0.24,
@@ -125,7 +125,7 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 165174.375
+          "valor": 165174.0
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
@@ -261,10 +261,10 @@
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3753.3999,
+      "valor": 3743.69995,
       "unidade": "US$",
       "referencia": "11/12/2026",
-      "variacao": 0.2,
+      "variacao": -0.06,
       "decimais": 2,
       "historico": [
         {
@@ -385,16 +385,16 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 3753.3999
+          "valor": 3743.69995
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 82.74,
+      "valor": 84.77,
       "unidade": "US$",
       "referencia": "11/12/2026",
-      "variacao": -8.25,
+      "variacao": -6.0,
       "decimais": 2,
       "historico": [
         {
@@ -515,22 +515,18 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 82.74
+          "valor": 84.77
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 46918.83,
+      "valor": 47667.18,
       "unidade": "US$",
-      "referencia": "11/12/2026",
-      "variacao": -6.95,
+      "referencia": "12/12/2026",
+      "variacao": 1.64,
       "decimais": 2,
       "historico": [
-        {
-          "data": "12/11/2026",
-          "valor": 73974.39
-        },
         {
           "data": "13/11/2026",
           "valor": 71371.98
@@ -645,7 +641,11 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 46918.83
+          "valor": 46899.54
+        },
+        {
+          "data": "12/12/2026",
+          "valor": 47667.18
         }
       ],
       "fonte_interna": "CoinGecko"
@@ -781,5 +781,5 @@
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-11T20:47-03:00"
+  "consultado_em": "2026-12-12T08:46-03:00"
 }

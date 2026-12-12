@@ -1,44 +1,87 @@
 {
-  "titulo": "Inflação acima do teto e balanço dos mercados da semana",
-  "resumo_executivo": "Edição de sábado: dados divulgados em 11/12 e fechamento de sexta-feira. IPCA de novembro foi 0,36%, com 4,82% em 12 meses. O Ibovespa perdeu 3% na semana.",
-  "mundo": "No fechamento de 11/12, S&P 500 avançou 0,28%, Nasdaq 1,09% e Dow Jones recuou 0,31%. Brent caiu cerca de 6%, para US$ 84,77, segundo Agência Brasil.",
-  "brasil": "A Selic permanece em 13,75% ao ano, decisão de 09/12. O IBC-Br cresceu 0,1% em outubro; não equivale ao PIB oficial. O Congresso concluiu a votação do pacote fiscal, com PEC promulgada e projeto de arrecadação encaminhado à sanção.",
-  "impacto_pessoal": "Inflação reduz poder de compra; juros altos encarecem crédito e influenciam a remuneração de aplicações pós-fixadas.",
+  "titulo": "Manutenção da Selic, juros reais e inflação geram desafios econômicos no Brasil e no mundo",
+  "resumo_executivo": "As manchetes recentes indicam uma manutenção da taxa Selic em 13,75% pelo Copom, colocando o Brasil em terceiro lugar no ranking mundial de maiores juros reais. Enquanto isso, a inflação no Brasil acelerou e a atividade econômica apresentou reação limitada, gerando incertezas sobre a política monetária. No cenário global, dirigentes do Fed alertam para uma inflação persistente nos EUA, defendendo possíveis novos aumentos de juros, enquanto bolsas asiáticas caem e dólar sobe no Brasil. Esta análise é baseada exclusivamente nos títulos e metadados das notícias e não em conteúdo completo.",
+  "mundo": "Nos EUA, membros do Federal Reserve manifestam preocupação com a inflação persistente, sugerindo continuidade em política de juros mais altos. Bolsas na Ásia caem devido a receios relacionados à inflação e inteligência artificial. O dólar aproxima-se de R$ 5,80 em meio a um ambiente global de aversão ao risco. O preço do ouro mostra oscilações contínuas, refletindo incertezas nos mercados internacionais.",
+  "brasil": "O Copom decidiu manter a Selic em 13,75%, refletindo um cenário de juros reais elevados, que colocam o Brasil em terceiro lugar globalmente. A inflação acelerou, mas a atividade econômica reagiu pouco, apontando para desafios na condução da política monetária. A incerteza sobre o ajuste fiscal impacta o câmbio e a bolsa de valores, que apresentaram queda. Relatos também destacam discussões sobre o que seria necessário para a inflação brasileira não estourar a meta de 2026.",
+  "impacto_pessoal": "Para investidores, a manutenção da Selic em patamar elevado significa persistência de juros atrativos em renda fixa, embora o cenário econômico com inflação acelerada e atividade enfraquecida gere cautela. Consumidores podem enfrentar pressões inflacionárias e impacto no custo de crédito. A volatilidade cambial e na bolsa afeta diretamente o poder de compra e investimentos diversificados.",
   "pontos_atencao": [
-    "Inflação em 12 meses acima de 4,5%.",
-    "Efeitos do ajuste fiscal dependem da execução.",
-    "Próximo pregão regular na segunda-feira, 14/12."
+    "Manutenção da Selic em 13,75% e seus efeitos na economia brasileira",
+    "Inflação em alta com resposta limitada da atividade econômica no Brasil",
+    "Alertas do Fed sobre inflação persistente nos Estados Unidos e possibilidade de novos aumentos de juros",
+    "Oscilações do dólar e bolsas que indicam incertezas no mercado doméstico e internacional"
   ],
-  "atualizado_em": "2026-12-12T08:19-03:00",
-  "base": "Fontes consultadas: Ministério da Fazenda, Agência Brasil, UOL e ANBIMA; datas de referência explicitadas.",
+  "atualizado_em": "2026-12-12T08:44-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "IPCA de novembro: 0,36%; acumulado em 12 meses chega a 4,82%",
-      "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/inflacao/2026/informativo-ipca-nov2026.html/view",
-      "fonte": "Ministério da Fazenda",
-      "publicado": "Fri, 11 Dec 2026 16:26:00 GMT"
+      "titulo": "Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana - InfoMoney",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGkyLTVUOWxFeUg2QXFvZVRzSWY3UDE4dTNhUkx4bHdWMF9JNTktYW4tMEw4MWhMd1RRcGo5dW94QWd3blFFOWI1Q0ZxeENfcENnYktKUnNoR1N5QWtqdmgxcHBYcFlJVXc5dm8ySGZ4RmhNVWR5djdOWUFFT3dIRzI0QURGWmFMQ1R0cFI4X0RLOFNLRTlkckZZeW1BNGdqZjAwSkNSVXpHMk9JQksw0gG0AUFVX3lxTE5taHE5QTI1TlJwTk0xRGhCc1lDcmRLN29GUVVhVFNDTjFaVWtpbG9ZQnBHNGJQTUVhUUUtQy1JUEJUaGV6MTlDNkh5dWNDX1hFQWFwS0dCMmlkYlBwaUh1ZmlfalphRjYzeU9nVHVNZzZiakVidVItaERGYnJZRVQ0X3RlU0lucGFjeWo5aWZSdkZjUkVwNDBtVVpXU0xkX0EtclVPaWptUHBGcU5BRWhDekI3Tw?oc=5",
+      "publicado": "Sat, 12 Dec 2026 10:00:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Dólar recua na sexta, mas sobe na semana; Congresso conclui votação do ajuste fiscal",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
-      "fonte": "Agência Brasil",
-      "publicado": "Fri, 11 Dec 2026 22:49:00 GMT"
+      "titulo": "Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista - Expressão Rondônia",
+      "fonte": "Expressão Rondônia",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdjByY3NqWkl6NFh1cDJZckhiajFMUTRyUE0wS29tYjY0LXI1Yjk1M1NMOEJ6d0RmM3IyQ1JscUs1cW5VWEhpOHpZcUdJTjkyc0hMUVcxWjlEOGpqcWtCSzQyQXotaVFRUnBtemdURjRfZHZGc0xNVGZSbG9YbDJDcHRNbmdpWVlRVWQ5UndqN3dVZWxveEdXdUp3MERKSHdJRXhNanZrU2pROVFFR2tJbHdzNGZsWkJsdjk4STItOTNJY1puZTNXQVVn?oc=5",
+      "publicado": "Sat, 12 Dec 2026 10:24:07 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Inflação acelerou e a atividade reagiu pouco. O que isso diz sobre a Selic? - InvesTalk",
+      "fonte": "InvesTalk",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGFQNkZiMEFCMnNXN0JtTmQzcmFEd18waFM4M1R1NnhRVmt1aS14bUdnZ0lva1NHNmRJSHNSRlJsbGJUekl0WXFQdGRhTzVJbUJOSDhRWlRWZHdUSlJTb1hXaXdndWFfZ05YRG5UOUtzdmF3d1U0MzBsX01CYWJJdGRXQmpwREt0RXl1VjQ3SFQwZS14SU1nZFVJTm9ZX0V6Z2psOEFpUVNLdEMtU2JacnBfak5sdWV0V0NR?oc=5",
+      "publicado": "Fri, 11 Dec 2026 13:59:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Um milagre de Natal: o que precisaria acontecer para a inflação brasileira não estourar a meta em 2026? - Seu Dinheiro",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYkdMai00c0dRM0lhZGZEa3ZRRzZvdDVnRlh1NXIwcnV4NEJHeUZjUEZ0akdJYjFlUW9JLWtSRzY5cDZpU2JYVTFfR3RDQ3c0VHROTDZkQW1LQjd0cm5UaW4xV2RXMmU3U01qeXluY1I2a3A5YWl0U21ITDJDYldQTFYxODdIcmtIRE5rd1FXMTYxTlVJelJuWTh4Rndud1paOC0tSk9oZ25IeHlQdVVxMGFsZm0wbFp4b2ZIdmFRRDhXMU1BN3RwbEtqeHFtUnBCeWdFVTNaN3M3OEV4d3BYSVM1WQ?oc=5",
+      "publicado": "Fri, 11 Dec 2026 19:44:01 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Selic fica em 13,75%; o que muda para quem investe em renda fixa? - Times Brasil | CNBC",
+      "fonte": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTm5NOHI4Qkxpek5rUTF0bjRBZmRNY3E4YXJZZ2F2M1FDbnF4ZFE1YUZsaFppOEUyRmVnQ3Q0VWVZQUV5QnVEQWZVRmFKbnpuTjhuQldBZFk5c0k3T29mUE9DdVFYUTlQOGxlTmdPVWtvMFB1M3p6NDQwcExFOWdFUDQxNFRFMlREdDJvZ0hWUmdyNXZROEF0WVRSRTBCY083UXhIZjduLXZuUXYtT0hEWHd2Y0Z6LUk?oc=5",
+      "publicado": "Sat, 12 Dec 2026 02:59:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Fechamento de sexta: petróleo cai e Nasdaq avança",
-      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/11/dolarbolsaibovespafechamento11dezembro2026.ghtm",
-      "fonte": "UOL",
-      "publicado": "Sat, 12 Dec 2026"
+      "titulo": "Dirigentes do Fed alertam para inflação persistente nos EUA. Goolsbee defende novos aumentos de juros - ADVFN",
+      "fonte": "ADVFN",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcEN4eWhsZG1wVm00MmtTYTN4TzdNT0hMdWk4TXhSZjVPYzJDTnFicWcySXc0X2hzTUlFTDZQOVhwYWhMQko3NlpPWFh4dzM4OWR6cDQ0eGk2MFBzYzRISF9uZGlQQUgtdzJtaGMzd3phRm1QOFpvSzJyT2UzWlpXbFZnem5HSDF4Z2MtdGZUWlZVUnlIb01Mbk9rbElwSU1sOVU2dVFMc09HeW5nRTFrSmNLUG91LTE4dXhON3g1WjlvS3pfamJhZFRWMXk2RXV3OFE?oc=5",
+      "publicado": "Fri, 11 Dec 2026 17:56:57 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Copom mantém Selic em 13,75% na reunião de 9 de dezembro",
-      "url": "https://40graus.com.br/banco-central-mantem-selic-dezembro-2026/",
-      "fonte": "40 Graus",
-      "publicado": "Fri, 11 Dec 2026"
+      "area": "Mundo",
+      "titulo": "Dólar fecha a R$ 5,78 e Bolsa cai 1,51% com incertezas sobre ajuste fiscal - A Crítica de Campo Grande",
+      "fonte": "A Crítica de Campo Grande",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ld0h4Tm9YcXFLcjN4amJSRVpHSHIyRm5iclpJWlZlZWw5ZDJkdWpBZ1FRQmlRWktCeGtVMXNUN0J6MXJoNWJCVjNWQ1o2TjI2NUhRQWhveENWY19LWkVMcXV1RElRZTRnQTJsVGdXckhaby1hR1E?oc=5",
+      "publicado": "Fri, 11 Dec 2026 17:25:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Bolsas da Ásia despencam com temor sobre IA e inflação persistente nos EUA - BPMoney",
+      "fonte": "BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnBKWFVjUW1JRmxkQmxDYXdXLXY5ck5fOXhwd3pZUXg1YTFhTDRzVUV6aF9FcmRTWG1IZTIwLUE1RVM4dGFLcnVjcXJlQTZZbG1rbi1OLWN2VzBDUTF6U1I1UXNEN0NDczVZYUVYYktsOFExZDRFQWozdDJ4eWZ6ZUZ5SF9QMVlYd1plUW5rT3I4MTBDUmlNVmdveUduTmVrUjRnTg?oc=5",
+      "publicado": "Fri, 11 Dec 2026 16:16:53 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco - Contadores.cnt.br",
+      "fonte": "Contadores.cnt.br",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORHNXRUxtZWhsSnpPT2xNdnJTc3poS2t3WWxtbEF3eEVzSnJfRGlCR3RMRW0wYmlTUkNxV2xFRzgxYl9CZks2QWVCMzJydVUtVHNMcnA0ckVEdV8td2psa3BKZlgxVnhvQzVlT09RRXBwTHNNcjVlLVk3VTZhODlURHUwT3BEM0NJY000WHppdG02VmMxaGpWMEN1SlNUaHRPZGFlSGtsSndsTFFFWm43ZHUtbkRVNlItMGNqMzBpQlhRTWtoVUZBam5ZTXRaVEFFYUE?oc=5",
+      "publicado": "Fri, 11 Dec 2026 11:46:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Uma semana de oscilações contínuas nos preços mundiais do ouro. - Vietnam.vn",
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTVmV2JUZ3N2NTRTc2pmb05jMVdWb2JCdnp5c0JDamM1djVybHM1LU12UWlZdHNRaVVSMFpzWDZMZzZ6SmZ3U2hZeWVrdHVTUGE1dzFJV1c2WlhQRmpMb0N1WHFxcFdyY3ZxWjR0Y1JybjFKYzlPSkxIaVRNU3M0VQ?oc=5",
+      "publicado": "Sat, 12 Dec 2026 06:44:01 GMT"
     }
   ]
 }
