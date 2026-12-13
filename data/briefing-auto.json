@@ -1,41 +1,76 @@
 {
-  "atualizado_em": "2026-12-13T08:16-03:00",
+  "atualizado_em": "2026-12-13T08:51-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "Análise de domingo: por que dólar e Bolsa caíram juntos na sexta-feira",
-      "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/13/por-que-dolar-caiu-mesmo-dia-bolsa",
-      "fonte": "TV Sim Brasil",
-      "publicado": "2026-12-13"
+      "titulo": "Onde investir em 2027: renda fixa e Bolsa seletiva - SpaceMoney",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYVlWX1hKUloyazBQOXFfQTgxdDY5d1k1ejlLWHJKMS16a25TYy1TeUVPRHROcEJ0WHRhNm55d1RzSEd0c3NaTnBCWjJEN2NuUHl4Q1B2N2NwTThUNF9EUGo5RmN5LTdHZkMtREVUMzlsZnRCeE5lalBpM2ZkMnBLck1na0hORGtDeXRHcjN1TkJPVXM?oc=5",
+      "fonte": "SpaceMoney",
+      "publicado": "Sun, 13 Dec 2026 11:19:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Balanço semanal: Ibovespa perdeu 3%",
-      "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils/",
-      "fonte": "Money Times",
-      "publicado": "2026-12-12"
+      "titulo": "Estagflação no Brasil: risco aumenta para 2027 | 40graus - 40graus.com.br",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZM3VDb1JUTEJac1dGSVRXNEFBa1pqRlpSc0pPVklKd05UWWliejJQMnZRTEM0ZUpaWUNPUmVuOFQtS05fU25GZnlSMHZwMzJ1VFJRUHU1c1l0SVlrcm9TVjhJREltdzg5bm9kaFVGaGd6SzFi?oc=5",
+      "fonte": "40graus.com.br",
+      "publicado": "Sat, 12 Dec 2026 16:52:56 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "IPCA de novembro: 0,36%; acumulado em 12 meses: 4,82%",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/inflacao-fica-em-0-36-em-novembro",
-      "fonte": "Agência Gov / IBGE",
-      "publicado": "2026-12-11"
+      "titulo": "Ibovespa na semana cai 3% e fecha aos 165 mil pontos; veja o que pesou e quanto R$ 10 mil perderam - melhorinvestimento.net",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wZnNzNGZWUWR1R25nLVVmVC12QlBLSUh4ZkJxZXlRbVdtTUE0cDBWQ091a2hBOUVGb2EtS091MWtZMkNFQlhiTzNfeXFaeFFVRDY2VE45QmsyTFFHOTF6bjlmZlQxR04yT3RySUc1c1NMUQ?oc=5",
+      "fonte": "melhorinvestimento.net",
+      "publicado": "Sat, 12 Dec 2026 19:02:40 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Pobreza no Brasil e na Argentina: por que a comparação falha - SpaceMoney",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVFVsdTNrc3Y3NjVKeU52aWFNOGRMTlQySlBCb3lVcUFfc045ZFdZQXpGdVMxWGtYeUFyQWNpWl9kS2hlZXZMMzJuZVRtX2FFLXJJNDR6cmpXTWRHbVJhNmtwc3RaMVRiWDRSWU44Y3hZVUlVTUl5OFlHbWROa0E?oc=5",
+      "fonte": "SpaceMoney",
+      "publicado": "Sun, 13 Dec 2026 08:44:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Thrillers setentistas que marcaram o cinema - SpaceMoney",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSk1xcGxLUC1nX2FuOTcxUHpyRTlNblNRclJSMktwaVFMeFo4MHp1ZE9FR1puZG1tUnp6VGxNR01YNGE5VTFBSzRoSW1MZG5tbVo2YmtQcWFJZTFscGRKWU1IWmpEY293bXRYMTBnZVZ4Qi1lWVQwVUdOeU1ma3J5NlJJbEE3cGo0Z1VRLUoxT3prNVAtUGptWXRoZGhGM1dPdFRZZw?oc=5",
+      "fonte": "SpaceMoney",
+      "publicado": "Sun, 13 Dec 2026 11:45:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Fechamento de sexta: petróleo em queda e bolsas americanas mistas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
-      "fonte": "Agência Brasil",
-      "publicado": "2026-12-11"
+      "titulo": "Fed pode precisar ser mais agressivo se inflação piorar, diz Goolsbee - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNEFOWUY1aEw2VzItT0Qtb3RxMU9RcDNYdmRCUjJ1UmcwelFab0RveVIzc0drX0NWZ3FRV1pnb181NmtMcjhwZnlXRUQ1ZWt1aVlMc0NSM0N3OVp3clNwYTVBOXh6bGI2ZWRaekVBdHdPX3c3NkFzRTFFZXZhbURIWFk4X2NFT0ltM3FaT1dvamI5SkpJeER1ZUNxc1NWXy1odkFJMWNSMTg3RWxYOEZVTWRrVTRVT19qMnA5bWNXZUZtTFVoZ1E?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado": "Sat, 12 Dec 2026 18:02:03 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Copom manteve a meta Selic em 13,75%",
-      "url": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?numero=46470&tipo=Comunicado",
-      "fonte": "Banco Central",
-      "publicado": "2026-12-09"
+      "area": "Mundo",
+      "titulo": "A inflação persistente coloca o BCE em risco de uma terceira subida das taxas de juro. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFRHajZFQjRXbjNpMHh2M3Z5WkZvamk0blBXSXQydG9QakkzcHVJdDFtaFVCV29JRms4eGxWeVRUaDFuOGYycjhOMDNXVzlVbTUzZHRLclNKb0lSYTNLMFljRDYzOUhCZjBod2NIdl9aczlXUE1xNWhDczZNenpYWFlfdUlldHhoZjh6eEpmc2xPMlpMc2c?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "Sun, 13 Dec 2026 11:07:04 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Como a taxa de juros nos EUA pressiona a economia brasileira - Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3BtNXRtNEtaZnZVdW5LUlZzaXV0SG9aTDNESkdON1oxc2VMaFVHYnN4Z2FpczRnLUUyX1RmdWZZX2phQ2VLWGFSVlZaS3lCaHpzN0lJZmNUQ2ZyTXpMNk9jYUNLWi1TbEhieHprTTdEZzd1ZktCRXA2WUoyRElLZUc3amxsQnIzM29qMWtva2JxWldVNFdCT0FR?oc=5",
+      "fonte": "Metrópoles",
+      "publicado": "Sun, 13 Dec 2026 07:25:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "S&P 500 precisaria cair 10% para o FED mudar sua política, diz especialista - Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWFFQVXVLbkkzZGVJUmdpTElsd3VXTHE5Y2NaMFNwX3VFY2NUaG9YR1Nla2dLa2IyT2xrNHlEbW4xY0NUanJEa2pYQUxZS2R2S081aXBnbEN5X3lKUmVQRnFhX3AyRmZhQ0NZUi16UXJ1UXdXSlpEUG5vUWs4N2hXSEk4V2NKaFJMSHQ1ZHAtbWJmN2pkWDdVdldXUmVHZ1pGR2pWREg3Q212aDdkTVNnR1BsZjJySEVIWGYyVjVhenoyU2JFc19BZktMejY?oc=5",
+      "fonte": "Tribuna do Sertão",
+      "publicado": "Sat, 12 Dec 2026 18:34:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar fecha a R$ 5,75, mas acumula alta de 0,74% na semana - Notícia Toda Hora",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHhYdE5VbmEzUnhfVXZUY1ZJbXJRemUtNHM5bkxBYjVlZFUyYXdwTURNV01jdWtNc1ljWVUtNjNHblRYb2RtS2tNeGV6M0RVYmRrbnIyOXZEWTdab2xBcVJCc2lzakRFdDd0eFI2Mlk2VkhQSlMtSHZGTW80OXBrUmhnT2p4QkJGeGE5cHJB?oc=5",
+      "fonte": "Notícia Toda Hora",
+      "publicado": "Sat, 12 Dec 2026 16:35:00 GMT"
     }
   ]
 }

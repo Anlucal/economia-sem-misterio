@@ -1,51 +1,87 @@
 {
-  "titulo": "Semana à frente: inflação, juros e atividade",
-  "resumo_executivo": "Edição de domingo, 13/12. Sem pregão regular hoje. O IPCA de novembro foi de 0,36% e a inflação em 12 meses chegou a 4,82%. O Copom manteve a meta Selic em 13,75% em 09/12.",
-  "mundo": "No fechamento de 11/12, o Brent caiu cerca de 6%, o Nasdaq avançou 1,09%, o S&P 500 subiu 0,28% e o Dow Jones recuou 0,31%.",
-  "brasil": "Na sexta-feira, o dólar fechou a R$ 5,7503 e o Ibovespa a 165.174,38 pontos. Na semana, segundo a Agência Brasil, o dólar subiu 0,74% e a Bolsa perdeu 3%. A agenda do BC prevê Focus em 14/12, ata do Copom em 15/12 e Relatório de Política Monetária em 17/12.",
-  "impacto_pessoal": "Juros elevados encarecem o crédito; inflação reduz o poder de compra. A trajetória futura dos juros depende de novos dados e não está garantida.",
+  "titulo": "Perspectivas econômicas para 2027: investimentos, desafios brasileiros e cenário global",
+  "resumo_executivo": "Com base nas manchetes coletadas, em 2027 o Brasil enfrenta dúvidas sobre onde investir, com recomendações para renda fixa e seleção na Bolsa. O risco de estagflação aumenta no país. O Ibovespa caiu 3% na última semana, impactando investidores. Comparações de pobreza com a Argentina são questionadas. Globalmente, autoridades como o Fed consideram ações mais agressivas se a inflação persistir. O BCE também pode subir juros. A taxa americana influencia a economia brasileira e a bolsa americana precisa corrigir para alterar política.",
+  "mundo": "Globalmente, o Federal Reserve dos EUA sinaliza que pode aumentar a intensidade do aperto monetário caso a inflação piore, enquanto o Banco Central Europeu enfrenta pressão para uma terceira elevação dos juros devido à inflação persistente. O desempenho do S&P 500 é monitorado como indicador para mudanças na política do Fed. O dólar tem valorização recente frente ao real, refletindo dinâmica dos mercados internacionais.",
+  "brasil": "No Brasil, a discussão sobre investimentos para 2027 indica preferência por renda fixa e escolhas seletivas na bolsa, em um cenário de incertezas. A bolsa brasileira, por sua vez, recuou 3% na última semana, trazendo perdas para investidores. A crescente preocupação com risco de estagflação eleva o desafio econômico. Comparações entre pobreza brasileira e argentina são consideradas inadequadas, sugerindo necessidade de análise contextualizada.",
+  "impacto_pessoal": "Investidores e cidadãos brasileiros devem considerar o ambiente de risco crescente com possível estagflação e volatilidade do mercado acionário. A atenção deve ser dada a escolhas seletivas na bolsa e opções de renda fixa. Internamente, os desafios sociais como pobreza exigem olhar atento para políticas públicas e seus efeitos. Externamente, decisões econômicas em grandes economias afetarão o custo do dinheiro e o câmbio no Brasil.",
   "pontos_atencao": [
-    "14/12: Focus",
-    "15/12: ata do Copom",
-    "17/12: Relatório de Política Monetária"
+    "Risco crescente de estagflação no Brasil em 2027 e seus efeitos econômicos.",
+    "Queda recente no Ibovespa com impacto em patrimônios de investidores.",
+    "Possibilidade de aumentos adicionais nas taxas de juros pelo Fed e BCE devido à inflação.",
+    "Interações entre política monetária dos EUA e economia brasileira, incluindo efeito cambial e bolsa local."
   ],
-  "atualizado_em": "2026-12-13T08:16-03:00",
-  "base": "Fontes consultadas: Banco Central, IBGE via Agência Gov, Agência Brasil, Money Times e TV Sim Brasil. Datas originais preservadas.",
+  "atualizado_em": "2026-12-13T08:51-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Análise de domingo: por que dólar e Bolsa caíram juntos na sexta-feira",
-      "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/13/por-que-dolar-caiu-mesmo-dia-bolsa",
-      "fonte": "TV Sim Brasil",
-      "publicado": "2026-12-13"
+      "titulo": "Onde investir em 2027: renda fixa e Bolsa seletiva - SpaceMoney",
+      "fonte": "SpaceMoney",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYVlWX1hKUloyazBQOXFfQTgxdDY5d1k1ejlLWHJKMS16a25TYy1TeUVPRHROcEJ0WHRhNm55d1RzSEd0c3NaTnBCWjJEN2NuUHl4Q1B2N2NwTThUNF9EUGo5RmN5LTdHZkMtREVUMzlsZnRCeE5lalBpM2ZkMnBLck1na0hORGtDeXRHcjN1TkJPVXM?oc=5",
+      "publicado": "Sun, 13 Dec 2026 11:19:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Balanço semanal: Ibovespa perdeu 3%",
-      "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils/",
-      "fonte": "Money Times",
-      "publicado": "2026-12-12"
+      "titulo": "Estagflação no Brasil: risco aumenta para 2027 | 40graus - 40graus.com.br",
+      "fonte": "40graus.com.br",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZM3VDb1JUTEJac1dGSVRXNEFBa1pqRlpSc0pPVklKd05UWWliejJQMnZRTEM0ZUpaWUNPUmVuOFQtS05fU25GZnlSMHZwMzJ1VFJRUHU1c1l0SVlrcm9TVjhJREltdzg5bm9kaFVGaGd6SzFi?oc=5",
+      "publicado": "Sat, 12 Dec 2026 16:52:56 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "IPCA de novembro: 0,36%; acumulado em 12 meses: 4,82%",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/inflacao-fica-em-0-36-em-novembro",
-      "fonte": "Agência Gov / IBGE",
-      "publicado": "2026-12-11"
+      "titulo": "Ibovespa na semana cai 3% e fecha aos 165 mil pontos; veja o que pesou e quanto R$ 10 mil perderam - melhorinvestimento.net",
+      "fonte": "melhorinvestimento.net",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wZnNzNGZWUWR1R25nLVVmVC12QlBLSUh4ZkJxZXlRbVdtTUE0cDBWQ091a2hBOUVGb2EtS091MWtZMkNFQlhiTzNfeXFaeFFVRDY2VE45QmsyTFFHOTF6bjlmZlQxR04yT3RySUc1c1NMUQ?oc=5",
+      "publicado": "Sat, 12 Dec 2026 19:02:40 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Pobreza no Brasil e na Argentina: por que a comparação falha - SpaceMoney",
+      "fonte": "SpaceMoney",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVFVsdTNrc3Y3NjVKeU52aWFNOGRMTlQySlBCb3lVcUFfc045ZFdZQXpGdVMxWGtYeUFyQWNpWl9kS2hlZXZMMzJuZVRtX2FFLXJJNDR6cmpXTWRHbVJhNmtwc3RaMVRiWDRSWU44Y3hZVUlVTUl5OFlHbWROa0E?oc=5",
+      "publicado": "Sun, 13 Dec 2026 08:44:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Thrillers setentistas que marcaram o cinema - SpaceMoney",
+      "fonte": "SpaceMoney",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSk1xcGxLUC1nX2FuOTcxUHpyRTlNblNRclJSMktwaVFMeFo4MHp1ZE9FR1puZG1tUnp6VGxNR01YNGE5VTFBSzRoSW1MZG5tbVo2YmtQcWFJZTFscGRKWU1IWmpEY293bXRYMTBnZVZ4Qi1lWVQwVUdOeU1ma3J5NlJJbEE3cGo0Z1VRLUoxT3prNVAtUGptWXRoZGhGM1dPdFRZZw?oc=5",
+      "publicado": "Sun, 13 Dec 2026 11:45:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Fechamento de sexta: petróleo em queda e bolsas americanas mistas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
-      "fonte": "Agência Brasil",
-      "publicado": "2026-12-11"
+      "titulo": "Fed pode precisar ser mais agressivo se inflação piorar, diz Goolsbee - CNN Brasil",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNEFOWUY1aEw2VzItT0Qtb3RxMU9RcDNYdmRCUjJ1UmcwelFab0RveVIzc0drX0NWZ3FRV1pnb181NmtMcjhwZnlXRUQ1ZWt1aVlMc0NSM0N3OVp3clNwYTVBOXh6bGI2ZWRaekVBdHdPX3c3NkFzRTFFZXZhbURIWFk4X2NFT0ltM3FaT1dvamI5SkpJeER1ZUNxc1NWXy1odkFJMWNSMTg3RWxYOEZVTWRrVTRVT19qMnA5bWNXZUZtTFVoZ1E?oc=5",
+      "publicado": "Sat, 12 Dec 2026 18:02:03 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Copom manteve a meta Selic em 13,75%",
-      "url": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?numero=46470&tipo=Comunicado",
-      "fonte": "Banco Central",
-      "publicado": "2026-12-09"
+      "area": "Mundo",
+      "titulo": "A inflação persistente coloca o BCE em risco de uma terceira subida das taxas de juro. - Vietnam.vn",
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFRHajZFQjRXbjNpMHh2M3Z5WkZvamk0blBXSXQydG9QakkzcHVJdDFtaFVCV29JRms4eGxWeVRUaDFuOGYycjhOMDNXVzlVbTUzZHRLclNKb0lSYTNLMFljRDYzOUhCZjBod2NIdl9aczlXUE1xNWhDczZNenpYWFlfdUlldHhoZjh6eEpmc2xPMlpMc2c?oc=5",
+      "publicado": "Sun, 13 Dec 2026 11:07:04 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Como a taxa de juros nos EUA pressiona a economia brasileira - Metrópoles",
+      "fonte": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3BtNXRtNEtaZnZVdW5LUlZzaXV0SG9aTDNESkdON1oxc2VMaFVHYnN4Z2FpczRnLUUyX1RmdWZZX2phQ2VLWGFSVlZaS3lCaHpzN0lJZmNUQ2ZyTXpMNk9jYUNLWi1TbEhieHprTTdEZzd1ZktCRXA2WUoyRElLZUc3amxsQnIzM29qMWtva2JxWldVNFdCT0FR?oc=5",
+      "publicado": "Sun, 13 Dec 2026 07:25:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "S&P 500 precisaria cair 10% para o FED mudar sua política, diz especialista - Tribuna do Sertão",
+      "fonte": "Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWFFQVXVLbkkzZGVJUmdpTElsd3VXTHE5Y2NaMFNwX3VFY2NUaG9YR1Nla2dLa2IyT2xrNHlEbW4xY0NUanJEa2pYQUxZS2R2S081aXBnbEN5X3lKUmVQRnFhX3AyRmZhQ0NZUi16UXJ1UXdXSlpEUG5vUWs4N2hXSEk4V2NKaFJMSHQ1ZHAtbWJmN2pkWDdVdldXUmVHZ1pGR2pWREg3Q212aDdkTVNnR1BsZjJySEVIWGYyVjVhenoyU2JFc19BZktMejY?oc=5",
+      "publicado": "Sat, 12 Dec 2026 18:34:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar fecha a R$ 5,75, mas acumula alta de 0,74% na semana - Notícia Toda Hora",
+      "fonte": "Notícia Toda Hora",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHhYdE5VbmEzUnhfVXZUY1ZJbXJRemUtNHM5bkxBYjVlZFUyYXdwTURNV01jdWtNc1ljWVUtNjNHblRYb2RtS2tNeGV6M0RVYmRrbnIyOXZEWTdab2xBcVJCc2lzakRFdDd0eFI2Mlk2VkhQSlMtSHZGTW80OXBrUmhnT2p4QkJGeGE5cHJB?oc=5",
+      "publicado": "Sat, 12 Dec 2026 16:35:00 GMT"
     }
   ]
 }
