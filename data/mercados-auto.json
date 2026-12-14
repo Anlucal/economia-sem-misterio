@@ -261,16 +261,12 @@
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3743.69995,
+      "valor": 3742.5,
       "unidade": "US$",
-      "referencia": "11/12/2026",
-      "variacao": -0.06,
+      "referencia": "14/12/2026",
+      "variacao": -0.03,
       "decimais": 2,
       "historico": [
-        {
-          "data": "30/10/2026",
-          "valor": 3898.8999
-        },
         {
           "data": "02/11/2026",
           "valor": 3969.6001
@@ -386,21 +382,21 @@
         {
           "data": "11/12/2026",
           "valor": 3743.69995
+        },
+        {
+          "data": "14/12/2026",
+          "valor": 3742.5
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 83.04,
+      "valor": 83.49,
       "unidade": "US$",
-      "referencia": "11/12/2026",
-      "variacao": -7.92,
+      "referencia": "14/12/2026",
+      "variacao": -1.51,
       "decimais": 2,
       "historico": [
-        {
-          "data": "30/10/2026",
-          "valor": 117.64
-        },
         {
           "data": "02/11/2026",
           "valor": 104.77
@@ -515,22 +511,22 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 83.04
+          "valor": 84.77
+        },
+        {
+          "data": "14/12/2026",
+          "valor": 83.49
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 47659.84,
+      "valor": 47698.95,
       "unidade": "US$",
-      "referencia": "13/12/2026",
-      "variacao": 1.52,
+      "referencia": "14/12/2026",
+      "variacao": 0.18,
       "decimais": 2,
       "historico": [
-        {
-          "data": "14/11/2026",
-          "valor": 68313.71
-        },
         {
           "data": "15/11/2026",
           "valor": 64120.24
@@ -645,7 +641,11 @@
         },
         {
           "data": "13/12/2026",
-          "valor": 47659.84
+          "valor": 47613.85
+        },
+        {
+          "data": "14/12/2026",
+          "valor": 47698.95
         }
       ],
       "fonte_interna": "CoinGecko"
@@ -781,5 +781,5 @@
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-13T08:51-03:00"
+  "consultado_em": "2026-12-13T23:33-03:00"
 }
