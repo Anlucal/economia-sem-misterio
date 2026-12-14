@@ -380,11 +380,11 @@
     },
     "dolar": {
       "nome": "Dólar comercial venda",
-      "valor": 5.7401,
+      "valor": 5.7407,
       "unidade": "R$/US$",
       "referencia": "11/12/2026",
-      "fonte": "Banco Central do Brasil",
-      "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
+      "fonte": "Banco Central / ANBIMA",
+      "url_fonte": "https://www.anbima.com.br/informacoes/indicadores/",
       "historico": [
         {
           "data": "29/10/2026",
@@ -504,7 +504,7 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 5.7401
+          "valor": 5.7407
         }
       ]
     }
