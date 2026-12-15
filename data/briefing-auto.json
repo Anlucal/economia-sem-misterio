@@ -1,76 +1,41 @@
 {
-  "atualizado_em": "2026-12-15T04:56-03:00",
+  "atualizado_em": "2026-12-15T08:18:00-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano - Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
-      "fonte": "Agência Brasil",
-      "publicado": "Mon, 14 Dec 2026 15:05:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado eleva previsão da inflação para 5,2% em 2026 - Portal Terra da Luz",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUDFGTm9YcHJLZnM5aTk4MEZHUGVxTnN2UklZcnJQdEhLd2FBeUE0d1F5Qm0wNjZ6LXhad3Vfc3BqNU9hR3pDRlZlMGFGeE5MTy15bjRCTFlnbkp1ZkFNY0JvckMtQ1dmTndXRUZ6ZEZfSjhiU0VHdGRucHdlYy1OQkhaR25tOVBkS1ZyeVktYTMzbWtCRFFtOS1TSVZxZDFKSk9TZm5Ic1NXbFZTUi1V?oc=5",
-      "fonte": "Portal Terra da Luz",
-      "publicado": "Mon, 14 Dec 2026 17:42:03 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
-      "fonte": "Nord Investimentos",
-      "publicado": "Mon, 14 Dec 2026 18:00:58 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado financeiro ajusta previsão da inflação para 5,2% em 2026 - Metrô News Jornal",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1VQnZ6NXlfb0g1c1lMdWttN1BpQzF6cUJINnplLXJPMUpidUVRWG9CZlRkVlgyQUNzb3RDZkhZbUNSZkFjMVhJamxrUGRTS3NuUkpNWDQ2UzBNeS1lb2hFMno5LWtPQjNjNm9EMEJNVVA3VHJ4bVh4djBqTDVLU3RtX0FPMFl3ZzQ5eVVab1pYZw?oc=5",
-      "fonte": "Metrô News Jornal",
-      "publicado": "Mon, 14 Dec 2026 16:03:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado financeiro eleva projeção da inflação para 5,2% em 2024 - jornaldearuja.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWo0ZVEzWmR1aTQ3ajd5QzZwaC1KUVlzcjNwTkRYdE5IMmFialZWTlVxVFV0dVBOSnFQRmpBOS03d3oxOWd3WnB6cmI3ZmpBV3NDRkJBeXY1TkJDWW1JWXV0N1E4MjhENFhKMmZDaGgxbFQ0NTMtdUhiV3NXc2YwY0E0ZkI3TzZVN19BWmFnSmRkZw?oc=5",
-      "fonte": "jornaldearuja.com",
-      "publicado": "Mon, 14 Dec 2026 16:05:31 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ouro fecha em queda de 1,45% com dólar forte e perspectiva de alta dos juros nos EUA - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlpTTVFHRTlSazhzQXJCTW5nbGZrbUtMWUNkbEtjdHNpYjhpOVZFbm5Oa3FQUGc5Z3VhSTNNTjZUR3BTX3o0VVBKR05xalRoVFBRRWpjVkJmb0lVeUwydDF5cXVHR2lVRTlOWGZsV1RPNzd6RHh0dGFNaHhwajJhSDBBS3VMRHZPb2w2VExPZEdibmExQXlCNktTcC02TzNBSmNqS1pGNTc0bkJobVpSU2dqVEE4bU0?oc=5",
-      "fonte": "Money Times",
-      "publicado": "Mon, 14 Dec 2026 19:29:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Enfoque - Informações Financeiras - Enfoque - Informações Financeiras",
-      "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQOVpkLVI1QXAzem5lVUVlOTBRM2Y1S2pEZjA4b0lXM3VUTi01MWZfNTF5R1dTSDhtaVF1aFpiSm5wdFUxeVVhc09HTEtYdUZvNTJkZFdqejE2Y1JoVVZtOTk5Rk05aVp5SWI5WGkyekk3UkhLMTh2WVZzUC1henFrMng0WGwxaUNCNnd2WmNwZDFhbVhCTWo1ZjEtbElFLWJIUnJfU0loNEVvLTBpOEZyM0gzSU1aVjdOYW11Z0E3Zmpwc0JQUUNhSDBGSVJnSXlhU3BHZHVaWURFUWVKaVlSX25WVTVsaF9YbGxfUEJaNEgwVDR1QWlQS09HMlN4NXVqR05wMncwUjZIV2R4UkR5TGlKRVAxOFJqc3M2M2RoN1VDSm4yTGRKcDNfQWZvSWhpaHNXUWFuZ2Rtbnh4dWpCM0hLNVpDV1FWZk5fa1dxRWRwR2k4TkN6NVprNUhwUkhuTkNrOFplZlhNdmxycERCa0IxRi1uN21qeEhLeHY2ZzdRenNtSGNHcDk5eXRDNFc3TURwQ0QxMWRDOWdjRWRubW1teEpDbWo2VDVGcFhMcktleDZPbXFNNW5XMFV4V3hXUDN3dVpiWEV3SEg3YVNXVExwc0NkQzdjbTJ4T080LVFhWF9oV0NrbllqYVNFVTRvcHRxVG9WZTlhVjdOb1BXMXhnZTJYY01IVXE1Nmk5R2piUXhwWVF6Vk5hNkF5VWY4UWhFWUhmWklGOTIyc3huSVBkWlpZeUFq?oc=5",
-      "fonte": "Enfoque - Informações Financeiras",
-      "publicado": "Mon, 14 Dec 2026 13:05:38 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Fed sinaliza novos esforços contra a inflação até 2027. Musalem considera juros ainda pouco restritivos nos EUA - ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY1lqQ0h3ZHp3UHBHN1VSbjBjTDBhLU5IR0MtbTgtVU5mMkl2M05GdnN0Y1NqSlRmUW5uTEc1UnJYUnhjZUxYMkFUcXcyaVVvcFVFU2NlUDhQREt6elQ0V1k5emFaelg1TnlaNDBnY0FWVHluOU9RWmxFMlF2ZktLSk9hQk1pUEYyNzBnY0Y3d0pENndmdVVDZW9DRjhJZnk1dFFoNzB0d2xvNnhLMEgyUWpJLWd6OXJmTW5ZYWNNUkVGQk1GaTQ3RHFSTW9WaUNaUVFQM080OTFoYWtSWW84?oc=5",
-      "fonte": "ADVFN",
-      "publicado": "Mon, 14 Dec 2026 16:07:57 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Mercado espera mais altas de juros nos EUA em 2027 e inflação brasileira acima do teto - Agrimidia",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWElXQU9FSnFMeFJmbng2Vzl5OXV5b05kZFNaLU90M2p1Sk9MQ1dDRjZPdVFxUDNveVFMM0hhQVYzc1AyZjE0TzFQVTM1dnBBY1htcWdLS1FQemJtQ3pneDdEQTRycWdUWmw2QjJHVVBWUHJZZkNXRjc1OXN1QmF4VHdnZG1OZnFsR01WWUtDYWtRWHVRc2sxM09RTnVmeDNuX3ppVVZnXzJDTk1ST3VqRHpZMWx3S3hZc05ENV9wVHNzMU90c1kxYk1yRlJTOWZuMlA4cm14dDZtVWNnT2c?oc=5",
-      "fonte": "Agrimidia",
-      "publicado": "Mon, 14 Dec 2026 11:31:44 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ibovespa cai pela terceira vez seguida e acompanha exterior; dólar sobe a R$ 5,77 - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdPWVJEMEdaMWRrVkJQSTJheHVVYjJvbldPRnBfN0dqVE0wcVlBQ1NQbERWU3E0NXhvT1hnam1fc0hSZG9iOTd2QlMwN0VMMjRxQTdRaldkQnA2bExtNjRxemNjeEI2blRhZldvdmY0R1A0RzVRUVJTem1jSmRqZVhobV9aS3MySmY1SU8waw?oc=5",
+      "titulo": "Ata do Copom e preços ao produtor nos EUA na agenda de 15/12",
       "fonte": "InfoMoney",
-      "publicado": "Mon, 14 Dec 2026 21:26:26 GMT"
+      "url": "https://www.infomoney.com.br/mercados/ata-copom-inflacao-eua-agenda-15122026/",
+      "publicado": "2026-12-15T06:04:00-03:00"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Trump e Xi têm negociações comerciais previstas no G20",
+      "fonte": "Reuters / UOL",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/trump-e-xi-assumem-protagonismo-no-g20-a-medida-que-tregua-comercial-se-aproxima-do-fim.htm",
+      "publicado": "2026-12-15T05:40:00-03:00"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Fechamento de 14/12: dólar sobe e Ibovespa recua",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+      "publicado": "2026-12-14T19:44:00-03:00"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Balança comercial: superávit de US$ 1,5 bilhão na segunda semana de dezembro",
+      "fonte": "MDIC",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/corrente-de-comercio-brasileira-fecha-a-segunda-semana-de-dezembro-em-us-18-5-bi/",
+      "publicado": "2026-12-14T15:36:00-03:00"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Focus de 14/12: projeção de inflação de 2026 sobe para 5,20%",
+      "fonte": "Banco do Brasil / InvesTalk",
+      "url": "https://investalk.bb.com.br/noticias/mercado/mercado-agora-14-12-26",
+      "publicado": "2026-12-14"
     }
   ]
 }
