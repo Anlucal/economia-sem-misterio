@@ -1,49 +1,87 @@
 {
-  "titulo": "Juros e comércio internacional no radar",
-  "resumo_executivo": "O mercado aguarda o Focus desta segunda e a ata do Copom nesta semana. A meta Selic segue em 13,75% ao ano. O G20 começa hoje na Flórida.",
-  "mundo": "O encontro do G20 e os dados americanos previstos para a semana podem influenciar expectativas. Não há resultado confirmado da cúpula nesta edição.",
-  "brasil": "O IPCA de novembro foi 0,36%, com 4,82% em 12 meses. Na sexta-feira, o Ibovespa fechou perto de 165.174 pontos. O Focus de hoje ainda não foi confirmado.",
-  "impacto_pessoal": "Juros elevados tendem a encarecer crédito; a inflação reduz o poder de compra. O câmbio pode influenciar preços de importados.",
+  "titulo": "Mercado eleva previsão da inflação para 5,2% em 2026 e acompanha ações em queda",
+  "resumo_executivo": "Segundo diversas manchetes coletadas em 14 de dezembro de 2026, o mercado financeiro brasileiro elevou a previsão da inflação para 5,2% neste ano. Além disso, o Ibovespa recuou pela terceira vez consecutiva, enquanto o dólar subiu para R$ 5,77. No cenário internacional, o preço do ouro caiu devido à valorização do dólar e expectativa de aumento nos juros nos EUA. O Federal Reserve sinalizou que continuará os esforços para conter a inflação em 2027, indicando que os juros ainda podem se tornar mais restritivos. A análise é baseada somente nas manchetes disponíveis, sem verificação detalhada dos dados completos.",
+  "mundo": "Globalmente, a economia apresenta pressão inflacionária que leva o Fed a manter sua política de juros restritivos com possíveis novos aumentos em 2027. O ouro desvalorizou, influenciado pelo dólar forte e perspectiva de volta da alta nas taxas americanas. Isso afeta os mercados globais, refletindo cautela e ajustes nas carteiras dos investidores.",
+  "brasil": "No Brasil, o mercado financeiro ajustou para cima a previsão da inflação para 5,2% em 2026, indicando preocupações com o controle dos preços. A taxa básica Selic permanece relevante para as decisões de investimento. A bolsa brasileira (Ibovespa) tem enfrentado queda pelo terceiro dia seguido, enquanto o dólar continua valorizado, impactando custos de importação e pressões de inflação.",
+  "impacto_pessoal": "Para os brasileiros, a elevação da previsão inflacionária pode significar aumento dos preços em geral, afetando o custo de vida. A valorização do dólar e a alta taxa Selic influenciam o custo de crédito e o rendimento de aplicações financeiras. A atenção deve estar voltada para ajustes orçamentários e análise das condições do mercado.",
   "pontos_atencao": [
-    "Focus de 14/12 ainda sem resultado confirmado",
-    "Ata do Copom nesta semana",
-    "G20 e comércio internacional"
+    "Previsão de inflação no Brasil aumentada para 5,2% em 2026.",
+    "Mercado acionário brasileiro em queda por três dias consecutivos.",
+    "Dólar valorizado acima de R$ 5,77, impactando preços e investimentos.",
+    "Fed mantém política de juros restritivos com possibilidade de novas altas em 2027."
   ],
-  "atualizado_em": "2026-12-14T08:10:00-03:00",
-  "base": "Curadoria editorial com fontes consultadas; dados de mercado de 11/12 identificados.",
+  "atualizado_em": "2026-12-15T04:56-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Mercado aguarda primeiro Focus após manutenção da Selic",
-      "url": "https://www.moneytimes.com.br/tempo-real-14-12-26-lils-davs/",
-      "fonte": "Money Times",
-      "publicado": "2026-12-14T06:00:00-03:00"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "G20 e ata do Copom estão no radar da semana",
-      "url": "https://economia.uol.com.br/colunas/por-dentro-da-bolsa/2026/12/14/ata-do-copom-varejo-nos-eua-e-encontro-de-trump-com-xi-marcam-a-semana-no-mercado.ghtm",
-      "fonte": "UOL",
-      "publicado": "2026-12-14"
+      "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano - Agência Brasil",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
+      "publicado": "Mon, 14 Dec 2026 15:05:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Agenda de segunda inclui Focus e G20",
-      "url": "https://www.spacemoney.com.br/economia/macroeconomia/agenda-mercado-focus-oracle-stf-escala-6x1/",
-      "fonte": "SpaceMoney",
-      "publicado": "2026-12-14T06:19:00-03:00"
+      "titulo": "Mercado eleva previsão da inflação para 5,2% em 2026 - Portal Terra da Luz",
+      "fonte": "Portal Terra da Luz",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUDFGTm9YcHJLZnM5aTk4MEZHUGVxTnN2UklZcnJQdEhLd2FBeUE0d1F5Qm0wNjZ6LXhad3Vfc3BqNU9hR3pDRlZlMGFGeE5MTy15bjRCTFlnbkp1ZkFNY0JvckMtQ1dmTndXRUZ6ZEZfSjhiU0VHdGRucHdlYy1OQkhaR25tOVBkS1ZyeVktYTMzbWtCRFFtOS1TSVZxZDFKSk9TZm5Ic1NXbFZTUi1V?oc=5",
+      "publicado": "Mon, 14 Dec 2026 17:42:03 GMT"
     },
     {
-      "titulo": "Indicadores",
-      "fonte": "ANBIMA",
-      "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "publicado": "2026-12-11"
+      "area": "Brasil",
+      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
+      "fonte": "Nord Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
+      "publicado": "Mon, 14 Dec 2026 18:00:58 GMT"
     },
     {
-      "titulo": "Fechamento e inflação",
-      "fonte": "Folha",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-desvalorizacao-da-moeda-no-exterior.shtml",
-      "publicado": "2026-12-11"
+      "area": "Brasil",
+      "titulo": "Mercado financeiro ajusta previsão da inflação para 5,2% em 2026 - Metrô News Jornal",
+      "fonte": "Metrô News Jornal",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1VQnZ6NXlfb0g1c1lMdWttN1BpQzF6cUJINnplLXJPMUpidUVRWG9CZlRkVlgyQUNzb3RDZkhZbUNSZkFjMVhJamxrUGRTS3NuUkpNWDQ2UzBNeS1lb2hFMno5LWtPQjNjNm9EMEJNVVA3VHJ4bVh4djBqTDVLU3RtX0FPMFl3ZzQ5eVVab1pYZw?oc=5",
+      "publicado": "Mon, 14 Dec 2026 16:03:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Mercado financeiro eleva projeção da inflação para 5,2% em 2024 - jornaldearuja.com",
+      "fonte": "jornaldearuja.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWo0ZVEzWmR1aTQ3ajd5QzZwaC1KUVlzcjNwTkRYdE5IMmFialZWTlVxVFV0dVBOSnFQRmpBOS03d3oxOWd3WnB6cmI3ZmpBV3NDRkJBeXY1TkJDWW1JWXV0N1E4MjhENFhKMmZDaGgxbFQ0NTMtdUhiV3NXc2YwY0E0ZkI3TzZVN19BWmFnSmRkZw?oc=5",
+      "publicado": "Mon, 14 Dec 2026 16:05:31 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ouro fecha em queda de 1,45% com dólar forte e perspectiva de alta dos juros nos EUA - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlpTTVFHRTlSazhzQXJCTW5nbGZrbUtMWUNkbEtjdHNpYjhpOVZFbm5Oa3FQUGc5Z3VhSTNNTjZUR3BTX3o0VVBKR05xalRoVFBRRWpjVkJmb0lVeUwydDF5cXVHR2lVRTlOWGZsV1RPNzd6RHh0dGFNaHhwajJhSDBBS3VMRHZPb2w2VExPZEdibmExQXlCNktTcC02TzNBSmNqS1pGNTc0bkJobVpSU2dqVEE4bU0?oc=5",
+      "publicado": "Mon, 14 Dec 2026 19:29:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Enfoque - Informações Financeiras - Enfoque - Informações Financeiras",
+      "fonte": "Enfoque - Informações Financeiras",
+      "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQOVpkLVI1QXAzem5lVUVlOTBRM2Y1S2pEZjA4b0lXM3VUTi01MWZfNTF5R1dTSDhtaVF1aFpiSm5wdFUxeVVhc09HTEtYdUZvNTJkZFdqejE2Y1JoVVZtOTk5Rk05aVp5SWI5WGkyekk3UkhLMTh2WVZzUC1henFrMng0WGwxaUNCNnd2WmNwZDFhbVhCTWo1ZjEtbElFLWJIUnJfU0loNEVvLTBpOEZyM0gzSU1aVjdOYW11Z0E3Zmpwc0JQUUNhSDBGSVJnSXlhU3BHZHVaWURFUWVKaVlSX25WVTVsaF9YbGxfUEJaNEgwVDR1QWlQS09HMlN4NXVqR05wMncwUjZIV2R4UkR5TGlKRVAxOFJqc3M2M2RoN1VDSm4yTGRKcDNfQWZvSWhpaHNXUWFuZ2Rtbnh4dWpCM0hLNVpDV1FWZk5fa1dxRWRwR2k4TkN6NVprNUhwUkhuTkNrOFplZlhNdmxycERCa0IxRi1uN21qeEhLeHY2ZzdRenNtSGNHcDk5eXRDNFc3TURwQ0QxMWRDOWdjRWRubW1teEpDbWo2VDVGcFhMcktleDZPbXFNNW5XMFV4V3hXUDN3dVpiWEV3SEg3YVNXVExwc0NkQzdjbTJ4T080LVFhWF9oV0NrbllqYVNFVTRvcHRxVG9WZTlhVjdOb1BXMXhnZTJYY01IVXE1Nmk5R2piUXhwWVF6Vk5hNkF5VWY4UWhFWUhmWklGOTIyc3huSVBkWlpZeUFq?oc=5",
+      "publicado": "Mon, 14 Dec 2026 13:05:38 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Fed sinaliza novos esforços contra a inflação até 2027. Musalem considera juros ainda pouco restritivos nos EUA - ADVFN",
+      "fonte": "ADVFN",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY1lqQ0h3ZHp3UHBHN1VSbjBjTDBhLU5IR0MtbTgtVU5mMkl2M05GdnN0Y1NqSlRmUW5uTEc1UnJYUnhjZUxYMkFUcXcyaVVvcFVFU2NlUDhQREt6elQ0V1k5emFaelg1TnlaNDBnY0FWVHluOU9RWmxFMlF2ZktLSk9hQk1pUEYyNzBnY0Y3d0pENndmdVVDZW9DRjhJZnk1dFFoNzB0d2xvNnhLMEgyUWpJLWd6OXJmTW5ZYWNNUkVGQk1GaTQ3RHFSTW9WaUNaUVFQM080OTFoYWtSWW84?oc=5",
+      "publicado": "Mon, 14 Dec 2026 16:07:57 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Mercado espera mais altas de juros nos EUA em 2027 e inflação brasileira acima do teto - Agrimidia",
+      "fonte": "Agrimidia",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWElXQU9FSnFMeFJmbng2Vzl5OXV5b05kZFNaLU90M2p1Sk9MQ1dDRjZPdVFxUDNveVFMM0hhQVYzc1AyZjE0TzFQVTM1dnBBY1htcWdLS1FQemJtQ3pneDdEQTRycWdUWmw2QjJHVVBWUHJZZkNXRjc1OXN1QmF4VHdnZG1OZnFsR01WWUtDYWtRWHVRc2sxM09RTnVmeDNuX3ppVVZnXzJDTk1ST3VqRHpZMWx3S3hZc05ENV9wVHNzMU90c1kxYk1yRlJTOWZuMlA4cm14dDZtVWNnT2c?oc=5",
+      "publicado": "Mon, 14 Dec 2026 11:31:44 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ibovespa cai pela terceira vez seguida e acompanha exterior; dólar sobe a R$ 5,77 - InfoMoney",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdPWVJEMEdaMWRrVkJQSTJheHVVYjJvbldPRnBfN0dqVE0wcVlBQ1NQbERWU3E0NXhvT1hnam1fc0hSZG9iOTd2QlMwN0VMMjRxQTdRaldkQnA2bExtNjRxemNjeEI2blRhZldvdmY0R1A0RzVRUVJTem1jSmRqZVhobV9aS3MySmY1SU8waw?oc=5",
+      "publicado": "Mon, 14 Dec 2026 21:26:26 GMT"
     }
   ]
 }

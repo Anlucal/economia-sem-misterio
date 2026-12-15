@@ -1,16 +1,12 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 165174.0,
+      "valor": 163550.0,
       "unidade": "pontos",
-      "referencia": "11/12/2026",
-      "variacao": -0.24,
+      "referencia": "14/12/2026",
+      "variacao": -0.98,
       "decimais": 2,
       "historico": [
-        {
-          "data": "29/10/2026",
-          "valor": 169186.0
-        },
         {
           "data": "30/10/2026",
           "valor": 167922.0
@@ -126,21 +122,21 @@
         {
           "data": "11/12/2026",
           "valor": 165174.0
+        },
+        {
+          "data": "14/12/2026",
+          "valor": 163550.0
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "sp500": {
-      "valor": 7066.16992,
+      "valor": 6984.58008,
       "unidade": "pontos",
-      "referencia": "11/12/2026",
-      "variacao": 0.28,
+      "referencia": "14/12/2026",
+      "variacao": -1.15,
       "decimais": 2,
       "historico": [
-        {
-          "data": "30/10/2026",
-          "valor": 7580.06982
-        },
         {
           "data": "02/11/2026",
           "valor": 7541.3999
@@ -256,21 +252,21 @@
         {
           "data": "11/12/2026",
           "valor": 7066.16992
+        },
+        {
+          "data": "14/12/2026",
+          "valor": 6984.58008
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3742.5,
+      "valor": 3732.69995,
       "unidade": "US$",
-      "referencia": "14/12/2026",
-      "variacao": -0.03,
+      "referencia": "15/12/2026",
+      "variacao": 1.17,
       "decimais": 2,
       "historico": [
-        {
-          "data": "02/11/2026",
-          "valor": 3969.6001
-        },
         {
           "data": "03/11/2026",
           "valor": 3940.3999
@@ -385,22 +381,22 @@
         },
         {
           "data": "14/12/2026",
-          "valor": 3742.5
+          "valor": 3689.6001
+        },
+        {
+          "data": "15/12/2026",
+          "valor": 3732.69995
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 83.49,
+      "valor": 84.91,
       "unidade": "US$",
-      "referencia": "14/12/2026",
-      "variacao": -1.51,
+      "referencia": "15/12/2026",
+      "variacao": 0.15,
       "decimais": 2,
       "historico": [
-        {
-          "data": "02/11/2026",
-          "valor": 104.77
-        },
         {
           "data": "03/11/2026",
           "valor": 103.6
@@ -515,22 +511,22 @@
         },
         {
           "data": "14/12/2026",
-          "valor": 83.49
+          "valor": 84.78
+        },
+        {
+          "data": "15/12/2026",
+          "valor": 84.91
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 47698.95,
+      "valor": 44187.33,
       "unidade": "US$",
-      "referencia": "14/12/2026",
-      "variacao": 0.18,
+      "referencia": "15/12/2026",
+      "variacao": -7.12,
       "decimais": 2,
       "historico": [
-        {
-          "data": "15/11/2026",
-          "valor": 64120.24
-        },
         {
           "data": "16/11/2026",
           "valor": 65305.28
@@ -645,22 +641,22 @@
         },
         {
           "data": "14/12/2026",
-          "valor": 47698.95
+          "valor": 47577.08
+        },
+        {
+          "data": "15/12/2026",
+          "valor": 44187.33
         }
       ],
       "fonte_interna": "CoinGecko"
     },
     "treasury10": {
-      "valor": 4.93,
+      "valor": 4.88,
       "unidade": "% a.a.",
-      "referencia": "2026-12-10",
-      "variacao": 0.2,
+      "referencia": "2026-12-11",
+      "variacao": -1.01,
       "decimais": 3,
       "historico": [
-        {
-          "data": "2026-10-28",
-          "valor": 5.05
-        },
         {
           "data": "2026-10-29",
           "valor": 4.98
@@ -776,10 +772,14 @@
         {
           "data": "2026-12-10",
           "valor": 4.93
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 4.88
         }
       ],
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-13T23:33-03:00"
+  "consultado_em": "2026-12-15T04:57-03:00"
 }

@@ -62,18 +62,10 @@
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "13/12/2026",
+      "referencia": "15/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "29/10/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "30/10/2026",
-          "valor": 13.75
-        },
         {
           "data": "31/10/2026",
           "valor": 13.75
@@ -249,6 +241,14 @@
         {
           "data": "13/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "14/12/2026",
+          "valor": 13.75
+        },
+        {
+          "data": "15/12/2026",
+          "valor": 13.75
         }
       ]
     },
@@ -256,18 +256,10 @@
       "nome": "CDI diário",
       "valor": 0.050788,
       "unidade": "% a.d.",
-      "referencia": "10/12/2026",
+      "referencia": "11/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
-        {
-          "data": "29/10/2026",
-          "valor": 0.050788
-        },
-        {
-          "data": "30/10/2026",
-          "valor": 0.050788
-        },
         {
           "data": "03/11/2026",
           "valor": 0.050788
@@ -375,25 +367,21 @@
         {
           "data": "10/12/2026",
           "valor": 0.050788
+        },
+        {
+          "data": "11/12/2026",
+          "valor": 0.050788
         }
       ]
     },
     "dolar": {
       "nome": "Dólar comercial venda",
-      "valor": 5.7407,
+      "valor": 5.768,
       "unidade": "R$/US$",
-      "referencia": "11/12/2026",
-      "fonte": "Banco Central / ANBIMA",
-      "url_fonte": "https://www.anbima.com.br/informacoes/indicadores/",
+      "referencia": "14/12/2026",
+      "fonte": "Banco Central do Brasil",
+      "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
-        {
-          "data": "29/10/2026",
-          "valor": 5.3738
-        },
-        {
-          "data": "30/10/2026",
-          "valor": 5.4206
-        },
         {
           "data": "03/11/2026",
           "valor": 5.4929
@@ -504,10 +492,14 @@
         },
         {
           "data": "11/12/2026",
-          "valor": 5.7407
+          "valor": 5.7401
+        },
+        {
+          "data": "14/12/2026",
+          "valor": 5.768
         }
       ]
     }
   },
-  "consultado_em": "2026-12-13T23:31-03:00"
+  "consultado_em": "2026-12-15T04:56-03:00"
 }
