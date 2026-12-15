@@ -261,10 +261,10 @@
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3732.69995,
+      "valor": 3727.5,
       "unidade": "US$",
       "referencia": "15/12/2026",
-      "variacao": 1.17,
+      "variacao": 1.03,
       "decimais": 2,
       "historico": [
         {
@@ -385,16 +385,16 @@
         },
         {
           "data": "15/12/2026",
-          "valor": 3732.69995
+          "valor": 3727.5
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 84.91,
+      "valor": 82.87,
       "unidade": "US$",
       "referencia": "15/12/2026",
-      "variacao": 0.15,
+      "variacao": -2.25,
       "decimais": 2,
       "historico": [
         {
@@ -515,16 +515,16 @@
         },
         {
           "data": "15/12/2026",
-          "valor": 84.91
+          "valor": 82.87
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 44187.33,
+      "valor": 44337.45,
       "unidade": "US$",
       "referencia": "15/12/2026",
-      "variacao": -7.12,
+      "variacao": -6.81,
       "decimais": 2,
       "historico": [
         {
@@ -645,7 +645,7 @@
         },
         {
           "data": "15/12/2026",
-          "valor": 44187.33
+          "valor": 44337.45
         }
       ],
       "fonte_interna": "CoinGecko"
@@ -781,5 +781,5 @@
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-15T04:57-03:00"
+  "consultado_em": "2026-12-15T05:43-03:00"
 }
