@@ -1,34 +1,41 @@
 {
-  "atualizado_em": "2026-12-16T08:16-03:00",
+  "atualizado_em": "2026-12-16T17:01-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
-      "area": "Brasil",
-      "titulo": "Ata de 15/12: Copom mantém cautela diante da inflação",
-      "url": "https://www.bcb.gov.br/publicacoes/atascopom",
-      "fonte": "Banco Central",
-      "publicado": "2026-12-15"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Ibovespa cai 0,66% e dólar fecha a R$ 5,771 em 15/12",
-      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/15/fechamento-dolar-bolsa-ibovespa-15-dezembro-2026.ghtm",
-      "fonte": "UOL",
-      "publicado": "2026-12-15"
+      "area": "Mundo",
+      "titulo": "Enfoque - Informações Financeiras - Enfoque - Informações Financeiras",
+      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxQbHgwTFM4R3FSUXRKbGZwR1lxTmhSejFsbE1sUFQzVXQtZ25jVy1LeVgyRzNNa1pjakZFaHRaQ1Q1bVktcDZ2WlRHRi1xaE90bDZmWFdSTllwNTQxV1dBU1oxc1hkOXVmVklqQVVPWjQ3bm1MNlphM3MtaElDR2N6X0NtM0JDZlRjUUR4M1JBNVduVVJzWktEeTdZaWExaXpaNkV1Uy1RbzVZSEJiblpwaFpIY19mUG41MWVsQ3U3MFV1QkhaZ19hN0ZhbjN0aDNlYnE1WXhaNzlMZzFiYVUxdEhhampIYjZGeV9xUnZBX01TSkFjdDY3b1Bvc1dJX3FSUEpuWlRfemxJRkhIQ3kwX1NoRkp2QlNJS014YTV5YlRHb09aNmE4SDczOE8xS3dBcEZGbGRhcDNpTEhPcGl1VlRjc3h5YThDbmRJdUdxU0lQLTVlUXBzUTJteWlBa3NUZkZfbmQ3ejA4YXZIV2pIOE1NWUhxemFBUTRZVm5mbWxmTjNZUTc5OThOLWZiTjhLMFJWSTdIYzVxSXIyMF95Zkhld3pDTmQ0aWFPVm9IN1BtTHR3VWV6dDdyOU1GTnBHdVBvcHhkSnJVZDQwS3VacUwxcVZjZGRObGhEN29uOU9ERzBCWGJSN3NHbm5MSThLbkk4djFsVGRPcl83aUY3OQ?oc=5",
+      "fonte": "Enfoque - Informações Financeiras",
+      "publicado": "Wed, 16 Dec 2026 13:08:51 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Wall Street encerra 15/12 em baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
-      "fonte": "InfoMoney",
-      "publicado": "2026-12-15"
+      "titulo": "Bolsas da Europa caem mais de 1% à espera de decisões sobre juros - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92UkhTWVdVYTFFc2g3QUdLWlJUOHVpZjAzdlBlMURxcG0tM1FXOEtTSzFWWWVfc1JhaWM5ZTI3UEdYM3FDZndzMk96MmdpajJVcDJ4U1Y4dEE2NTlaN25pMQ?oc=5",
+      "fonte": "Money Times",
+      "publicado": "Wed, 16 Dec 2026 17:44:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Agenda de 16/12: varejo e produção industrial dos EUA",
-      "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/ISEB_14dez26.pdf",
-      "fonte": "Febraban",
-      "publicado": "2026-12-14"
+      "titulo": "Ibovespa sobe junto com exterior em meio a início da escala 5x2; dólar cai - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFduSzd5U09nZVY1V3V4NWppa0xKdzZGeVBYdElsYlMyU0RQVXBneEZMUTBPb2hfRGY1NUF5QXRoUW5qN2pKMkR6WHYydDh6ZmtyMGFQUF9hSXZzNlBpZWEyTFpoYUlob1R0QlVwZUcxUVhYYld1WXFRckEwMkJicTR3SlAyMEh1aFVwOG03SGRmN0FwX2ZRWnA2ZE1la2dPSFY3UXRR?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado": "Wed, 16 Dec 2026 12:25:06 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar opera em queda enquanto mercado aguarda indicadores dos EUA - Jornal da Orla",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbE92SjJLTUJQTGh3WFNGVjUxVTF4Z2RKRDFtVDFBZjdPMXJwbDNEcWpJTFpFTHFlcnpZMU5wVlZTN0VaeHJzcFBFLTZzUDNCcEhXUXp2V3BGSjQxMFMyZHRMTjlZMm9kRndNS0VndjBBUUdMVVRsd2lMaHhhbS0yeVYtV1piMG9KYzVySQ?oc=5",
+      "fonte": "Jornal da Orla",
+      "publicado": "Wed, 16 Dec 2026 14:15:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Juros elevados devem continuar por mais tempo e inflação preocupa economistas - Gente Seguradora",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUpwQjkxQnR3YnRlUVl2eUN1NzU3elYyQzRhUFpLcmkwTDJnY1FXcFJHWTZ6OXFsbHFvclZRb2ZuQ1VjOVYwOHhsMWtycmlDcEVOaWtxREJsVzFCNG0xME0zUHNIRHQ0WmFXaUdTX0VUaWtJd1hsSU14MG82WXAxZE4zcS03clRhUFVkcU84UHB2cHllTVNmN0pTN0dSZWpPYXBmTkMwSHEzX2s4U2c?oc=5",
+      "fonte": "Gente Seguradora",
+      "publicado": "Tue, 15 Dec 2026 21:19:16 GMT"
     }
   ]
 }

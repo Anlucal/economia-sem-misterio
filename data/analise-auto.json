@@ -1,45 +1,52 @@
 {
-  "titulo": "Juros elevados e atividade econômica no radar",
-  "resumo_executivo": "A ata publicada em 15/12 reconhece desaceleração da atividade e inflação acima do teto da meta. A Selic permanece em 13,75% ao ano, sem data anunciada para cortes. O Ibovespa encerrou 15/12 em 162.465,66 pontos (-0,66%) e o dólar à vista em R$ 5,771 (-0,03%).",
-  "mundo": "As bolsas americanas fecharam em baixa em 15/12. Para 16/12, a agenda prevê dados de varejo e produção industrial dos EUA; resultados ainda não confirmados nesta edição. Em 17/12, são esperados o relatório de política monetária do BC brasileiro e a decisão de juros do BCE.",
-  "brasil": "A ata publicada em 15/12 reconhece desaceleração da atividade e inflação acima do teto da meta. A Selic permanece em 13,75% ao ano, sem data anunciada para cortes. O Ibovespa encerrou 15/12 em 162.465,66 pontos (-0,66%) e o dólar à vista em R$ 5,771 (-0,03%).",
-  "impacto_pessoal": "Juros elevados tendem a encarecer empréstimos e compras parceladas. A desaceleração econômica não implica redução imediata da Selic.",
+  "titulo": "Mercados globais em alerta por decisões sobre juros com reflexos negativos nas bolsas europeias e fluidez no Brasil",
+  "resumo_executivo": "Com base nas manchetes coletadas, os mercados financeiros globais demonstram nervosismo diante de possíveis decisões sobre juros. As bolsas europeias registraram quedas superiores a 1%, enquanto o Ibovespa brasileiro apresentou alta acompanhando o exterior, acompanhado de queda do dólar. Economistas expressam preocupação com a persistência de juros elevados e a inflação. A análise considera apenas títulos e metadados disponíveis, sem acesso a reportagens completas para confirmação.",
+  "mundo": "As bolsas europeias recuaram mais de 1% na expectativa das decisões sobre juros, refletindo cautela dos investidores. O dólar opera em queda, enquanto o mercado aguarda indicadores econômicos dos EUA para direcionamento. Economistas destacam a possível manutenção de juros elevados por mais tempo devido à inflação persistente, indicando uma conjuntura global desafiadora para os mercados financeiros.",
+  "brasil": "No Brasil, o Ibovespa subiu junto com os mercados externos, beneficiado também pela diminuição do dólar, em um cenário marcado pelo início da escala 5x2. Apesar da valorização do índice, há incertezas relacionadas ao movimento global dos juros e à inflação internacional, que podem impactar a economia nacional. A conjuntura exige atenção à volatilidade cambial e aos efeitos do cenário internacional sobre ativos locais.",
+  "impacto_pessoal": "Investidores e consumidores devem ficar atentos às oscilações nos mercados globais e ao comportamento do dólar, que influencia preços e custos de importação. A possibilidade de juros elevados por mais tempo pode afetar crédito e financiamentos. A conjuntura econômica pede cautela na tomada de decisões financeiras enquanto os desdobramentos das políticas monetárias globais se definem.",
   "pontos_atencao": [
-    "Selic de 13,75% ao ano",
-    "Inflação acima do teto segundo a ata de 15/12",
-    "Varejo e indústria dos EUA na agenda de 16/12",
-    "Relatório de política monetária previsto para 17/12"
+    "Quedas superiores a 1% nas bolsas europeias indicam nervosismo com decisões sobre juros.",
+    "Dólar em queda no mercado global enquanto investidores aguardam dados dos EUA.",
+    "Ibovespa acompanhado de alta, refletindo movimento positivo no exterior e ajuste na escala de trabalho 5x2.",
+    "Economistas alertam para manutenção prolongada de juros elevados devido à inflação persistente."
   ],
-  "atualizado_em": "2026-12-16T08:16-03:00",
-  "base": "Ata oficial do Copom, fechamento de mercado e agenda econômica consultados; datas originais preservadas.",
+  "atualizado_em": "2026-12-16T17:01-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
-      "area": "Brasil",
-      "titulo": "Ata de 15/12: Copom mantém cautela diante da inflação",
-      "url": "https://www.bcb.gov.br/publicacoes/atascopom",
-      "fonte": "Banco Central",
-      "publicado": "2026-12-15"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Ibovespa cai 0,66% e dólar fecha a R$ 5,771 em 15/12",
-      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/15/fechamento-dolar-bolsa-ibovespa-15-dezembro-2026.ghtm",
-      "fonte": "UOL",
-      "publicado": "2026-12-15"
+      "area": "Mundo",
+      "titulo": "Enfoque - Informações Financeiras - Enfoque - Informações Financeiras",
+      "fonte": "Enfoque - Informações Financeiras",
+      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxQbHgwTFM4R3FSUXRKbGZwR1lxTmhSejFsbE1sUFQzVXQtZ25jVy1LeVgyRzNNa1pjakZFaHRaQ1Q1bVktcDZ2WlRHRi1xaE90bDZmWFdSTllwNTQxV1dBU1oxc1hkOXVmVklqQVVPWjQ3bm1MNlphM3MtaElDR2N6X0NtM0JDZlRjUUR4M1JBNVduVVJzWktEeTdZaWExaXpaNkV1Uy1RbzVZSEJiblpwaFpIY19mUG41MWVsQ3U3MFV1QkhaZ19hN0ZhbjN0aDNlYnE1WXhaNzlMZzFiYVUxdEhhampIYjZGeV9xUnZBX01TSkFjdDY3b1Bvc1dJX3FSUEpuWlRfemxJRkhIQ3kwX1NoRkp2QlNJS014YTV5YlRHb09aNmE4SDczOE8xS3dBcEZGbGRhcDNpTEhPcGl1VlRjc3h5YThDbmRJdUdxU0lQLTVlUXBzUTJteWlBa3NUZkZfbmQ3ejA4YXZIV2pIOE1NWUhxemFBUTRZVm5mbWxmTjNZUTc5OThOLWZiTjhLMFJWSTdIYzVxSXIyMF95Zkhld3pDTmQ0aWFPVm9IN1BtTHR3VWV6dDdyOU1GTnBHdVBvcHhkSnJVZDQwS3VacUwxcVZjZGRObGhEN29uOU9ERzBCWGJSN3NHbm5MSThLbkk4djFsVGRPcl83aUY3OQ?oc=5",
+      "publicado": "Wed, 16 Dec 2026 13:08:51 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Wall Street encerra 15/12 em baixa",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
-      "fonte": "InfoMoney",
-      "publicado": "2026-12-15"
+      "titulo": "Bolsas da Europa caem mais de 1% à espera de decisões sobre juros - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92UkhTWVdVYTFFc2g3QUdLWlJUOHVpZjAzdlBlMURxcG0tM1FXOEtTSzFWWWVfc1JhaWM5ZTI3UEdYM3FDZndzMk96MmdpajJVcDJ4U1Y4dEE2NTlaN25pMQ?oc=5",
+      "publicado": "Wed, 16 Dec 2026 17:44:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Agenda de 16/12: varejo e produção industrial dos EUA",
-      "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/ISEB_14dez26.pdf",
-      "fonte": "Febraban",
-      "publicado": "2026-12-14"
+      "titulo": "Ibovespa sobe junto com exterior em meio a início da escala 5x2; dólar cai - CNN Brasil",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFduSzd5U09nZVY1V3V4NWppa0xKdzZGeVBYdElsYlMyU0RQVXBneEZMUTBPb2hfRGY1NUF5QXRoUW5qN2pKMkR6WHYydDh6ZmtyMGFQUF9hSXZzNlBpZWEyTFpoYUlob1R0QlVwZUcxUVhYYld1WXFRckEwMkJicTR3SlAyMEh1aFVwOG03SGRmN0FwX2ZRWnA2ZE1la2dPSFY3UXRR?oc=5",
+      "publicado": "Wed, 16 Dec 2026 12:25:06 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar opera em queda enquanto mercado aguarda indicadores dos EUA - Jornal da Orla",
+      "fonte": "Jornal da Orla",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbE92SjJLTUJQTGh3WFNGVjUxVTF4Z2RKRDFtVDFBZjdPMXJwbDNEcWpJTFpFTHFlcnpZMU5wVlZTN0VaeHJzcFBFLTZzUDNCcEhXUXp2V3BGSjQxMFMyZHRMTjlZMm9kRndNS0VndjBBUUdMVVRsd2lMaHhhbS0yeVYtV1piMG9KYzVySQ?oc=5",
+      "publicado": "Wed, 16 Dec 2026 14:15:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Juros elevados devem continuar por mais tempo e inflação preocupa economistas - Gente Seguradora",
+      "fonte": "Gente Seguradora",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUpwQjkxQnR3YnRlUVl2eUN1NzU3elYyQzRhUFpLcmkwTDJnY1FXcFJHWTZ6OXFsbHFvclZRb2ZuQ1VjOVYwOHhsMWtycmlDcEVOaWtxREJsVzFCNG0xME0zUHNIRHQ0WmFXaUdTX0VUaWtJd1hsSU14MG82WXAxZE4zcS03clRhUFVkcU84UHB2cHllTVNmN0pTN0dSZWpPYXBmTkMwSHEzX2s4U2c?oc=5",
+      "publicado": "Tue, 15 Dec 2026 21:19:16 GMT"
     }
   ]
 }

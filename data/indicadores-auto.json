@@ -256,7 +256,7 @@
       "nome": "CDI diário",
       "valor": 0.050788,
       "unidade": "% a.d.",
-      "referencia": "14/12/2026",
+      "referencia": "15/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
@@ -375,14 +375,18 @@
         {
           "data": "14/12/2026",
           "valor": 0.050788
+        },
+        {
+          "data": "15/12/2026",
+          "valor": 0.050788
         }
       ]
     },
     "dolar": {
       "nome": "Dólar comercial venda",
-      "valor": 5.7868,
+      "valor": 5.7685,
       "unidade": "R$/US$",
-      "referencia": "15/12/2026",
+      "referencia": "16/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
@@ -504,10 +508,14 @@
         },
         {
           "data": "15/12/2026",
-          "valor": 5.7868
+          "valor": 5.7862
+        },
+        {
+          "data": "16/12/2026",
+          "valor": 5.7685
         }
       ]
     }
   },
-  "consultado_em": "2026-12-16T02:03-03:00"
+  "consultado_em": "2026-12-16T17:01-03:00"
 }
