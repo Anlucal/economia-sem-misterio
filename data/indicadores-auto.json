@@ -380,7 +380,7 @@
     },
     "dolar": {
       "nome": "Dólar comercial venda",
-      "valor": 5.7862,
+      "valor": 5.7868,
       "unidade": "R$/US$",
       "referencia": "15/12/2026",
       "fonte": "Banco Central do Brasil",
@@ -504,7 +504,7 @@
         },
         {
           "data": "15/12/2026",
-          "valor": 5.7862
+          "valor": 5.7868
         }
       ]
     }
