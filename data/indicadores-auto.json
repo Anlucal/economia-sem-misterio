@@ -62,14 +62,10 @@
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "15/12/2026",
+      "referencia": "16/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "31/10/2026",
-          "valor": 13.75
-        },
         {
           "data": "01/11/2026",
           "valor": 13.75
@@ -249,6 +245,10 @@
         {
           "data": "15/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "16/12/2026",
+          "valor": 13.75
         }
       ]
     },
@@ -256,7 +256,7 @@
       "nome": "CDI diário",
       "valor": 0.050788,
       "unidade": "% a.d.",
-      "referencia": "11/12/2026",
+      "referencia": "14/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
@@ -371,14 +371,18 @@
         {
           "data": "11/12/2026",
           "valor": 0.050788
+        },
+        {
+          "data": "14/12/2026",
+          "valor": 0.050788
         }
       ]
     },
     "dolar": {
       "nome": "Dólar comercial venda",
-      "valor": 5.768,
+      "valor": 5.7862,
       "unidade": "R$/US$",
-      "referencia": "14/12/2026",
+      "referencia": "15/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
@@ -497,9 +501,13 @@
         {
           "data": "14/12/2026",
           "valor": 5.768
+        },
+        {
+          "data": "15/12/2026",
+          "valor": 5.7862
         }
       ]
     }
   },
-  "consultado_em": "2026-12-15T05:43-03:00"
+  "consultado_em": "2026-12-16T01:51-03:00"
 }

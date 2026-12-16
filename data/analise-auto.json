@@ -1,51 +1,87 @@
 {
-  "titulo": "Copom, G20 e inflação no radar",
-  "resumo_executivo": "O Focus de 14/12 elevou a projeção de inflação de 2026 para 5,20%, ante 5,18%; para 2027, 5,32%. São expectativas, não inflação realizada. A ata do Copom está na agenda de hoje; seu teor ainda não foi confirmado nesta edição. Em 14/12, o dólar à vista fechou a R$ 5,7733 (+0,40%) e o Ibovespa a 163.550,43 pontos (-0,98%). O MDIC informou superávit comercial de US$ 1,5 bilhão na segunda semana de dezembro. Reuters informa que Trump e Xi têm negociações comerciais previstas para hoje no encerramento do G20. Não há acordo novo confirmado nesta edição. O índice de preços ao produtor dos EUA de novembro também está na agenda, sem resultado confirmado.",
-  "mundo": "Reuters informa que Trump e Xi têm negociações comerciais previstas para hoje no encerramento do G20. Não há acordo novo confirmado nesta edição. O índice de preços ao produtor dos EUA de novembro também está na agenda, sem resultado confirmado.",
-  "brasil": "O Focus de 14/12 elevou a projeção de inflação de 2026 para 5,20%, ante 5,18%; para 2027, 5,32%. São expectativas, não inflação realizada. A ata do Copom está na agenda de hoje; seu teor ainda não foi confirmado nesta edição. Em 14/12, o dólar à vista fechou a R$ 5,7733 (+0,40%) e o Ibovespa a 163.550,43 pontos (-0,98%). O MDIC informou superávit comercial de US$ 1,5 bilhão na segunda semana de dezembro.",
-  "impacto_pessoal": "Juros elevados encarecem o crédito; um real mais fraco pode pressionar produtos importados. Projeções de inflação não são aumentos de preços já ocorridos.",
+  "titulo": "Copom alerta inflação acelerando e mantém cautela com juros; economia brasileira perde força em 2026",
+  "resumo_executivo": "Análise baseada em manchetes recentes indica que o Copom percebe aceleração da inflação e expressa cautela em relação à política de juros, cuja manutenção em patamares altos deve perdurar diante da desaceleração econômica no Brasil. O calendário das reuniões para definição da taxa Selic em 2027 já está divulgado. Em âmbito global, economistas manifestam preocupação com inflação, que tem pressionado os bancos centrais a manter juros elevados, afetando bolsas e a percepção de mercado. Contudo, algumas instituições avaliam possibilidade de queda dos juros no Brasil a partir de março de 2027, se a economia continuar fraca.",
+  "mundo": "No cenário internacional, a inflação persistente gera apreensão entre economistas, levando a bancos centrais a manterem juros elevados por mais tempo. Mercados globais, como Wall Street e bolsas europeias, apresentam cautela em meio a notícias econômicas e resultados corporativos, refletindo a incerteza sobre decisões futuras de política monetária. Bancos centrais latino-americanos enfrentam desafios para equilibrar controle da inflação e estímulo à atividade econômica.",
+  "brasil": "No Brasil, o Copom identifica aceleração da inflação e sinaliza maior cautela na política de juros. A economia mostra sinais de perda de robustez, o que pode prolongar o ciclo de juros altos, segundo comunicado do Banco Central. O calendário das reuniões do Copom em 2027 foi divulgado, com expectativa de monitoramento constante das condições econômicas. Há avaliações de consultorias sobre eventual queda da Selic a partir de março de 2027, dependendo da evolução econômica.",
+  "impacto_pessoal": "Para consumidores e empresas, a continuidade de juros elevados pode encarecer empréstimos e pressionar o crédito, afetando consumos e investimentos. O cenário de inflação acelerando reduz o poder de compra, especialmente para gastos essenciais. A cautela do mercado com a atividade econômica indica incertezas para o crescimento no curto prazo. Acompanhar as decisões do Copom e indicadores econômicos será importante para adaptação financeira pessoal e empresarial.",
   "pontos_atencao": [
-    "Ata do Copom: teor ainda não confirmado",
-    "G20: negociações previstas",
-    "PPI americano: resultado pendente"
+    "Inflação acelerando, conforme ata do Copom.",
+    "Manutenção dos juros em patamar elevado por período prolongado.",
+    "Economia brasileira apresenta sinais de desaceleração.",
+    "Possibilidade de redução da Selic em março de 2027 condicionada ao cenário econômico."
   ],
-  "atualizado_em": "2026-12-15T08:18:00-03:00",
-  "base": "Revisão editorial de fontes identificadas e datadas; agenda separada de resultados.",
+  "atualizado_em": "2026-12-16T01:51-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Ata do Copom e preços ao produtor nos EUA na agenda de 15/12",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ata-copom-inflacao-eua-agenda-15122026/",
-      "publicado": "2026-12-15T06:04:00-03:00"
+      "titulo": "Ata do Copom diz que inflação está acelerando e cita cautela com juros - Agência Brasil",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWG5CcUVwQmpUbU5SZVpoVG5TMmNiU05RalJCNFdVNGRQNTNqUVROVVEwVi04OW1jT20tN2hKYUxsWDV3Q2F1RUJpWkM4bUF2ODRoVDJxVXpyVV9GUlpkM2wtU2Y5cnFDVUUyajdLYVowZjFnTHg4YU5iR2RFSVdSTmJILWtSWi0tcXBvOVp5ODFxX2lmZkpaWlBzMmNtbUl0ZW9DS2t0bW5Na2ZRQnk0WXRmX0NlVjk2T3NjLTZnY2xyYUZBZkROSVFORlowY1ZwMmNjblVwM3d6allXcVotTHlR?oc=5",
+      "publicado": "Tue, 15 Dec 2026 16:13:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Calendário do Copom 2027: veja as datas das reuniões que definem a Selic - InvestNews",
+      "fonte": "InvestNews",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZUk1Nb0JFSEJGXzItMW9la0hzNFNpRWZyZkcyN3I5TkV5dm1DUnZPUEVlNXo3TUkwTFhRN0xzal9DQUdfbUlUVGxEWGFxQVhuakc0aEVqZmUxd0tnUGFmUFJXVkJzV0laSXRsNFNhMTF5d0l3YUF1WXV4by3SAYIBQVVfeXFMTkFDeVRON3FVSW9VTmU3NmtyZlJUMXhnSzd6LXZuTEQzTFdqcG41Q1ZTRGIzd1huUUoweHZYcFhjZnlLTVgyV1RaeEJFLXhNWXF0ajJlTHFSVDE3TnlnWnNsYjNNNV9GRUtDRXI4aHU3cmdKdXpBUlJjeTZhYnNJZDdpUQ?oc=5",
+      "publicado": "Tue, 15 Dec 2026 23:15:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata - Folha de S.Paulo",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGlleWFYT1JtRkJrRjBXdk5aSmdVRWl5eWlOMy14VGw2QWFoWjh4V1FyREhveGZMQ2hQU01OOWh6T3VENFNVR054V1p4M1NET3VRNmlMZlBnUmhUZlRER1ZyLW9jT2RTY1BFOVJBbzZkZDRldE9NcDQxY18yOU5SOVNCenFiSlRpb2hseGNyMjRCRzRNZlJyS3pBYUdHT0g2LW5RZjRzczJJVzJwSUdVRDZKTXRFSGtZUTkta0prT3c1T3JXR0RtVkVXdWExSlJGY0EyeXhja1RfbXRGMmwtUUhTWQ?oc=5",
+      "publicado": "Tue, 15 Dec 2026 11:26:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Selic pode voltar a cair em março de 2027 com economia mais fraca, avalia Rabobank - Portal do Agronegócio",
+      "fonte": "Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQldTSUpvVUl2NVh4NjViMHNja0pkbHFEcUduRHB6c1g0a2Z1RE8wQ0k3V2FySXF0OTNtU0IySlhqeERqTFBFZHFodEs5bkFrdnMxQWJTc1JlVVAtUkRSUmlvaVE0Z3FzdjhyQ3VoSWNwOWVabW1nMmVzTjNURF9BQkZwX2lJQ2x0Mk1sNkRtM1p1a2RSdXlpcS1yWFFCS3pSYkxOeGgySlRIaVZENFFWZ3RwSmpsYnVQS19ZNk5KcVZCMzUyb0MwN1JoUktWRklxME9LMGF0bDFXVHZ6WVVldGtjQWxzXzJlLXQ1SjZB?oc=5",
+      "publicado": "Tue, 15 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Economia perde força e BC diz que juros altos devem durar mais - MT Econômico",
+      "fonte": "MT Econômico",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnZscHBWbkpzYkNhLWl1RlYtNGlMWW9kSXA0UktHYzRWYWRZeUhkSGc4Nzk4bGt3T1dhZVVMOUV3TTg3Nnp4cTBIbkhyem9lZkNkUzRqQ1I3U1VfRHU0cVBsNWxvWk5TLW44c2IxYnRUSXJ1bzk5N1VvU2tvbEQyMVh1MGo4RDhOWW5TQ21rcEZFblM3a09lbU1TR0ZSYUltNU9pNkhnTEpTVHc?oc=5",
+      "publicado": "Tue, 15 Dec 2026 21:10:32 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Trump e Xi têm negociações comerciais previstas no G20",
-      "fonte": "Reuters / UOL",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/trump-e-xi-assumem-protagonismo-no-g20-a-medida-que-tregua-comercial-se-aproxima-do-fim.htm",
-      "publicado": "2026-12-15T05:40:00-03:00"
+      "titulo": "Juros elevados devem continuar por mais tempo e inflação preocupa economistas - Gente Seguradora",
+      "fonte": "Gente Seguradora",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUpwQjkxQnR3YnRlUVl2eUN1NzU3elYyQzRhUFpLcmkwTDJnY1FXcFJHWTZ6OXFsbHFvclZRb2ZuQ1VjOVYwOHhsMWtycmlDcEVOaWtxREJsVzFCNG0xME0zUHNIRHQ0WmFXaUdTX0VUaWtJd1hsSU14MG82WXAxZE4zcS03clRhUFVkcU84UHB2cHllTVNmN0pTN0dSZWpPYXBmTkMwSHEzX2s4U2c?oc=5",
+      "publicado": "Tue, 15 Dec 2026 21:19:16 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Fechamento de 14/12: dólar sobe e Ibovespa recua",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-      "publicado": "2026-12-14T19:44:00-03:00"
+      "area": "Mundo",
+      "titulo": "Bolsas de Wall Street ampliam perdas com queda da Nvidia. Inflação no atacado aumenta temor de juros mais altos - ADVFN",
+      "fonte": "ADVFN",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM2hXNGdiYkpPMWZyV3ZhSVI2eWpHRTRvY0ljdndjd3ZNYXduVHVxb3NLTmUzcG9kcGlXeHR4dXVKR1ZOUnZCbndtWHlSSFZZcndPdENTUGVURXJ0ZVJ6RHBpZDVFSEl3ZUxrWXdCWDllSUZ2R2tMdU80Q2ZrS3JNMG8zRGthb1drTGZDUXY4UWNYdFdxdkxYcEQ3Y0U3ZXpPUlhPczZTMncyYy1RS2V0d1h1T2FtRkZIY01WUHpzQ2p3S0hMelY2Yk5sdmp0bWhnS3RmUnRzQkUzT1c4V1FB?oc=5",
+      "publicado": "Tue, 15 Dec 2026 21:08:37 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Balança comercial: superávit de US$ 1,5 bilhão na segunda semana de dezembro",
-      "fonte": "MDIC",
-      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/corrente-de-comercio-brasileira-fecha-a-segunda-semana-de-dezembro-em-us-18-5-bi/",
-      "publicado": "2026-12-14T15:36:00-03:00"
+      "area": "Mundo",
+      "titulo": "O complexo equilíbrio que os bancos centrais latino-americanos precisam manter - Funds Society",
+      "fonte": "Funds Society",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclhzUmJLaVVJYV9kNHVZMFhyZ1dJcVd4c2VXYVVHWm1PYlhjUVR4Y3o4N3JPQWtTTjFTWmZncFd2eVdfekRzWlUzcjRVSHRtemtPaUJsb2ZRVTI3UkpjQ0hjZ0JnNDhLMUpNVE5YSXRWRWxybHY1cVJZU2tNYV9MeHRYM2ZObFJOUW1wUkJRY0puaEd3SkY2elc5TndSQTBWRHZJYUpHNnVVcGVFYVhXTDRnbG1oWTQ?oc=5",
+      "publicado": "Tue, 15 Dec 2026 18:12:17 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Focus de 14/12: projeção de inflação de 2026 sobe para 5,20%",
-      "fonte": "Banco do Brasil / InvesTalk",
-      "url": "https://investalk.bb.com.br/noticias/mercado/mercado-agora-14-12-26",
-      "publicado": "2026-12-14"
+      "area": "Mundo",
+      "titulo": "Selic pode voltar a cair em março de 2027 com economia mais fraca, avalia Rabobank - Portal do Agronegócio",
+      "fonte": "Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQldTSUpvVUl2NVh4NjViMHNja0pkbHFEcUduRHB6c1g0a2Z1RE8wQ0k3V2FySXF0OTNtU0IySlhqeERqTFBFZHFodEs5bkFrdnMxQWJTc1JlVVAtUkRSUmlvaVE0Z3FzdjhyQ3VoSWNwOWVabW1nMmVzTjNURF9BQkZwX2lJQ2x0Mk1sNkRtM1p1a2RSdXlpcS1yWFFCS3pSYkxOeGgySlRIaVZENFFWZ3RwSmpsYnVQS19ZNk5KcVZCMzUyb0MwN1JoUktWRklxME9LMGF0bDFXVHZ6WVVldGtjQWxzXzJlLXQ1SjZB?oc=5",
+      "publicado": "Tue, 15 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Bolsas da Europa fecham em queda com cautela antes de decisões de juros e pressão de bancos - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQclNFZG5Gc0RONHdtcXQ2QW0zU18zZG9YTmtDSXlFTWk5MjJURWlrR3ZUOUJuUWRMYTl2NW9ETFJtX0FjNWtpUGpId3lQR2RKYWJSdU9DWXVQZHR2SnRQX1BLZXl2SXpRUU9oX0RQMXRBMEEtamkwcDdLODBkS3d2eS1jYm11ZUVOY0ZNdkstWE5pR3U2anlxWUJwRDlEUHAyZlJ2eVVaUEI3Uk43NmhLcmtRTGY5M1QyOGZMTFdVbmV1bzNJTFE?oc=5",
+      "publicado": "Tue, 15 Dec 2026 17:07:00 GMT"
     }
   ]
 }
