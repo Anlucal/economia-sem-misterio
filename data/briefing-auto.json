@@ -1,76 +1,34 @@
 {
-  "atualizado_em": "2026-12-16T01:51-03:00",
+  "atualizado_em": "2026-12-16T08:16-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "Ata do Copom diz que inflação está acelerando e cita cautela com juros - Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWG5CcUVwQmpUbU5SZVpoVG5TMmNiU05RalJCNFdVNGRQNTNqUVROVVEwVi04OW1jT20tN2hKYUxsWDV3Q2F1RUJpWkM4bUF2ODRoVDJxVXpyVV9GUlpkM2wtU2Y5cnFDVUUyajdLYVowZjFnTHg4YU5iR2RFSVdSTmJILWtSWi0tcXBvOVp5ODFxX2lmZkpaWlBzMmNtbUl0ZW9DS2t0bW5Na2ZRQnk0WXRmX0NlVjk2T3NjLTZnY2xyYUZBZkROSVFORlowY1ZwMmNjblVwM3d6allXcVotTHlR?oc=5",
-      "fonte": "Agência Brasil",
-      "publicado": "Tue, 15 Dec 2026 16:13:00 GMT"
+      "titulo": "Ata de 15/12: Copom mantém cautela diante da inflação",
+      "url": "https://www.bcb.gov.br/publicacoes/atascopom",
+      "fonte": "Banco Central",
+      "publicado": "2026-12-15"
     },
     {
       "area": "Brasil",
-      "titulo": "Calendário do Copom 2027: veja as datas das reuniões que definem a Selic - InvestNews",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZUk1Nb0JFSEJGXzItMW9la0hzNFNpRWZyZkcyN3I5TkV5dm1DUnZPUEVlNXo3TUkwTFhRN0xzal9DQUdfbUlUVGxEWGFxQVhuakc0aEVqZmUxd0tnUGFmUFJXVkJzV0laSXRsNFNhMTF5d0l3YUF1WXV4by3SAYIBQVVfeXFMTkFDeVRON3FVSW9VTmU3NmtyZlJUMXhnSzd6LXZuTEQzTFdqcG41Q1ZTRGIzd1huUUoweHZYcFhjZnlLTVgyV1RaeEJFLXhNWXF0ajJlTHFSVDE3TnlnWnNsYjNNNV9GRUtDRXI4aHU3cmdKdXpBUlJjeTZhYnNJZDdpUQ?oc=5",
-      "fonte": "InvestNews",
-      "publicado": "Tue, 15 Dec 2026 23:15:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGlleWFYT1JtRkJrRjBXdk5aSmdVRWl5eWlOMy14VGw2QWFoWjh4V1FyREhveGZMQ2hQU01OOWh6T3VENFNVR054V1p4M1NET3VRNmlMZlBnUmhUZlRER1ZyLW9jT2RTY1BFOVJBbzZkZDRldE9NcDQxY18yOU5SOVNCenFiSlRpb2hseGNyMjRCRzRNZlJyS3pBYUdHT0g2LW5RZjRzczJJVzJwSUdVRDZKTXRFSGtZUTkta0prT3c1T3JXR0RtVkVXdWExSlJGY0EyeXhja1RfbXRGMmwtUUhTWQ?oc=5",
-      "fonte": "Folha de S.Paulo",
-      "publicado": "Tue, 15 Dec 2026 11:26:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Selic pode voltar a cair em março de 2027 com economia mais fraca, avalia Rabobank - Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQldTSUpvVUl2NVh4NjViMHNja0pkbHFEcUduRHB6c1g0a2Z1RE8wQ0k3V2FySXF0OTNtU0IySlhqeERqTFBFZHFodEs5bkFrdnMxQWJTc1JlVVAtUkRSUmlvaVE0Z3FzdjhyQ3VoSWNwOWVabW1nMmVzTjNURF9BQkZwX2lJQ2x0Mk1sNkRtM1p1a2RSdXlpcS1yWFFCS3pSYkxOeGgySlRIaVZENFFWZ3RwSmpsYnVQS19ZNk5KcVZCMzUyb0MwN1JoUktWRklxME9LMGF0bDFXVHZ6WVVldGtjQWxzXzJlLXQ1SjZB?oc=5",
-      "fonte": "Portal do Agronegócio",
-      "publicado": "Tue, 15 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Economia perde força e BC diz que juros altos devem durar mais - MT Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnZscHBWbkpzYkNhLWl1RlYtNGlMWW9kSXA0UktHYzRWYWRZeUhkSGc4Nzk4bGt3T1dhZVVMOUV3TTg3Nnp4cTBIbkhyem9lZkNkUzRqQ1I3U1VfRHU0cVBsNWxvWk5TLW44c2IxYnRUSXJ1bzk5N1VvU2tvbEQyMVh1MGo4RDhOWW5TQ21rcEZFblM3a09lbU1TR0ZSYUltNU9pNkhnTEpTVHc?oc=5",
-      "fonte": "MT Econômico",
-      "publicado": "Tue, 15 Dec 2026 21:10:32 GMT"
+      "titulo": "Ibovespa cai 0,66% e dólar fecha a R$ 5,771 em 15/12",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/15/fechamento-dolar-bolsa-ibovespa-15-dezembro-2026.ghtm",
+      "fonte": "UOL",
+      "publicado": "2026-12-15"
     },
     {
       "area": "Mundo",
-      "titulo": "Juros elevados devem continuar por mais tempo e inflação preocupa economistas - Gente Seguradora",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUpwQjkxQnR3YnRlUVl2eUN1NzU3elYyQzRhUFpLcmkwTDJnY1FXcFJHWTZ6OXFsbHFvclZRb2ZuQ1VjOVYwOHhsMWtycmlDcEVOaWtxREJsVzFCNG0xME0zUHNIRHQ0WmFXaUdTX0VUaWtJd1hsSU14MG82WXAxZE4zcS03clRhUFVkcU84UHB2cHllTVNmN0pTN0dSZWpPYXBmTkMwSHEzX2s4U2c?oc=5",
-      "fonte": "Gente Seguradora",
-      "publicado": "Tue, 15 Dec 2026 21:19:16 GMT"
+      "titulo": "Wall Street encerra 15/12 em baixa",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
+      "fonte": "InfoMoney",
+      "publicado": "2026-12-15"
     },
     {
       "area": "Mundo",
-      "titulo": "Bolsas de Wall Street ampliam perdas com queda da Nvidia. Inflação no atacado aumenta temor de juros mais altos - ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM2hXNGdiYkpPMWZyV3ZhSVI2eWpHRTRvY0ljdndjd3ZNYXduVHVxb3NLTmUzcG9kcGlXeHR4dXVKR1ZOUnZCbndtWHlSSFZZcndPdENTUGVURXJ0ZVJ6RHBpZDVFSEl3ZUxrWXdCWDllSUZ2R2tMdU80Q2ZrS3JNMG8zRGthb1drTGZDUXY4UWNYdFdxdkxYcEQ3Y0U3ZXpPUlhPczZTMncyYy1RS2V0d1h1T2FtRkZIY01WUHpzQ2p3S0hMelY2Yk5sdmp0bWhnS3RmUnRzQkUzT1c4V1FB?oc=5",
-      "fonte": "ADVFN",
-      "publicado": "Tue, 15 Dec 2026 21:08:37 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "O complexo equilíbrio que os bancos centrais latino-americanos precisam manter - Funds Society",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclhzUmJLaVVJYV9kNHVZMFhyZ1dJcVd4c2VXYVVHWm1PYlhjUVR4Y3o4N3JPQWtTTjFTWmZncFd2eVdfekRzWlUzcjRVSHRtemtPaUJsb2ZRVTI3UkpjQ0hjZ0JnNDhLMUpNVE5YSXRWRWxybHY1cVJZU2tNYV9MeHRYM2ZObFJOUW1wUkJRY0puaEd3SkY2elc5TndSQTBWRHZJYUpHNnVVcGVFYVhXTDRnbG1oWTQ?oc=5",
-      "fonte": "Funds Society",
-      "publicado": "Tue, 15 Dec 2026 18:12:17 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Selic pode voltar a cair em março de 2027 com economia mais fraca, avalia Rabobank - Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQldTSUpvVUl2NVh4NjViMHNja0pkbHFEcUduRHB6c1g0a2Z1RE8wQ0k3V2FySXF0OTNtU0IySlhqeERqTFBFZHFodEs5bkFrdnMxQWJTc1JlVVAtUkRSUmlvaVE0Z3FzdjhyQ3VoSWNwOWVabW1nMmVzTjNURF9BQkZwX2lJQ2x0Mk1sNkRtM1p1a2RSdXlpcS1yWFFCS3pSYkxOeGgySlRIaVZENFFWZ3RwSmpsYnVQS19ZNk5KcVZCMzUyb0MwN1JoUktWRklxME9LMGF0bDFXVHZ6WVVldGtjQWxzXzJlLXQ1SjZB?oc=5",
-      "fonte": "Portal do Agronegócio",
-      "publicado": "Tue, 15 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Bolsas da Europa fecham em queda com cautela antes de decisões de juros e pressão de bancos - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQclNFZG5Gc0RONHdtcXQ2QW0zU18zZG9YTmtDSXlFTWk5MjJURWlrR3ZUOUJuUWRMYTl2NW9ETFJtX0FjNWtpUGpId3lQR2RKYWJSdU9DWXVQZHR2SnRQX1BLZXl2SXpRUU9oX0RQMXRBMEEtamkwcDdLODBkS3d2eS1jYm11ZUVOY0ZNdkstWE5pR3U2anlxWUJwRDlEUHAyZlJ2eVVaUEI3Uk43NmhLcmtRTGY5M1QyOGZMTFdVbmV1bzNJTFE?oc=5",
-      "fonte": "Money Times",
-      "publicado": "Tue, 15 Dec 2026 17:07:00 GMT"
+      "titulo": "Agenda de 16/12: varejo e produção industrial dos EUA",
+      "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/ISEB_14dez26.pdf",
+      "fonte": "Febraban",
+      "publicado": "2026-12-14"
     }
   ]
 }
