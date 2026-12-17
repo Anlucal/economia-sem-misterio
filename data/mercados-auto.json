@@ -1,10 +1,10 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 165355.25,
+      "valor": 165107.8125,
       "unidade": "pontos",
       "referencia": "17/12/2026",
-      "variacao": 1.07,
+      "variacao": 0.92,
       "decimais": 2,
       "historico": [
         {
@@ -125,16 +125,16 @@
         },
         {
           "data": "17/12/2026",
-          "valor": 165355.25
+          "valor": 165107.8125
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "sp500": {
-      "valor": 7167.25977,
+      "valor": 7161.02979,
       "unidade": "pontos",
       "referencia": "17/12/2026",
-      "variacao": 2.77,
+      "variacao": 2.68,
       "decimais": 2,
       "historico": [
         {
@@ -255,16 +255,16 @@
         },
         {
           "data": "17/12/2026",
-          "valor": 7167.25977
+          "valor": 7161.02979
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3697.30005,
+      "valor": 3707.30005,
       "unidade": "US$",
       "referencia": "17/12/2026",
-      "variacao": 1.61,
+      "variacao": 1.88,
       "decimais": 2,
       "historico": [
         {
@@ -385,7 +385,7 @@
         },
         {
           "data": "17/12/2026",
-          "valor": 3697.30005
+          "valor": 3707.30005
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
@@ -521,10 +521,10 @@
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 45742.39,
+      "valor": 46075.7,
       "unidade": "US$",
       "referencia": "17/12/2026",
-      "variacao": 3.37,
+      "variacao": 4.12,
       "decimais": 2,
       "historico": [
         {
@@ -645,7 +645,7 @@
         },
         {
           "data": "17/12/2026",
-          "valor": 45742.39
+          "valor": 46075.7
         }
       ],
       "fonte_interna": "CoinGecko"
@@ -781,5 +781,5 @@
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-17T13:54-03:00"
+  "consultado_em": "2026-12-17T14:14-03:00"
 }
