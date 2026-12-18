@@ -1,76 +1,34 @@
 {
-  "atualizado_em": "2026-12-17T13:54-03:00",
+  "atualizado_em": "2026-12-18T08:16-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027 - Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDVXQnN1NzlJRzFraUJ4eXBReHEyUVdDZVBzUi0wc1FDb3Nuc0pNNm1zYTZmUDA4bGhLOGdpOHEyeVVsamVlYlJwaG8tSDhORlFlUk9JUjhKaG01VlVfcGF2YkJRZmVPUjZ2LU81Q2VWdEl2SHoyVExwUWdvUmZfSUkzaDMweHAzZzlDc256RWEzRmZuVXo4LUVicjlSUXhoNm1jT2NkMllUNjdOVE9yS1NpY21aNnRVblhR?oc=5",
+      "titulo": "BC reduz projeção de crescimento de 2027 para 0,7%",
       "fonte": "Agência Brasil",
-      "publicado": "Thu, 17 Dec 2026 13:44:00 GMT"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+      "publicado": "17/12/2026"
     },
     {
       "area": "Brasil",
-      "titulo": "Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjBGQUNMbFZXUkYteDF3cUNDeFgybTUyUW5MNEw5eUJaRGQzUVFsRzhzblJKQ0NIMEtHUFJ6RUFFQXJuUTY5R0xCY2N1NHpCVGVUT0daY2VZcU91VHI3TjFWcERMTk5GZng2QU1XTVF4bGE1UHZkemdHYVpQZXkwenNhSFBmOG91VWQ00gGQAUFVX3lxTFBFVnR2VzFWLVJQYTVtY01oWVdCVEY0SE9kaVMxRTFsTTE5Q2U5R1pyaUhGTFJ3d0dDRzVRR1c2UjNzeWt5MXhxd2dMUmRSeUxGVEplaVpFSi0wSGxTRUpIT1pOTE45cHhhNlg0TXVobWZKMk1jRFpIQ3g0a2lWNXpOazRRQUViSnNSemU5NTBpeg?oc=5",
-      "fonte": "InfoMoney",
-      "publicado": "Thu, 17 Dec 2026 15:51:25 GMT"
+      "titulo": "Dólar fecha a R$ 5,6781 e Ibovespa sobe 0,87%",
+      "fonte": "UOL",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/17/fechamento-dolar-bolsa-ibovespa-17-dezembro-2026.ghtm",
+      "publicado": "17/12/2026"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "BCE aumenta taxas diretoras em 0,25 ponto percentual",
+      "fonte": "Banco Central Europeu",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html",
+      "publicado": "17/12/2026"
     },
     {
       "area": "Brasil",
-      "titulo": "Juros futuros vs. Selic: quais as diferenças? - Investidor Sardinha",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ibVkyRUwxYVFNYWpEeWRLc05Fb1BWMWRFczZTZERLOEExUTBnZWQ2eHlGVVdTR2d5UFdTUzhXXy05d0dCblREWUg2cjQzZ3d5NWdBQ1JWbVo2WEw2S3Q1RWQ2ckNaT3JhdDQ2cXpmVWY?oc=5",
-      "fonte": "Investidor Sardinha",
-      "publicado": "Thu, 17 Dec 2026 16:22:30 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Banco Central reduz para 0,7% previsão do PIB em 2027 - Portal Terra da Luz",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbExnYTFXODhXbGVtenJHZ3RjLWR6YXBVTnVZWGFta3ExZHZhcTY0S1N6UkxsUDRvTnlpWWRWcjk0akdrVkdhTldMaVp1VzVSbldqVnZ4V3dRRlpsQjRQMnMtM0NJUmZPTnJncDFJZzZJZ0dOSDc5Zm83Qkx0UnNZYXBRb0hYTm9TREF3aXVHZDB0M1lvRWRqNXBjMkFGZm9VWTBVQ1d3?oc=5",
-      "fonte": "Portal Terra da Luz",
-      "publicado": "Thu, 17 Dec 2026 15:23:53 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Economia perde fôlego, inflação desafia BC e Galípolo evita sinalizar novos cortes da Selic - Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWRxSGR5aUFBeDF6RTFKMW1RTElYYW9POHJTNmFHNmsxcnI3T1BldTBEcEYzalJtQkhvdHI0MC1hY2VHUWp0dFYwai02U2pyaWxzLTZkdmplUjdNU1YtclpyRjJzSk41VVZtckhEZmFUQ0tnaVIyc1QxU3lUdkRKdWtFT1FRNS1JakNGdTMwZE1ZQng4Z1FtTld2NlUxWUNSU0Z4ZzUyWjZRWmlDZVktQy1lOXZBNGtkbU9pZ3hYYWZrZ00?oc=5",
-      "fonte": "Times Brasil | CNBC",
-      "publicado": "Thu, 17 Dec 2026 16:18:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "BCE eleva juros em 25 pontos-base e retoma ciclo de aperto diante de pressões inflacionárias - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN0ZmRFlMSUwyYTJwZmJBNG1UVDQ5ZEQzbFAzd0xvR0pEWkNoQmxrMnRzQmZvVFhUNDRtOXZ1UG9vZU9NWmlXV3ZxeVA4SmlNTS1IWG5sM2ZUczZHWjI4TlZFMm1YcmpoY3F1WDh4OVJsazA0X29JMEw1VldCYnFKQzMxN3lJOUdobnlYeEpUeVlqVGU0TXZrVllPSlpXTG1HczFSUDkxdzRUTG1temMtdDllYl9rNmI5S3FSMUotcDc4SjdSaXVV?oc=5",
-      "fonte": "Money Times",
-      "publicado": "Thu, 17 Dec 2026 13:29:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ibovespa sobe 1% com política monetária mundial no radar; dólar cai - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnllbmZwN0t1cFpsVVpkOGxMOVpHS0RzdDdKY1BvNU56XzlTMERqYjNtM21hLVd0TFZHdGlncVdqR1Z3VEluWTNfbFVPRFdkZkU5RWhacjZpNmphbzNqTjNZSldwNEkwRVQ2UEhabjQ0R01kVEp4eWU4V3AzdWoxaHFPdXA5cmRCeGJpY2ZNUkY5cUt3eEc2YjFLdmRrRnJaLXB5Tldn?oc=5",
-      "fonte": "CNN Brasil",
-      "publicado": "Thu, 17 Dec 2026 12:48:20 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Copom corta juros, mas reconhece riscos de inflação: a contradição por trás da decisão - Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEJNZmluclRzZHpWMXJYYnJNTXBQZVdTdExmaWN1WHJ1R2lhYTlMQy02djVQaGZ6Yk11Zk5ma1RXV0dUbzBiWC0zbGZockpEdDFobW9ZbXhvNHBLbzk0LVYwRVdBWV9yS1k0cUhmZmJhUGRJbFZtTjlUZ0FVdWVKcExCdTdoTzhuOXVn0gGQAUFVX3lxTE54MUpQVGE2OFBaOGxZODFCdlhaN2xNZ3BjRDlFZ0hlS1YxbXZkdFlnS3VZNEp3WFBRRUliRXFIVG1lbjd4X0dtaVotdWU0QXd4NUVHYVRIYnF3UWhNVU1haEJhcDhxUm1OWFhocjRMTW9teEtLRWIwRjMyWW5qSjRZQ3hJemdFUWFTd21LNXFRdA?oc=5",
-      "fonte": "Nord Investimentos",
-      "publicado": "Thu, 17 Dec 2026 07:14:07 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Informações Financeiras - Enfoque - Informações Financeiras",
-      "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPbUFDSEN3d3FFMjVKOU51VkVyY3laTzNTN3NFdDB6VFhWcGpRT2tVTzNVNlFEOF9yOWZLN2FSOERET2YxdmtjV085X29SczZQal9QTFpXd1plbm9yS1FSdThnSEtONXZkVFl1dGt3bUhCWXBPd282YjAyUnV0TldDU1pTd1NCSmVaU3BNOWZuTXgtcHc5LThROW1WYnpyMENlSFdlbUQ1Wk1MWFp6N3B5QUxyZFNRMFhva0pxdE9CWjBqU05ZeGxHNHJPdFpoVmdjS3RYUG8xRzhjdVZPbHRQd242OVoyTy1sMXFWNnVuVF9lZnpQdV80SU9GbURVNUY4MWJmbmJWUjk1WnFjT19TLTBBM3FoUUFLSE1QakJ5dEtJNE1WVW5aOFJUWnZSdkxxTl9JRlJTbmlNMElBNzlrNlVJNEhHa2JXLS03ellnNTZrWk1pME9XX1FBdTl5NUZ4WVNhZzZGaFJEaFV2T01laF8yU1MzWmwtODlfcEtWcGpvaGxwbjQ2eDJFaGI5M1UwRmwtX0ZPSHRXLXZ4cnMycVZLZG52Rjd2czNvQUViUWxraDZoWGxtQ0xGVG5EMlQ1Z3dDS2RERXpNTG9qaEZsbEg1QTdLVjZleWJNTE9UZ1UyRTZLZUFvR1diRkRhZE82R3dtamc5OGFjTlRFbHdyUHp1a2RlMUZnMjMzN01oTQ?oc=5",
-      "fonte": "Enfoque - Informações Financeiras",
-      "publicado": "Wed, 16 Dec 2026 17:22:54 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe 1% e retoma os 165 mil pontos - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmFKTEpPOFdvRklSQ1cxS2g5dTRtaFV4U0xxWTIwTGtvMC1hRmpZTFE5clpRYlpqelVZZzZ3MUliWGNFLWFkNl9qV1V5Vkpxa0NYRGtCd25hZkpSeUlsaDFaTmVKOXl6SGZzYXBEaVVkY0lYeEZzRVVLOVgtSDA4WnpFOTRJYjF6VWUxR191RQ?oc=5",
-      "fonte": "InfoMoney",
-      "publicado": "Thu, 17 Dec 2026 13:11:23 GMT"
+      "titulo": "Relatório de Política Monetária de dezembro",
+      "fonte": "Banco Central",
+      "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf",
+      "publicado": "17/12/2026"
     }
   ]
 }
