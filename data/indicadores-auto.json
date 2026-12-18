@@ -387,8 +387,8 @@
       ]
     },
     "dolar": {
-      "nome": "Dólar comercial venda",
-      "valor": 5.725,
+      "nome": "Dólar PTAX venda",
+      "valor": 5.7256,
       "unidade": "R$/US$",
       "referencia": "17/12/2026",
       "fonte": "Banco Central do Brasil",
@@ -520,7 +520,7 @@
         },
         {
           "data": "17/12/2026",
-          "valor": 5.725
+          "valor": 5.7256
         }
       ]
     }
