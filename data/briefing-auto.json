@@ -1,34 +1,76 @@
 {
-  "atualizado_em": "2026-12-18T08:16-03:00",
+  "atualizado_em": "2026-12-18T13:29-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "BC reduz projeção de crescimento de 2027 para 0,7%",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
-      "publicado": "17/12/2026"
+      "titulo": "Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic - Contadores.cnt.br",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVlIwSGdtNXVrYm02VTMweFJXcWw5NXltbXp6Q1pmYURKZHVhYVlJSkZYUHBBX0hJMFQtOFBaTUNSc1pjaHJaTXZQVC14TnZfZGJIV2Fib0VzY0Y4aUUwQkt6c3FrSkxLM3B4RlI5dUx6YjVFMHZTMFBrWjFScm5zR0pWS3lmbFlObGxHa2Q0NEdCbXpGbzc4ZS1ZcVFmblpsNjVpRXhiNmhuTUlHMkd3ay11dk5NQ1BYRU1sdC1ScXB1ZGdHTHhzOFNVQW8zWVg1OUctREJReEp1dw?oc=5",
+      "fonte": "Contadores.cnt.br",
+      "publicado": "Fri, 18 Dec 2026 11:37:55 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Dólar fecha a R$ 5,6781 e Ibovespa sobe 0,87%",
-      "fonte": "UOL",
-      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/17/fechamento-dolar-bolsa-ibovespa-17-dezembro-2026.ghtm",
-      "publicado": "17/12/2026"
+      "titulo": "Análise: BC constata que a credibilidade vale mais do que Selic - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUUtCd0p5Q2xULVVKclgtaHJlMllsNlJnT0xpZi1RLXctTGhPRTg0NG9NbVJtSDMwZXJad1g5bk0tYThOMUU2ZkVxNC1xcENDZF82dUduV0tlTkc0V2o1N3YwaThrWmJUQmpxbGpzTjBkaGUtMThVYUdIdGRKZ09peGlIa09jbWxZOVQ5RUNtUTE5dmJ5dktKVzE3c0djTmhqbjdPSzYteUtjRWw3NzRic2RSMFNSMXp2QU1maXRhMDlrSHlxaWFtMlhGQWNONGtTVGFaTlljRQ?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado": "Fri, 18 Dec 2026 04:10:52 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNelRZaVdra2liSkdhY3FoWWFtQU5mdXI4MF8xSnVoNmtUSXFVN3p3WU42WS1iMnhwY0pMSmNTMDN0NDF2M0RUaWhSWm9HYk51c1BoVGU2cjAyVnlkak5yYzVfejNQempIX2lFeFlIaFo1S25PSTY1akxUMngzcHh2b3pES2hkRTlMZk9WSXVnclo3ZlhEM2dfRzE4R3ZCMng2MFJ2ZmFFdXF1cTlROWJSUkRJMDJPUHJRTGtES2pOOWpxMWZzNVctV09VbXB6TFMtcjBDMDlJbFhqdmlIVWRqYnFPY0J4cmNTcDgxTUNR?oc=5",
+      "fonte": "Folha de S.Paulo",
+      "publicado": "Thu, 17 Dec 2026 18:03:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "BC reduz à metade previsão do PIB de 2027, mas inflação trava corte de juros - InvestNews",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVR5MVdUNlJPMkFaNHNueVJEWFE1NWxnUmVhTFdHZXc2VW5Pa1padzY4TlloNWhJNFR1NGxuMHpiZXpLaklsVVRZbkVidlJlQTY0UTV5ajV5S2V5WVN1OFBpUFZuNTZmTEFXaFpGUnJSVXdheGJRNlpETG9DQmo0dlRmUdIBiAFBVV95cUxPN19JNUctX0JpM0dROFhicWFiclVmVW0zR2MwTGdVdzY0WVZBWFVvOXRpQkxhc2ZwMldMbEZGVExQT0NfY0dIUTRuRzF5ODN6VUZrQ3V1ZGx6bTFpOGktRUtNVWZLdUx1R3BlU1piSHc2ekhqRUhKY1BaLTVHbkZSUUtjY2ZXMi1Q?oc=5",
+      "fonte": "InvestNews",
+      "publicado": "Thu, 17 Dec 2026 18:54:52 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Paulo Gala: O Copom acerta - CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pRzlZZWg2TlNKSldKS1NQaTRKVURqUWtWNzhFclRTRTZXMkRxYzZxanFrdnhYcmxjM01ZRWtLVm1uNkM3MTdWanZiNzI4TGJER2YxSER3ZnM3RmJaZXUzRzNTSVNQZw?oc=5",
+      "fonte": "CartaCapital",
+      "publicado": "Thu, 17 Dec 2026 16:51:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "BCE aumenta taxas diretoras em 0,25 ponto percentual",
-      "fonte": "Banco Central Europeu",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html",
-      "publicado": "17/12/2026"
+      "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87% - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOemFpWEU2NVpyNG91amlyWEpZOFJMNi1XMHUtQkU3VkRFMWFOME1yem1ONGJBRE5WUHo2SEt3Ul9QXzFvYTFHYWxRQ1hRd2ZvREdFSnVxdUdSX2ZmUWJKTzBYSC03aFZhX1FzNC10T1lLMmZkcFVkTnJjY2hGR3lYMlY3VXhiRElKSEpmRGxLYnVZZTZOemRiSzVqMA?oc=5",
+      "fonte": "Money Times",
+      "publicado": "Thu, 17 Dec 2026 21:34:00 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Relatório de Política Monetária de dezembro",
-      "fonte": "Banco Central",
-      "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf",
-      "publicado": "17/12/2026"
+      "area": "Mundo",
+      "titulo": "Ouro recupera fôlego e fecha em alta de 2,63%; entenda o que mexeu com os preços - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlZjb2Rac2dIdmFYbTU0QTIyNFo0R2s2RWtkT25BUmc1VUx2NjJDOXNGeFI2Xzg0SW9ES1VLd0dndmhWWEVnQmlscm5Talk3a3hfcU9sY1NoRDA3NVlDQS1jUkJYZklmRkI3Vjl1N0xjNDZpS0FOdXF1MDRXWWxwcHU2aUc0Mm51eC1QS1NoVHhHSTZRWTZvSDJzRQ?oc=5",
+      "fonte": "Money Times",
+      "publicado": "Thu, 17 Dec 2026 19:19:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "O Fed aumenta as taxas de juros - Um teste para o crescimento global. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNS1wNWpmRWVjYlRtS1lWOU1VT2NuX3pVcmNTNElEaFExV29Xa2tmNVNMZlNWa1NOekVLVGptWGhfY0dGZFNMcXlieUZVRmxNbGhSa0N0T2xHYmRLckxHUlVMcEpMcGl2OFVBX3M1eldZWUFWTXZoZDdaUWN6VlNHa3Zsaw?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "Fri, 18 Dec 2026 04:44:59 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar fecha em queda de 1,72% com retorno do apetite por risco global - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzBJcXlEdnA5NWcwRS0wSXFCNjlRV19OT01ld2tZdWU5RjhlbWFyLUFsSnZwdVk3ejhNTEU1QnY2VFRmQkJTQzdHRzhJSmFkZWlHb0FVaVlJZ0ljejUzYXZmeVFvdjNJMjkxaUFlQ2xLVkdEeklkUHNoTTFoMkxFRVJIN0xuRUZVcUtpUkQ4NWlNWTA1WUZremgtYW1VaHVwUUNuSlI1X1VKdEVWNy02aTJfdw?oc=5",
+      "fonte": "Money Times",
+      "publicado": "Thu, 17 Dec 2026 20:39:01 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXFXYzBNLVhRZmlYaXBTX1h1ajItOExwWDc5X2lNU3lzeTFRQXVsRVo0WDBrRGQ3Sk5uUFlTQ0g5U2RQSWU0NmlZNnlrLWktMWQ4azAxeVhUdTZ5NG1TUFBLemptcjBVeG8tcGdrQTRtUHRyTDJQV0FQMU5NM3UyZHVoMmRfcHhVMkZJSkFNVQ?oc=5",
+      "fonte": "InfoMoney",
+      "publicado": "Fri, 18 Dec 2026 13:21:31 GMT"
     }
   ]
 }
