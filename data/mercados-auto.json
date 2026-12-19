@@ -1,10 +1,10 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 164963.09375,
+      "valor": 165061.40625,
       "unidade": "pontos",
       "referencia": "18/12/2026",
-      "variacao": -0.04,
+      "variacao": 0.02,
       "decimais": 2,
       "historico": [
         {
@@ -125,7 +125,7 @@
         },
         {
           "data": "18/12/2026",
-          "valor": 164963.09375
+          "valor": 165061.40625
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
@@ -261,10 +261,10 @@
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3667.69995,
+      "valor": 3675.1001,
       "unidade": "US$",
       "referencia": "18/12/2026",
-      "variacao": -1.79,
+      "variacao": -1.59,
       "decimais": 2,
       "historico": [
         {
@@ -385,16 +385,16 @@
         },
         {
           "data": "18/12/2026",
-          "valor": 3667.69995
+          "valor": 3675.1001
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 88.1,
+      "valor": 88.23,
       "unidade": "US$",
       "referencia": "18/12/2026",
-      "variacao": -1.74,
+      "variacao": -1.59,
       "decimais": 2,
       "historico": [
         {
@@ -515,22 +515,18 @@
         },
         {
           "data": "18/12/2026",
-          "valor": 88.1
+          "valor": 88.23
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 45513.01,
+      "valor": 45897.16,
       "unidade": "US$",
-      "referencia": "18/12/2026",
-      "variacao": 3.44,
+      "referencia": "19/12/2026",
+      "variacao": 2.51,
       "decimais": 2,
       "historico": [
-        {
-          "data": "19/11/2026",
-          "valor": 62996.68
-        },
         {
           "data": "20/11/2026",
           "valor": 61921.36
@@ -645,22 +641,22 @@
         },
         {
           "data": "18/12/2026",
-          "valor": 45513.01
+          "valor": 44773.93
+        },
+        {
+          "data": "19/12/2026",
+          "valor": 45897.16
         }
       ],
       "fonte_interna": "CoinGecko"
     },
     "treasury10": {
-      "valor": 4.9,
+      "valor": 4.99,
       "unidade": "% a.a.",
-      "referencia": "2026-12-16",
-      "variacao": 1.24,
+      "referencia": "2026-12-17",
+      "variacao": 1.84,
       "decimais": 3,
       "historico": [
-        {
-          "data": "2026-11-03",
-          "valor": 4.95
-        },
         {
           "data": "2026-11-04",
           "valor": 4.9
@@ -776,10 +772,14 @@
         {
           "data": "2026-12-16",
           "valor": 4.9
+        },
+        {
+          "data": "2026-12-17",
+          "valor": 4.99
         }
       ],
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-18T18:10-03:00"
+  "consultado_em": "2026-12-18T21:35-03:00"
 }
