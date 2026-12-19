@@ -1,44 +1,87 @@
 {
-  "titulo": "Dólar recua na semana e Bolsa termina perto da estabilidade",
-  "resumo_executivo": "Edição de sábado, 19/12: retrospectiva do pregão de 18/12, sem cotações ao vivo.",
-  "brasil": "No fechamento de 18/12, o Ibovespa atingiu 165.061,41 pontos (+0,02%; -0,07% na semana), segundo a B3. A Agência Brasil informou dólar à vista de R$ 5,659 (-0,31%). A arrecadação federal de novembro somou R$ 253,923 bilhões, alta real de 6,84% ante novembro de 2025, segundo B3. O Congresso aprovou o Orçamento de 2027 em 17/12, conforme UOL; metas fiscais não são resultados realizados.",
-  "mundo": "Em 18/12, Dow Jones subiu 1,23% e Nasdaq 1,92%, segundo Estadão Conteúdo/UOL. O Brent superou US$ 90 por barril e avançou mais de 6% na semana, segundo Agência Brasil.",
-  "impacto_pessoal": "Juros elevados tendem a encarecer o crédito. Uma queda do dólar não garante redução imediata dos preços; petróleo mais caro pode pressionar custos de transporte. A PTAX é uma referência distinta do fechamento à vista.",
+  "titulo": "Perspectivas econômicas para 2027 entre Brasil e mundo: juros, inflação e riscos fiscais em foco",
+  "resumo_executivo": "Esta análise baseia-se em manchetes recentes captadas em dezembro de 2026, sem verificação independente das informações. O cenário brasileiro para 2027 evidencia expectativas de Selic em 13%, inflação IPCA acima do teto, manutenção da taxa básica em 13,75%, além de risco de queda no PIB e crescimento da dívida pública federal, que pode chegar a R$ 11,5 trilhões. No cenário internacional, o ouro teve queda ligada à expectativa de juros altos pelo Fed, que projeta elevar taxas diante da inflação, influenciada também por tensões fiscais globais e avanços tecnológicos como inteligência artificial.",
+  "mundo": "No âmbito global, as atenções se voltam para as ações do Federal Reserve dos EUA, cuja liderança sinaliza juros mais elevados para conter pressão inflacionária, especialmente com o impacto da inteligência artificial. Isso provocou queda no preço do ouro, reflexo das expectativas de aperto monetário. O ouro fechou a semana com perdas, enquanto os mercados globais permanecem atentos a riscos fiscais e perspectivas econômicas para o fim de 2026 e início de 2027.",
+  "brasil": "No Brasil, a expectativa captada pelo Focus indica que a taxa Selic deve ficar em 13% em 2027, enquanto o IPCA deve ultrapassar o teto da meta oficial de inflação. O Copom manteve a Selic em 13,75%, citando como fatores o preço do petróleo, efeito do fenômeno El Niño e alterações na escala de trabalho. A sondagem do Banco Central apontou aumento para 33% na chance de queda do PIB em 2027. A dívida pública federal projeta alta, podendo chegar a R$ 11,5 trilhões, e a taxa de câmbio dependerá das decisões fiscais internas e dos juros nos EUA.",
+  "impacto_pessoal": "Para o cidadão comum, os dados indicam que a inflação pode continuar pressionando o custo de vida em 2027, tornando o planejamento financeiro mais desafiador. A manutenção ou alta dos juros básicos impacta o custo do crédito e investimentos. Além disso, a volatilidade cambial pode alterar preços de produtos importados e viagens. A compreensão desses elementos ajuda no monitoramento das condições econômicas pessoais, sem que haja certezas, dada a natureza prospectiva das informações.",
   "pontos_atencao": [
-    "Orçamento de 2027 e execução fiscal",
-    "Juros e custo do crédito",
-    "Petróleo e câmbio"
+    "Expectativa de Selic em 13%, com manutenção em 13,75% pelo Copom, destacando fatores climáticos e de mercado.",
+    "Possibilidade de IPCA acima do teto da meta oficial para 2027.",
+    "Risco aumentado de queda do PIB e crescimento significativo da dívida pública brasileira.",
+    "Mercado global reagindo a sinais do Fed sobre juros elevados, impacto nos preços do ouro e incertezas fiscais globais."
   ],
-  "atualizado_em": "2026-12-19T08:17-03:00",
-  "base": "Dados e reportagens consultados de 18/12, B3, Agência Brasil, UOL e ANBIMA; análise editorial.",
+  "atualizado_em": "2026-12-19T12:35-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Dólar termina sexta a R$ 5,659; Bolsa quase estável",
+      "titulo": "Selic em 2027: Focus vê 13% e IPCA acima do teto - ativovirtual.com.br",
+      "fonte": "ativovirtual.com.br",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWxnY2lHeGxMdVEtMmFSdjd3b2gzUU85S21jVlgwS0lORTRLVW95ZDE3Ujg4Y2Y4Ry00WnpkenIzSE5rQUtvRU8zQ0t2YTUwNFZZVTFCR2pWRlZDU2tEaGhZZTcwOEtXbThNVV82MjRNOEZDbk5NWXVUVEJzS1pqOENYdFFTNjVGYXo5c0QtQVpraTNYY25TNA?oc=5",
+      "publicado": "Sat, 19 Dec 2026 13:16:04 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Sondagem do BC mostra chance de queda do PIB em 2027 subir a 33% - O Cafezinho",
+      "fonte": "O Cafezinho",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNDVSVjZQTllnNXV5RU5XREhkV3Z4T09nSVFMRTNQeFFkajRyYTNjdG50amV0RGZwUGlTdFpDNDdDY2V2d2NRaFZtaENITG9PNzB1NzZrUDk0Ui0tZlNxekpscTVZaWJUeXZuZGNGb2JPUDF0WHJsdVdDbUw5ZDFTUlRwMTRQUVJ0S0V6a3V1X2xFNERIQVhORkx0Rmh5a01ibm93TNIBqgFBVV95cUxPMUkyNTlXRHBXWWlVdExEYk81SHJhN0ZVNlZibGpVQU5OamJhdkVvM3ZkM1loLWZRSlRDM0FoUjhKcVF0LXlldTZ6UXlqczR1N1dUdzlDcUpLVE9jdHA4T0trZzdzLTJNUTR4RGRXeURDRFdyQ3dnMEtQWWVTMDJvRm1OZFotNkVIT0ROQzVvRHFNeUMyNWNRRmFKU0hvc1E3NW1KZzk3OHhuZw?oc=5",
+      "publicado": "Sat, 19 Dec 2026 09:15:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Copom mantém Selic em 13,75% e aponta petróleo, El Niño e fim da escala 6×1 como justificativa - Brasil Fora da Caverna",
+      "fonte": "Brasil Fora da Caverna",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTXBEbmttWEtiOHdZbFJpT05nZnJiZ2o0UG4wUklWcVRBdklVNXprQXVfaHREblNkQ1dGb2txaTNUUmxEYVZaOWRialJpT0haZEU4RW9mVHd6VE1jX1l2MDNWS3Flb2JWTlhtcDN0Q2FMREgyeWdPNVJzdGxMUHhWVDZoT05INjdJYUZnLWNMQ2cwS1ZKZFkyMjNlenlUYjRnYktxdnI3NzloMnpBT0xra1NpRWphclFfQlpBd1dIbjM5Qkx6eUE?oc=5",
+      "publicado": "Fri, 18 Dec 2026 19:46:45 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027 - Agência Brasil",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
-      "publicado": "2026-12-18T19:20:00-03:00"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmdQUE1oSDFRQ3lmQ1NETUxCUzVaZlItYUVEaXBWcFV2UEllby0yc19UNHEycU01TDdSX0RtWjJYU1J0ODIyeVFOekFTOWJEREN4THVRQ0JwS2NEUldaUThUQ2VXOVNOR3ZzZHBLSFlkOXdEY0h2QjhwNFdRVUxzSG9TQlIybE1fSXBUYTNuOWZSRFkxYzdIZDVPVG1lel90SXVmYkdaTW90dkotUExLOWo0MHp2enpMdmxQa3ZR?oc=5",
+      "publicado": "Fri, 18 Dec 2026 19:05:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Arrecadação de novembro cresce 6,84% em termos reais",
-      "fonte": "B3 Bora Investir",
-      "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565/",
-      "publicado": "2026-12-18T19:02:00-03:00"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado avalia Orçamento de 2027 aprovado em 17/12",
-      "fonte": "UOL",
-      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/18/fechamento-bolsa-dolar-ibovespa-18-dezembro-2026.amp.htm",
-      "publicado": "2026-12-18T17:13:00-03:00"
+      "titulo": "Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio - InfoMoney",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1ZZcDlmQWlZdWJTR3ZMQ2JRYlU4bnktRV92bmJITktYVndacEZ1YzRYaE52UDR2NV93S0tsSU5fbGh2NFVPdHR2YVBscE9qODlqNmdmVzl4VnJTcS12WEVaUFJHRUJ2amxZV1QxUWJoSWxlU2IyUmFXWkEtUFhJU2Rn0gGHAUFVX3lxTFBDMDRWWGpuVWdHN1FETnUwR19vd3NYMWltdExSeEY4bm9HN0xwdDVNeHZTcGw5bkhGVkRuTmtzR1paSVpYeEtrOU1acGxJSWZvb0I0QnNYUUhxV2xHMzNFNGRKUUxyWlhubUdvaG5RUDJNUmllYzhDeU9kb2RPM015VTZOa2lndw?oc=5",
+      "publicado": "Sat, 19 Dec 2026 08:00:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Dow Jones e Nasdaq avançam no fechamento de sexta",
-      "fonte": "Estadão Conteúdo/UOL",
-      "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/18/fechamento-do-mercado-financeiro.htm",
-      "publicado": "2026-12-18T18:36:00-03:00"
+      "titulo": "Ouro cai 1,5% após dirigentes do Fed reforçar perspectiva de juros elevados nos EUA; saldo da semana também é negativo - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxSmRlclJ6SWRqSktnTUtjd2lUQllENnhHR25Jc1lUR1JiSWdjYTZpZkRMOTc5QVgyRW5VMjBELV9zeFlBbFY4VndvQk1odUItUFdTUXAwWUpERnE0Tnc?oc=5",
+      "publicado": "Fri, 18 Dec 2026 19:21:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ouro fecha em queda com falas do Fed diante de perspectivas de juros elevados nos EUA - Tribuna do Sertão",
+      "fonte": "Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYThxMElNUnAzc1owMEJNSU5VVHVnS0oyb29HQnd3U1pDSXBWV0x4RWp6TmpuZW53czd5bXpIQlZ5WXpfR2F1b0NRamtUSzNnSXpBYkpTNmZMbmlRM0ttVFk4ejRTbjN1WUxJWTl0OUY5dGVsaUFtYVZNdlJfeDhObUZ1cWppMnlwSFpKanVsdWZlVDlvWUR4QkZUaG9TQXlRLUh3RWZGMDdBYUw1dUZkU09OSlRUcG10QU9qTUtMQko2SXZsMXg0bnF0Z2tRc1NCMlEtQ3RJYzI4QmVObHc?oc=5",
+      "publicado": "Fri, 18 Dec 2026 19:02:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQy12RVNnT25WSUk0M0dVNkpnblM5Y0N2X2p5bjA5OHdybHdZOS1oTGdHTERWaU5sM3MtRHp0aXRaUXFHSVdpdFhvWGVUaFBvVUhPSTlmUUJLZUlLNmZ3OFZpUWh4SC1YRWJ2amlXQWxSbldmRGw4RkVVczVvOEFWUDY3TWJQY2o5VElNU2tNWHJxMHMwOUtEakV5QkZFMXZO?oc=5",
+      "publicado": "Fri, 18 Dec 2026 21:53:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Inflação no Brasil e nos EUA pauta a semana de Natal - VEJA",
+      "fonte": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0dGc3RweVlMMWJNSFdGS1huS290UW5PdUh6TkFXX3NzS1RmbmxMTzloaURjdFFSYWxHbjBwSTlJSVN2bElFUnlxMEVrRzFfMHprRGNWaWl6UnU0Nk1DLVN2MEk3QXlfM1RvNHJjeTZJVUhlUGFFYmI0TUtyVW5HREhNQXVaNExqanpaVDBPb1lOVm02X3dOWjd0MWVFVVJuU3JTRFI5Qlg?oc=5",
+      "publicado": "Fri, 18 Dec 2026 19:00:18 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Presidente do Fed de Nova York prevê juros mais altos diante da pressão inflacionária gerada pela IA - Times Brasil | CNBC",
+      "fonte": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWNjMDNZNG1zbGNMcEhrMmVPNTluRm1NdmdMQTdONTJ4bXFzeW41YTdFbFdNMFpkQTFTWmR1Z3NoWUtpNFVnczhxUTZXQUprNmlPREI1Q2NEeW1ESm5kSTU2U3RnV0drTzQwNmdpcXV4U3ZjdV9KYzBsYUlsZlRWaDZOWlFFOXhjZXczM3dOYlF2YVFJdFMyUzY0ODNPM1BidV9ObFo5T1RvOUFJNnBJ?oc=5",
+      "publicado": "Fri, 18 Dec 2026 16:14:00 GMT"
     }
   ]
 }

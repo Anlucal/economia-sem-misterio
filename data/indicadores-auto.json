@@ -62,14 +62,10 @@
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "18/12/2026",
+      "referencia": "19/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "03/11/2026",
-          "valor": 13.75
-        },
         {
           "data": "04/11/2026",
           "valor": 13.75
@@ -249,6 +245,10 @@
         {
           "data": "18/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "19/12/2026",
+          "valor": 13.75
         }
       ]
     },
@@ -260,10 +260,6 @@
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
-        {
-          "data": "03/11/2026",
-          "valor": 0.050788
-        },
         {
           "data": "04/11/2026",
           "valor": 0.050788
@@ -391,17 +387,13 @@
       ]
     },
     "dolar": {
-      "nome": "Dólar PTAX venda",
-      "valor": 5.6807,
+      "nome": "Dólar comercial venda",
+      "valor": 5.6801,
       "unidade": "R$/US$",
       "referencia": "18/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
-        {
-          "data": "03/11/2026",
-          "valor": 5.4929
-        },
         {
           "data": "04/11/2026",
           "valor": 5.4772
@@ -528,10 +520,10 @@
         },
         {
           "data": "18/12/2026",
-          "valor": 5.6807
+          "valor": 5.6801
         }
       ]
     }
   },
-  "consultado_em": "2026-12-19T08:17-03:00"
+  "consultado_em": "2026-12-19T12:35-03:00"
 }
