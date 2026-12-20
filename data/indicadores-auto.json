@@ -62,14 +62,10 @@
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "19/12/2026",
+      "referencia": "20/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "04/11/2026",
-          "valor": 13.75
-        },
         {
           "data": "05/11/2026",
           "valor": 13.75
@@ -249,6 +245,10 @@
         {
           "data": "19/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "20/12/2026",
+          "valor": 13.75
         }
       ]
     },
@@ -260,10 +260,6 @@
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
-        {
-          "data": "04/11/2026",
-          "valor": 0.050788
-        },
         {
           "data": "05/11/2026",
           "valor": 0.050788
@@ -395,10 +391,6 @@
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
         {
-          "data": "04/11/2026",
-          "valor": 5.4772
-        },
-        {
           "data": "05/11/2026",
           "valor": 5.4615
         },
@@ -525,5 +517,5 @@
       ]
     }
   },
-  "consultado_em": "2026-12-19T22:57-03:00"
+  "consultado_em": "2026-12-20T12:50-03:00"
 }
