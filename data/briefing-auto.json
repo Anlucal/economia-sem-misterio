@@ -1,76 +1,69 @@
 {
-  "atualizado_em": "2026-12-20T12:50-03:00",
+  "atualizado_em": "2026-12-21T16:56-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "O que esperar de Selic, inflação e bolsas lá fora em 2027? - Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3J5WEdGRTlTZmxOMWpVcHpoNUMtTTVVUEhBU0FJRnlJVmdUUWlPYVhQLWl2UENMYzIxdGJSWWdEejZueUo2cjlta05jdEU3aHdMeW5RaXk0SXE5U2tPQU9qa29RVkVibFlqY3kwYXZqc2FwY04xVUlGWlhaQXFycVA4VHd0LXJ2M2xPVjNTM1lVd9IBlwFBVV95cUxPS3FoZ2Q1Z0RyTFY4VzRJVXNoTmhXSF93aDVqdUZQb3ZkSTBzY19wSW56YXJWYXhFYWVNcDNmendMZ21sTTFwZlB0U2xEX0t3N0xneDlSUUhJZTVJb3RjRnlqM0V5X1hPLVdVb0FHeXNzZUstRGFFeGtNMUxTWXZqcV9uMDZzenNSMzFUZnZDc0hRY2FxWmtB?oc=5",
+      "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2NtU1gyeGhSRmx2OC1DSGJaanlkMmtkMmZfYXFyaGRaSUdIcWt2Nm5udlExTTNBQ3NSQkZtNnM2Y1JQWVVpZFIwUm9TaHdXRGVKVlhNRzNvVC11blBtM2I5am9TYk95Yjk4bmw3ZXk4ZEUyZmJmV0lqNGZtVGxUQS1McXZUcnBScWJMMlFkSnBveFNtNExfTXN0VnJzUEs2X3BaVEY5WjA4YWI0Nnlvb05obkNPbGNHRVdOdXQxaWd5QQ?oc=5",
+      "fonte": "Agência Brasil",
+      "publicado": "Mon, 21 Dec 2026 13:45:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Boletim Focus: veja as novas estimativas para inflação, juros e PIB - Jornal do Brasil",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSTBjTHdqVTgtb2RMSWxpVnYxTldsQm1rdnFHSlB0OTM4SWJyMFpqb2h1YlppbXdEX0IxdEZjYWxsbEFtdWdyd05KUHowZjdXWnpaQ3d0MUdKeV85S1Jsa1R2NkYzLWktNTQ5YjIxX05uWkFnaVk5WnJGVllPT0hHdEFzRjJVcDFteXVzRzBrTXVuZ01YT013bk9qN19tRDRJb2FYUDNtONIBrAFBVV95cUxQUUJDQjZOa0tXLUt6VW5JS0RSSEdOa2xNZ0liZ2ZvcExGZmh0d2tFck42WUhzcFE0Sk5KY3lpek5xRTdyV1RRTkg4azZoVThXa25RSkNQMVZUc3p2M1I5NE5MTkxjT3ZvVlJBX1BaRktaZVBLUUs5eXNvTTBGVEd2Z1FzZFpKdDBOSGNoeVczU0tSblA0bXE3ejhZMUV3c1hYc2U1bU5mNTBMYkRz?oc=5",
+      "fonte": "Jornal do Brasil",
+      "publicado": "Mon, 21 Dec 2026 14:25:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Mercado eleva projeção de inflação para 2027 e reduz previsão da Selic - Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc09YWnNlYmJsNWI4MG1XSDlBNE9CNXVRblc5VWprT0xQWUtSOTJCZzJtRGZmNllEaXdqWjlDWTJjYmwtckRNM0ZrQ1RLbDVTTlZYc2YwOWRhVXNOWFhTbU5HUXJPbzdNLXFPUEZqUDFHOFJTQkthdE5iTFdIVU5NZzF6M2hJQy1aeHdUOTZBQmpWRmF0cFJJNXhnZnJ3YVkwbHZOVThGVGZSY0steXJmVGE1VkNDQnA0Z05IbU5HS1pvaGdnN2RkX2d3?oc=5",
+      "fonte": "Tribuna do Sertão",
+      "publicado": "Mon, 21 Dec 2026 13:45:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
       "fonte": "Nord Investimentos",
-      "publicado": "Sun, 20 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Inflação acima da meta e juros elevados devem limitar crescimento do Brasil em 2027 - Enfoque MS",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0Y2Qi1LZmZjeGZaOFBEU0JHbF9kczZMdHhzRThGNHNlblc0Sm1hNFFpcktWNkQ4RTlQaXhmeHc5ZVpiUDdtdnlQZ013MHdMMXg5YzRWMWg4SmRzUmpZX2Noa1g5cFhKYlBVY3h5OHU4SF8xTjZVNVc2UEFCeENUYk1ZQ2x4aFA2bDgyaFBSWnFVUld0SWVRYUZ5dnFpeUtBZWtqTW1GR1B4Y29kSmUxVS1RMA?oc=5",
-      "fonte": "Enfoque MS",
-      "publicado": "Sun, 20 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Inflação e juros elevados devem limitar o crescimento da economia brasileira; veja cenário para 2027 - R7",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMk40MTBlbV9sdU9DYlNCNlFhQkFNeFN6Sm9Ca0dkZ3NIY3R4dFlCeVJneTZ3VWhSSW5CQmZyZC02TzM1RUdTN1ZlcXJaaDdrcExMLWVtRk0tZnlrb0x0TVEyZEZtWW9xZGg4UHBxNk5IMWVzRkpYSE40QXZxcWdnM3RzVWZJMWlQblBZV1E3U3haNjhRaDNzd2JLc3l1QTBWcUJ0ZDlvbTRhRnpOd0pUem5tdFU5UmNsM05yem5nLVVXUWdHZ2pETzYzV2NHSFdnZUdxdklyb3RyUQ?oc=5",
-      "fonte": "R7",
-      "publicado": "Sun, 20 Dec 2026 05:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Juros brasileiros recuam em meio a risco econômico - Claudio Dantas",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1scFVUTV9yckNKbnQ4QWVpbGVsNnMtaVZpRHR0a3RHRFQtQl9jUXBXQjhkZ3I3UDBxMXdXMzdFem5fTUVVYUtidm5PaURMTmpuaTZQSzJ4TVJpUXBOQUNXeVhQZER6M3NUZ2NDeUJhNEg?oc=5",
-      "fonte": "Claudio Dantas",
-      "publicado": "Sun, 20 Dec 2026 14:54:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027 - O Petróleo",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTldXcEVDbUZXS05wbGhGU2JJaDAtaUxBYU9URkRtZHVqUkptLTJhY0oxcGJHXy1YMDlyVC1KMDJMWlhUUVVtZ2hlQml0cWFkVDVrZm9NT1VROEEzZ21PVnIwaWZZMFFMNzZvTWJpY3paMzBMeEpGU19MNUY0cEN3bEVkcWxqZE41emxPMjFLdlNqM3E0SmREY0hORExwaDdxZmJENndrZkNvT1Q4VExr?oc=5",
-      "fonte": "O Petróleo",
-      "publicado": "Sun, 20 Dec 2026 14:31:49 GMT"
+      "publicado": "Mon, 21 Dec 2026 16:40:10 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN25KSFZnMWlSVkUwd0pPMWRLQ3dQMUFuQ25mN0x2V2dlb2JzX1hsb3ZUb01JSnJ2YmlSYUs2cUZBSU5xMVE1QlRkZklkdUxzMF9jTEt2bjc2ZTNUcUc1eEpJZHQzaGRBbHBDWnRWc0JLQ0xqaXN6NmgteTRhUlNmNU9pQU5BMF9TNkFSaDFELWl5elNCODFlLVFCa0ZrWHFlT2ptQk4zVW1pMEE0WEdyTTBnTkpRNXFUejdyd0pUQWhnSUk?oc=5",
-      "fonte": "Money Times",
-      "publicado": "Sun, 20 Dec 2026 14:40:00 GMT"
+      "titulo": "Inflação nos EUA antecipa altas de juros: o que muda para quem investe - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDczTGtoWGRPcEpFTkZDaDc1c2tqRmdsRkJyU2c1bG9GYU4zd0VOUDV0M19tOVJWVHBNU0lESXhudWFKdlZ0UENnSThPZ0JOM1JIN1B2OE1qY2t2bHFiTExzWHNlZTFJVW8zZnNLdEpRZVg4Sl9ITk9PR2tGdmE2Y3V2MGJYVjQyZmt3X0praUtQOGhueFd3WndRdlNtcVFSaV96T2VtV2pjcmdlUUlKX3FtVS1pZXVPQWlNOTRzZUtTNm9KQjVaal93?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado": "Mon, 21 Dec 2026 12:57:54 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Perspectivas para a renda fixa em 2027: um admirável mundo novo - Funds Society",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1hxQUFnMjFUWWpFb0ZpRlFESWdiaGVoQnZfanBXbUFTS0lPenNPNV9RYzlzRV9vMjJxQmVWZk1rVE44SWlXQjU0dWJ6UDlFVXlKYllrRjVsc3UwRndFX0RhVGJmLUY1TnZrTlFuM3lxUEgwLWhTRjRVOXp3R09MWDFQLTJXSm4ybUZlb1llUG5xQ080Z0t2blprWWRnb2NPYTZBeC1EeTZUQjlod3BodA?oc=5",
-      "fonte": "Funds Society",
-      "publicado": "Sun, 20 Dec 2026 06:47:55 GMT"
+      "titulo": "Dólar sobe a R$ 5,68 com cenário fiscal, reforma tributária e inflação dos EUA no radar - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd1d5LUdreHpma1JPdW9xRzcxT0g4c1NJR2ZKVHBSUTYxRFBrSHpzNTl0THFCT2JXcHdMekZKX1dxTk90VEZlejNCQl9pUkFiRzJxWlBVa0txMVpOQjVJMC1kYWxCcmp2UERqV1ZHYXVLUTJfbXhVTWJzaXdvLWt2M0sxSXVGU3d0YnJOWTlWR0RoWW55S0lDU0FpdWhPLWNwODlxNVNMd1ljVmpUYTN4cVJKNExqN1JxZHVfTi04a2oxRzBWRnFXSnozYmVUUVZidVVGS3hYZG53Y3JFY3p2VDlVOW9mMV9NdGNBNTRncktoWWM?oc=5",
+      "fonte": "Portal do Agronegócio",
+      "publicado": "Mon, 21 Dec 2026 14:10:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança - Expressão Rondônia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEtUenNMTkQ1MXhSRlBIb1FUUHNkYjdKaEJWcTlGRm9EU0UyM25WeDJFOGJqWVFJcUVsSVFYNm5HRGJQSUZ0ak8yd0tVak9DMVBDZzlsVzdsVzc4U1I2Tkl1aWNuMFFFS3dhVHM0a0VhOWNmU1AxMzB2Y3VxNUdtclJEYWxNVE1XcEVTaEdIRDhzOFZCcmNjUkxMQXJSbjZydU9KTGR6YS1USElicHJ5NXItTVhuLUJPZXpPTw?oc=5",
-      "fonte": "Expressão Rondônia",
-      "publicado": "Sat, 19 Dec 2026 18:17:06 GMT"
+      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior e tenta manter os 166 mil pontos - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0hjbnBkZVVHdENlRUFwMHp2anJINW5oWG92SFFzNS1vRktrTTlqM2hkdnl1QkRJTjE5ckd0QWhnaUswY3FrNFQ2ZHRDaXh2MUFjRDVONHNQQVdmUDN1MElzU2E2UWppOExnQjZNTlNBdTZGZmh4ZmxhTlJoTHNyZ0ZVUXRid256WEVrM1dBTQ?oc=5",
+      "fonte": "InfoMoney",
+      "publicado": "Mon, 21 Dec 2026 15:06:53 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "O dólar americano atingiu a maior cotação em 21 meses, enquanto a taxa de câmbio do mercado livre do dólar no Vietnã se moveu na direção oposta. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHhDM2Y0WGU2VlUxRjEyc19kSG4yaXpZYTlmN0hVVGNyOFB5Vm1rZWE4TVZVT3FLZGlRbVB5NHR1WmU3eDdlZ0JHX01abV9uYkZvMFlFSzNDRG54dnBjM3JWT2JldUQ4ZVVCWEpRNXZsblpOUkNmb0RNUk14TUJpQTJ3Uy1KTmdDUG9meDE2VzBKelFIZW1TVy1LN1VuZWh6?oc=5",
-      "fonte": "Vietnam.vn",
-      "publicado": "Sun, 20 Dec 2026 06:09:25 GMT"
+      "titulo": "MERCADO MONITORA INFLAÇÃO E PIB DOS EUA EM SEMANA DE NATAL - Bahia Econômica",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFJmbjNVYkZyaVRTSGxBRUNJTmlsZDNOZmlLU3p4NUdYZ05Cc0pIYzlfQUhJUnpUaEhDMWVrbUN5clY1c1R3dVVJX0tXOERfMjB3WUZ2S3pKMDd5TUM3NEs1Y2p1MHFYUG5HVElwV2FiSDFweGJSRHVyMmdIYXhTNzk1M2JLaDl4OUExcHhoUFVIa1BkV28zcGlXdnU5d0VmdUlaQldIX0k1cWVjRU9GOGdHVi1YQQ?oc=5",
+      "fonte": "Bahia Econômica",
+      "publicado": "Mon, 21 Dec 2026 12:47:09 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Dólar cai após revisão do PIB pelo Banco Central - Seu Crédito Digital",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iUklmUnlCTkNFT3lITDh4VWRrNWpSLTJZWFMxOWYxRFd0MVVhVE9GNW1Va2RvWE1GQldrLXo2cTRIcGx2akNsUHVjSEExaHpwdG5CREpFa2lNaUNpcXNTa3F0aEF5ZG12OFBHSkJySTVhb3pGWDRybFpNWQ?oc=5",
-      "fonte": "Seu Crédito Digital",
-      "publicado": "Sun, 20 Dec 2026 12:00:00 GMT"
+      "titulo": "Ibovespa sobe com reforma tributária e inflação dos EUA no radar; dólar oscila - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckZldEQ2SnhWLVEzS3R0cmxJSVo1amRoNHg3R05tNEhPYldYbkJxV1dOY1M2VWdYTGU5QTh1UGhFSDVRVDIwTlRMakpnWjFCVmtBMVdrLU1EeDlGZzdhT2dtNDktMlNvZ0VWaFBYbE9MMVg3ekJvWDBTTTdJcHZXcmhNWmx5SDdSSVJoMXAzUmhRVi1YY2xsdjdKN0JOU0hLZzBVNWJR?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado": "Mon, 21 Dec 2026 12:22:40 GMT"
     }
   ]
 }
