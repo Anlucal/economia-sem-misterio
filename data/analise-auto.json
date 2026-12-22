@@ -1,58 +1,66 @@
 {
-  "titulo": "Inflação esperada sobe e crescimento projetado cai",
-  "resumo_executivo": "O Focus divulgado em 21/12 aponta IPCA de 5,38%, PIB de 0,60% e Selic de 12,75% para 2027. São expectativas, não resultados.",
-  "brasil": "Em 21/12, o Ibovespa fechou a 167.388,40 pontos (+1,41%) e o dólar à vista a R$ 5,6551 (-0,07%), segundo Reuters. A Selic meta permanece em 13,75%.",
-  "mundo": "Para 23/12 estão previstos IPCA-15 no Brasil e PCE nos EUA. Os resultados ainda não foram divulgados.",
-  "impacto_pessoal": "Inflação reduz poder de compra; juros elevados encarecem crédito. Uma previsão de corte não garante redução efetiva.",
+  "titulo": "Mercado projeta alta da inflação em 2027 e desafios globais para bancos centrais",
+  "resumo_executivo": "Com base nas manchetes de várias fontes, o mercado financeiro aumentou suas expectativas para a inflação no Brasil em 2027, enquanto revisa para baixo as projeções de juros. Globalmente, bancos centrais enfrentam desafios como inflação, avanços em inteligência artificial e níveis elevados de dívida. Cenários imprevistos podem influenciar os mercados internacionais, enquanto o Brasil monitora seu desempenho econômico diante dessas tendências. A análise considera apenas os títulos das notícias, sem verificação dos conteúdos integrais.",
+  "mundo": "Bancos centrais do mundo enfrentam desafios importantes em 2027, incluindo o controle da inflação, os impactos da inteligência artificial e a gestão da dívida pública. Relatórios destacam a possibilidade de eventos surpreendentes nos mercados, com oscilações regionais como retração da Ásia devido a restrições tecnológicas e sinais de alta na Europa. Também se registrou queda na confiança do consumidor nos EUA em dezembro, refletindo incertezas econômicas e ajustes no mercado acionário.",
+  "brasil": "No Brasil, o mercado financeiro elevou a expectativa de inflação para 2027, ao passo que revisou para baixo as projeções dos juros. Além disso, há preocupações sobre a desaceleração do crescimento econômico e o impacto dessas alterações nos indicadores fiscais e câmbio. Essas tendências indicam que o país poderá enfrentar pressões inflacionárias enquanto tenta equilibrar as políticas monetárias e fiscais em um cenário global complexo.",
+  "impacto_pessoal": "Para o cidadão e consumidor, o aumento esperado da inflação pode significar maior custo de vida em 2027, especialmente no que diz respeito a preços de bens e serviços. A possível redução nos juros pode influenciar o custo do crédito e a remuneração de investimentos em renda fixa. A conjuntura global turbulenta e as incertezas do mercado recomendam atenção às variações econômicas que podem afetar o poder de compra e o planejamento financeiro individual.",
   "pontos_atencao": [
-    "Confiança do consumidor em 22/12, conforme agenda; resultado não confirmado.",
-    "IPCA-15 e PCE em 23/12.",
-    "B3 sem pregão em 24 e 25/12."
+    "Elevação da expectativa de inflação no Brasil para 2027",
+    "Revisão para baixo da expectativa de juros no país",
+    "Desafios globais como inteligência artificial, dívida e inflação afetando bancos centrais",
+    "Possibilidade de cenários econômicos inesperados influenciando os mercados mundiais"
   ],
-  "atualizado_em": "2026-12-22T08:18-03:00",
-  "base": "Fontes consultadas em 22/12; retrospectiva de 21/12 e agenda futura identificadas.",
+  "atualizado_em": "2026-12-22T14:41-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Focus de 21/12: inflação esperada para 2027 sobe a 5,38%",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-      "publicado": "Mon, 21 Dec 2026 13:45:00 GMT"
+      "titulo": "Mercado financeiro aumenta expectativa de inflação em 2027 - Pleno.News",
+      "fonte": "Pleno.News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjM4YWg0M0VlbzZZQ1ZMam5jZGhMVDRuVHlKMGFjSDdua21FMXljRThEcGg0NXZlQjRnSldFS0c2R2N4MVNfbWRjVERPaDJVZUNsSGdFcEhTbEhucXZNYzRacnlIZ2RlWVRhOG1OLWdqMjFTVzRPWFM0UzAtSWNDYmNoSEhKYldvR2ZLQlNYbVNWNlo4aUE?oc=5",
+      "publicado": "Mon, 21 Dec 2026 18:10:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Fechamento de 21/12: Ibovespa sobe 1,41%; dólar à vista recua",
-      "fonte": "Reuters / Forbes",
-      "url": "https://forbes.com.br/forbes-money/2026/12/dolar-data-estavel-ante-ou-real-em-dia-de-liquidez-reduzida-nos-mercados/",
-      "publicado": "2026-12-21"
+      "titulo": "Mercado financeiro eleva projeção da inflação para 2027 e reduz expectativa para os juros - SB24Horas",
+      "fonte": "SB24Horas",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV1RiZXBtSE1mUUt0MTNpQ0FpbnUyYWN3WG5Sblhfbkh0SDg2RFVNbjVvV1dvVjVidzhLM0htOEptT1pHZ2R3TUpVMWVOMVB6My13MDFSRDBCbzdHbUJzT3ZzbU9PNHBoX0otc0d3bDFRQWNxbWNaVlFhU3JxZ2hQRkwtZDFYTVlRTkpTZGZYemE0RThKdWFEbWRuT3NqVVNEeDJSUHF5d0dwUVJqUTlSYW9UY1NvQQ?oc=5",
+      "publicado": "Mon, 21 Dec 2026 21:08:23 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Agenda de 23/12: inflação americana e brasileira antes do Natal",
-      "fonte": "IstoÉ Dinheiro",
-      "url": "https://istoedinheiro.com.br/dolar-hoje-21-12-2026-ipca-15-pce",
-      "publicado": "Mon, 21 Dec 2026 12:35:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Focus — referência 18/12",
-      "fonte": "Banco Central",
-      "url": "https://www.bcb.gov.br/content/focus/focus/R20261218.pdf",
-      "publicado": "2026-12-21"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Indicadores",
-      "fonte": "ANBIMA",
-      "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "publicado": "2026-12-21"
+      "titulo": "Inflação, IA e dívida: Os maiores desafios para os bancos centrais em 2027 - CNN Brasil",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVnRzUnVLN1NkOVZwTk8wZnlmRWFUbDBUanNuMnB1cjBFMHlnRC1vRWd6UHByYkFfMzJNS1V6Sl9ZWS1zcEg1ejgyX01pd1ZQTG5ZQnZ2WjlpaENNYUpZdnBLV0hjcUpSZDBSYnN4cVhPaGxwcDNuRE9EMmo2WjQ3ZHBCRXhHQQ?oc=5",
+      "publicado": "Tue, 22 Dec 2026 13:11:37 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Agenda da semana",
-      "fonte": "UOL",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/agenda-da-semanal-20--26-de-dezembro-de-2026.ghtm",
-      "publicado": "2026-12-21"
+      "titulo": "Morgan Stanley aponta 10 cenários que podem surpreender os mercados em 2027 - BPMoney",
+      "fonte": "BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzBfMXNRdS10X3Vpc0NTNnZDdXBLMkJxR2pvT29GMXBUZlh1NkY1blRKNmFmd3FkT1pZdXpLdGQzSGVVVW1CUmY1Rmk5b0JkdUVhSFV4TzdkVXJ0SFE1NmtKSUt6VC0tWmZhMWhSRTFrY3c0dWd4N0R3VVplenVmNVZ3Q0R5WkZJWWNZWDRlVWE0MlIyaXlHRWJ6SXBSMG5wYnY2MFgtUzE?oc=5",
+      "publicado": "Tue, 22 Dec 2026 17:32:18 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ásia recua com restrições a chips de IA, Europa sinaliza alta e Ibovespa monitora cenário fiscal e dólar - Portal do Agronegócio",
+      "fonte": "Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQc2RyN3FyRms1aER1aG1HeU5VWFFyN00yd0hEU1RoNmRwR0JLT3JmZkZVejhUNXBOWTAxYkZubmhqbkNOWExvR0tjVHRFRmk3WVdfT1B3VnJDWGlXb1VaT0VzY3NZVm9GMFZfVDRNXzJ6cnE5U2JfWkNwc1VDQzg4S1Ixa2tPVEoyQWdtRW1paGJjQWNYTWlUWjE1X3M5TjZ6Y2hndlVPc1VqOTRZb3NXajhDRnRvYnJtMlFLOS1LdktxVklnY0t0RDFBWTVOYy1SSm80M1BGMjlCa1M5NWhHbnhlZTBwTzRQbEhGaGo2Z25YbFdPVDFULXFXaml6ak9HT0NNRzVNQkdZNlk?oc=5",
+      "publicado": "Tue, 22 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Economia brasileira perde força, inflação preocupa e mercado já projeta juros elevados para 2027 - radiocidadesc.com.br",
+      "fonte": "radiocidadesc.com.br",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYnE2WW9WbktDM3hINjNlNlhZWHF5MUdfR3ZjOWlLaUpYQmRwUDFsOGY5OFR5c2xDc3ZEWmtSa3RyQmJiV0puZnJUUFJIU0NMUzgteEQ1Sm50WWY2UXNOSzZWSUJlbWl4NWFGYldwdDA3ajAtTV8tWUI3WGNTNElsUnVQNVRCbWRpUEo0djNBb0c1T0RZX2R1OUlqR0Q0WDloSTZpQWxWTTNIbXh0bHdCbFVPTllWb2VKWG1uZjVFakFtRjRUZFBzeWtYX3ZGb0hMWFRzcw?oc=5",
+      "publicado": "Tue, 22 Dec 2026 16:28:25 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Confiança do consumidor nos EUA cai em dezembro em meio a liquidação no mercado de ações - Portal do Holanda",
+      "fonte": "Portal do Holanda",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYzN1NG1ndmhRNERNWDNDZ3M5NHE0QUxPNWZnY1VseTlzUWplQUtVWDdsbjdLbzVqbUtvSTJSWWhVbkprLUkwZkRJNkZON3Q0MG96YnZTSkZKakw3WUlXSzQ1Y3gyVUVqNElBbncyVkhCVHBfb3M5OVVOdDdyUFRRdEh6NlFyMmozZGVxZ1B3dFRWaVV3N2tYN0F4MHZ4bXhwWGU4WWt5WTlEX1FKYjhSaWdqVmd5d0djaDBNZEgyUU81VlZxZU12VTZKTElnMEhWSHdPTlBB?oc=5",
+      "publicado": "Tue, 22 Dec 2026 10:23:00 GMT"
     }
   ]
 }
