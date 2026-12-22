@@ -1,80 +1,58 @@
 {
-  "titulo": "Mercado ajusta expectativas para inflação e juros em 2027 diante de cenário global e interno",
-  "resumo_executivo": "Com base nas manchetes recentes, observa-se que o mercado brasileiro elevou sua expectativa de inflação para 2027, ao mesmo tempo em que reduziu a projeção para a taxa Selic. Fontes variadas indicam essa mudança nas previsões, que refletem uma análise de conjuntura econômica feita sem acesso a dados detalhados. No âmbito internacional, a inflação nos EUA tem levantado especulações sobre possíveis altas de juros, com impacto no câmbio e nas bolsas globais, incluindo o Ibovespa.",
-  "mundo": "Notícias destacam que a inflação nos EUA está influenciando expectativas de aumento dos juros, o que afeta mercados financeiros globalmente. A atenção também está no comportamento do PIB americano neste período próximo ao Natal, além da oscilação do dólar em resposta a fatores como a reforma tributária brasileira e o cenário fiscal nos EUA.",
-  "brasil": "No Brasil, o mercado ajusta sua visão para 2027 com projeções de inflação em alta e juros em queda, conforme boletins e análises divulgadas por fontes nacionais. O atual valor da Selic é acompanhado de perto pelo mercado, que busca calibrar suas estratégias diante dessas mudanças e do impacto esperado sobre a atividade econômica e investimentos.",
-  "impacto_pessoal": "Esses movimentos no cenário macroeconômico podem influenciar custos de vida, rendimentos de aplicações financeiras e decisões de consumo dos brasileiros. A elevação da inflação prevista sugere possível aumento nos preços, enquanto a redução dos juros pode afetar os retornos de investimentos vinculados à taxa Selic. Entretanto, recomenda-se acompanhar as análises oficiais e atualizações do mercado para melhor compreensão desses efeitos.",
+  "titulo": "Inflação esperada sobe e crescimento projetado cai",
+  "resumo_executivo": "O Focus divulgado em 21/12 aponta IPCA de 5,38%, PIB de 0,60% e Selic de 12,75% para 2027. São expectativas, não resultados.",
+  "brasil": "Em 21/12, o Ibovespa fechou a 167.388,40 pontos (+1,41%) e o dólar à vista a R$ 5,6551 (-0,07%), segundo Reuters. A Selic meta permanece em 13,75%.",
+  "mundo": "Para 23/12 estão previstos IPCA-15 no Brasil e PCE nos EUA. Os resultados ainda não foram divulgados.",
+  "impacto_pessoal": "Inflação reduz poder de compra; juros elevados encarecem crédito. Uma previsão de corte não garante redução efetiva.",
   "pontos_atencao": [
-    "Mudança nas expectativas do mercado para inflação e Selic em 2027 no Brasil.",
-    "Influência da inflação nos EUA sobre possíveis altas de juros e impacto global.",
-    "Oscilação do dólar relacionada a fatores fiscais e reformas no Brasil e nos EUA.",
-    "Reação do índice Ibovespa às notícias econômicas internacionais e domésticas."
+    "Confiança do consumidor em 22/12, conforme agenda; resultado não confirmado.",
+    "IPCA-15 e PCE em 23/12.",
+    "B3 sem pregão em 24 e 25/12."
   ],
-  "atualizado_em": "2026-12-21T16:56-03:00",
-  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
+  "atualizado_em": "2026-12-22T08:18-03:00",
+  "base": "Fontes consultadas em 22/12; retrospectiva de 21/12 e agenda futura identificadas.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros - Agência Brasil",
+      "titulo": "Focus de 21/12: inflação esperada para 2027 sobe a 5,38%",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2NtU1gyeGhSRmx2OC1DSGJaanlkMmtkMmZfYXFyaGRaSUdIcWt2Nm5udlExTTNBQ3NSQkZtNnM2Y1JQWVVpZFIwUm9TaHdXRGVKVlhNRzNvVC11blBtM2I5am9TYk95Yjk4bmw3ZXk4ZEUyZmJmV0lqNGZtVGxUQS1McXZUcnBScWJMMlFkSnBveFNtNExfTXN0VnJzUEs2X3BaVEY5WjA4YWI0Nnlvb05obkNPbGNHRVdOdXQxaWd5QQ?oc=5",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
       "publicado": "Mon, 21 Dec 2026 13:45:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Boletim Focus: veja as novas estimativas para inflação, juros e PIB - Jornal do Brasil",
-      "fonte": "Jornal do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSTBjTHdqVTgtb2RMSWxpVnYxTldsQm1rdnFHSlB0OTM4SWJyMFpqb2h1YlppbXdEX0IxdEZjYWxsbEFtdWdyd05KUHowZjdXWnpaQ3d0MUdKeV85S1Jsa1R2NkYzLWktNTQ5YjIxX05uWkFnaVk5WnJGVllPT0hHdEFzRjJVcDFteXVzRzBrTXVuZ01YT013bk9qN19tRDRJb2FYUDNtONIBrAFBVV95cUxQUUJDQjZOa0tXLUt6VW5JS0RSSEdOa2xNZ0liZ2ZvcExGZmh0d2tFck42WUhzcFE0Sk5KY3lpek5xRTdyV1RRTkg4azZoVThXa25RSkNQMVZUc3p2M1I5NE5MTkxjT3ZvVlJBX1BaRktaZVBLUUs5eXNvTTBGVEd2Z1FzZFpKdDBOSGNoeVczU0tSblA0bXE3ejhZMUV3c1hYc2U1bU5mNTBMYkRz?oc=5",
-      "publicado": "Mon, 21 Dec 2026 14:25:00 GMT"
+      "titulo": "Fechamento de 21/12: Ibovespa sobe 1,41%; dólar à vista recua",
+      "fonte": "Reuters / Forbes",
+      "url": "https://forbes.com.br/forbes-money/2026/12/dolar-data-estavel-ante-ou-real-em-dia-de-liquidez-reduzida-nos-mercados/",
+      "publicado": "2026-12-21"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Agenda de 23/12: inflação americana e brasileira antes do Natal",
+      "fonte": "IstoÉ Dinheiro",
+      "url": "https://istoedinheiro.com.br/dolar-hoje-21-12-2026-ipca-15-pce",
+      "publicado": "Mon, 21 Dec 2026 12:35:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Mercado eleva projeção de inflação para 2027 e reduz previsão da Selic - Tribuna do Sertão",
-      "fonte": "Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc09YWnNlYmJsNWI4MG1XSDlBNE9CNXVRblc5VWprT0xQWUtSOTJCZzJtRGZmNllEaXdqWjlDWTJjYmwtckRNM0ZrQ1RLbDVTTlZYc2YwOWRhVXNOWFhTbU5HUXJPbzdNLXFPUEZqUDFHOFJTQkthdE5iTFdIVU5NZzF6M2hJQy1aeHdUOTZBQmpWRmF0cFJJNXhnZnJ3YVkwbHZOVThGVGZSY0steXJmVGE1VkNDQnA0Z05IbU5HS1pvaGdnN2RkX2d3?oc=5",
-      "publicado": "Mon, 21 Dec 2026 13:45:00 GMT"
+      "titulo": "Focus — referência 18/12",
+      "fonte": "Banco Central",
+      "url": "https://www.bcb.gov.br/content/focus/focus/R20261218.pdf",
+      "publicado": "2026-12-21"
     },
     {
       "area": "Brasil",
-      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
-      "fonte": "Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
-      "publicado": "Mon, 21 Dec 2026 16:40:10 GMT"
+      "titulo": "Indicadores",
+      "fonte": "ANBIMA",
+      "url": "https://www.anbima.com.br/informacoes/indicadores/",
+      "publicado": "2026-12-21"
     },
     {
       "area": "Mundo",
-      "titulo": "Inflação nos EUA antecipa altas de juros: o que muda para quem investe - CNN Brasil",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDczTGtoWGRPcEpFTkZDaDc1c2tqRmdsRkJyU2c1bG9GYU4zd0VOUDV0M19tOVJWVHBNU0lESXhudWFKdlZ0UENnSThPZ0JOM1JIN1B2OE1qY2t2bHFiTExzWHNlZTFJVW8zZnNLdEpRZVg4Sl9ITk9PR2tGdmE2Y3V2MGJYVjQyZmt3X0praUtQOGhueFd3WndRdlNtcVFSaV96T2VtV2pjcmdlUUlKX3FtVS1pZXVPQWlNOTRzZUtTNm9KQjVaal93?oc=5",
-      "publicado": "Mon, 21 Dec 2026 12:57:54 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Dólar sobe a R$ 5,68 com cenário fiscal, reforma tributária e inflação dos EUA no radar - Portal do Agronegócio",
-      "fonte": "Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd1d5LUdreHpma1JPdW9xRzcxT0g4c1NJR2ZKVHBSUTYxRFBrSHpzNTl0THFCT2JXcHdMekZKX1dxTk90VEZlejNCQl9pUkFiRzJxWlBVa0txMVpOQjVJMC1kYWxCcmp2UERqV1ZHYXVLUTJfbXhVTWJzaXdvLWt2M0sxSXVGU3d0YnJOWTlWR0RoWW55S0lDU0FpdWhPLWNwODlxNVNMd1ljVmpUYTN4cVJKNExqN1JxZHVfTi04a2oxRzBWRnFXSnozYmVUUVZidVVGS3hYZG53Y3JFY3p2VDlVOW9mMV9NdGNBNTRncktoWWM?oc=5",
-      "publicado": "Mon, 21 Dec 2026 14:10:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior e tenta manter os 166 mil pontos - InfoMoney",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0hjbnBkZVVHdENlRUFwMHp2anJINW5oWG92SFFzNS1vRktrTTlqM2hkdnl1QkRJTjE5ckd0QWhnaUswY3FrNFQ2ZHRDaXh2MUFjRDVONHNQQVdmUDN1MElzU2E2UWppOExnQjZNTlNBdTZGZmh4ZmxhTlJoTHNyZ0ZVUXRid256WEVrM1dBTQ?oc=5",
-      "publicado": "Mon, 21 Dec 2026 15:06:53 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "MERCADO MONITORA INFLAÇÃO E PIB DOS EUA EM SEMANA DE NATAL - Bahia Econômica",
-      "fonte": "Bahia Econômica",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFJmbjNVYkZyaVRTSGxBRUNJTmlsZDNOZmlLU3p4NUdYZ05Cc0pIYzlfQUhJUnpUaEhDMWVrbUN5clY1c1R3dVVJX0tXOERfMjB3WUZ2S3pKMDd5TUM3NEs1Y2p1MHFYUG5HVElwV2FiSDFweGJSRHVyMmdIYXhTNzk1M2JLaDl4OUExcHhoUFVIa1BkV28zcGlXdnU5d0VmdUlaQldIX0k1cWVjRU9GOGdHVi1YQQ?oc=5",
-      "publicado": "Mon, 21 Dec 2026 12:47:09 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ibovespa sobe com reforma tributária e inflação dos EUA no radar; dólar oscila - CNN Brasil",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckZldEQ2SnhWLVEzS3R0cmxJSVo1amRoNHg3R05tNEhPYldYbkJxV1dOY1M2VWdYTGU5QTh1UGhFSDVRVDIwTlRMakpnWjFCVmtBMVdrLU1EeDlGZzdhT2dtNDktMlNvZ0VWaFBYbE9MMVg3ekJvWDBTTTdJcHZXcmhNWmx5SDdSSVJoMXAzUmhRVi1YY2xsdjdKN0JOU0hLZzBVNWJR?oc=5",
-      "publicado": "Mon, 21 Dec 2026 12:22:40 GMT"
+      "titulo": "Agenda da semana",
+      "fonte": "UOL",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/agenda-da-semanal-20--26-de-dezembro-de-2026.ghtm",
+      "publicado": "2026-12-21"
     }
   ]
 }
