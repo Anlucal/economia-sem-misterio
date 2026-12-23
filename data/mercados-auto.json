@@ -1,10 +1,10 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 166972.04688,
+      "valor": 166905.375,
       "unidade": "pontos",
       "referencia": "23/12/2026",
-      "variacao": -0.25,
+      "variacao": -0.29,
       "decimais": 2,
       "historico": [
         {
@@ -125,16 +125,16 @@
         },
         {
           "data": "23/12/2026",
-          "valor": 166972.04688
+          "valor": 166905.375
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "sp500": {
-      "valor": 7338.12012,
+      "valor": 7345.87012,
       "unidade": "pontos",
       "referencia": "23/12/2026",
-      "variacao": -0.15,
+      "variacao": -0.04,
       "decimais": 2,
       "historico": [
         {
@@ -255,16 +255,16 @@
         },
         {
           "data": "23/12/2026",
-          "valor": 7338.12012
+          "valor": 7345.87012
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3616.80005,
+      "valor": 3624.0,
       "unidade": "US$",
       "referencia": "23/12/2026",
-      "variacao": 0.26,
+      "variacao": 0.46,
       "decimais": 2,
       "historico": [
         {
@@ -385,16 +385,16 @@
         },
         {
           "data": "23/12/2026",
-          "valor": 3616.80005
+          "valor": 3624.0
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 88.68,
+      "valor": 88.6,
       "unidade": "US$",
       "referencia": "23/12/2026",
-      "variacao": -5.56,
+      "variacao": -5.64,
       "decimais": 2,
       "historico": [
         {
@@ -515,16 +515,16 @@
         },
         {
           "data": "23/12/2026",
-          "valor": 88.68
+          "valor": 88.6
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 46884.26,
+      "valor": 46911.7,
       "unidade": "US$",
       "referencia": "23/12/2026",
-      "variacao": 4.2,
+      "variacao": 4.26,
       "decimais": 2,
       "historico": [
         {
@@ -645,7 +645,7 @@
         },
         {
           "data": "23/12/2026",
-          "valor": 46884.26
+          "valor": 46911.7
         }
       ],
       "fonte_interna": "CoinGecko"
@@ -781,5 +781,5 @@
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-23T14:33-03:00"
+  "consultado_em": "2026-12-23T14:55-03:00"
 }
