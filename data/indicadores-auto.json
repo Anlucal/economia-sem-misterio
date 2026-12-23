@@ -383,12 +383,12 @@
       ]
     },
     "dolar": {
-      "nome": "Dólar comercial venda",
-      "valor": 5.6629,
+      "nome": "Dólar PTAX venda",
+      "valor": 5.6635,
       "unidade": "R$/US$",
       "referencia": "22/12/2026",
-      "fonte": "Banco Central do Brasil",
-      "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
+      "fonte": "Banco Central / ANBIMA",
+      "url_fonte": "https://www.anbima.com.br/informacoes/indicadores/",
       "historico": [
         {
           "data": "09/11/2026",
@@ -512,7 +512,7 @@
         },
         {
           "data": "22/12/2026",
-          "valor": 5.6629
+          "valor": 5.6635
         }
       ]
     }
