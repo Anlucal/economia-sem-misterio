@@ -1,44 +1,87 @@
 {
-  "titulo": "Inflação e juros na véspera de Natal",
-  "resumo_executivo": "O IPCA-15 de dezembro subiu 0,67% e acumulou 5,08% em 2026. O IPCA oficial de dezembro ainda não saiu. A B3 não negocia em 24 e 25/12.",
-  "mundo": "O PCE americano subiu 0,1% em novembro, ante 0,3% em outubro, segundo Reuters em 23/12. Isso não garante cortes de juros.",
-  "brasil": "A prévia da inflação divulgada em 23/12 indica pressão sobre preços; a meta Selic é 13,75% ao ano.",
-  "impacto_pessoal": "Inflação reduz poder de compra; juros elevados encarecem crédito. Compare o custo total de compras parceladas.",
+  "titulo": "Perspectivas econômicas finais de 2026: dívida, inflação e mercados no Brasil e no mundo",
+  "resumo_executivo": "Com base nas manchetes recentes, destaca-se a dívida pública brasileira alcançando R$ 11,3 trilhões no governo Lula e a manutenção da Selic em 13,75% para 2027, com juros elevados. Lula pode encerrar seu terceiro mandato com a menor inflação acumulada desde o Plano Real. No cenário internacional, Wall Street apresenta incertezas diante de inflação acima do esperado e o dólar opera em queda. A bolsa brasileira reage a anúncios econômicos, com impacto seletivo nos mercados. É importante notar que esta análise considera apenas títulos, sem acesso integral às notícias.",
+  "mundo": "Mercados globais demonstram volatilidade, com Wall Street abrindo sem direção clara devido a inflação acima do esperado nos EUA, onde a taxa geral caiu a 3,8%, mas o núcleo inflacionário ainda pressiona o Fed. O dólar tem fechado em queda, e o ouro registra leve alta em meio a realização de lucros. Essas dinâmicas refletem incertezas sobre a trajetória monetária e econômica internacional em 2027.",
+  "brasil": "No Brasil, a dívida pública atingiu R$ 11,3 trilhões durante o governo Lula. A taxa Selic está mantida em 13,75% para 2027, indicando juros elevados para controlar a economia. A inflação pode atingir o menor acumulado desde o Plano Real neste mandato. Ajustes econômicos serão decisivos para os rumos do câmbio, juros e bolsa. Investidores avaliam estratégias para proteger patrimônio em ano eleitoral, refletindo cautela no ambiente político e econômico.",
+  "impacto_pessoal": "Para o cidadão, a inflação potencialmente baixa pode melhorar o poder de compra e elevar o padrão de vida. Por outro lado, juros elevados podem encarecer financiamentos e empréstimos. Em ano eleitoral, recomenda-se atenção à gestão das finanças pessoais diante da volatilidade econômica e política. Investidores devem acompanhar mudanças no cenário econômico e fiscal para avaliar seus impactos no patrimônio e no custo de crédito.",
   "pontos_atencao": [
-    "IPCA oficial de dezembro ainda pendente",
-    "B3 retorna em 28/12",
-    "Decisões futuras de juros não estão garantidas"
+    "Dívida pública brasileira alcança R$ 11,3 trilhões, influenciando finanças públicas.",
+    "Manutenção da Selic em 13,75%, juros altos mantidos até 2027.",
+    "Inflação no Brasil pode ser a menor desde o Plano Real no atual mandato.",
+    "Mercados globais enfrentam volatilidade com inflação alta nos EUA e dólar em queda."
   ],
-  "atualizado_em": "2026-12-24T08:15-03:00",
-  "base": "Revisão editorial de matérias consultadas, com datas originais.",
+  "atualizado_em": "2026-12-24T14:26-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 2026",
-      "fonte": "Agência Brasil / IBGE",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
-      "publicado": "Wed, 23 Dec 2026 13:36:00 GMT"
+      "titulo": "Dívida pública no governo Lula chega a R$ 11,3 trilhões - 40graus.com.br",
+      "fonte": "40graus.com.br",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xNGw2TUhjV2M4b1QwRGNBWk1WYnhSTi1tSUg1M2ZMTkllZ3ZlRGdoY01VZk9WQzdTNUQ1Z09JNXI4YUZFSFFHQndLQ1EyTVhWSlMzR2otakhlMWFkdS0xNzVCMU10U1FNSkVMY1FaWlEyTTZKdEN6UA?oc=5",
+      "publicado": "Thu, 24 Dec 2026 15:35:53 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "B3 fecha para o Natal; negociações retornam em 28/12",
-      "fonte": "Exame",
-      "url": "https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/",
-      "publicado": "Wed, 23 Dec 2026 09:24:00 GMT"
+      "titulo": "Ajuste será a variável que definirá juros, câmbio e bolsa em 2027 - Monitor Mercantil",
+      "fonte": "Monitor Mercantil",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWRaSjZnMHE3bGtyNDlaMktzNndQNlZZX0lVUGtqWF8zNWJBVEFLd09GaEVMeFhOckhObi15SUZuS2wweUdOY29sbVRUZVMxNmtnbUhUUW4tTWdyb0RzZjFLdFJnUDZPbVYtbnJBem1KckNYcm0wdGZuZmZ3czBRZDJmQlpwbC02ZmZPcTNnR3lhYVJxejNnR1Y1emNHUQ?oc=5",
+      "publicado": "Thu, 24 Dec 2026 00:05:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Lula pode encerrar terceiro mandato com a menor inflação acumulada desde o Plano Real - Gazeta do Paraná",
+      "fonte": "Gazeta do Paraná",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmczVGllTExPNEtpTVFRUVBxZEdNNlpqRDBfZ0U5NENwSmxKMWRuMTNsal9JV3h4cl9VWmlMRUJBeFM1bkxBOEpraGxhbWF3anRhdEltQ2FUYWtwVTZkUWd1OTZlYzlFenRyWE1mYmZHSEd3VWNVVFRQNUdDT3JpUWJ4R0pvTzlISGNoVjliN1gxd3hJbkU0enNmNnRhMS14ekU0Z3hIT1RCRWdldUVQa0ZqX0ZmVmplSDZ6a0JMbl8?oc=5",
+      "publicado": "Thu, 24 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Selic fica em 13,75% e mantém juros altos até 2027 - Guia do Investidor",
+      "fonte": "Guia do Investidor",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZY05oUVpySVRxdW9WQjZVWGNwWXRpSjFiNzJPVzg0aHBiSnRDSGs4emVfUFZXRHlvSHl2OEt4aDBCM1l5b0syQkZWNWpUUFJBeGVtdlhfS3ZIN0hSN3FPUmkzQkY2UXFYRVFHWDljazdXNVlnU1FDZUxqSjQ?oc=5",
+      "publicado": "Wed, 23 Dec 2026 20:04:57 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Investimentos em ano eleitoral: como proteger seu patrimônio em 2026 - Nord Investimentos",
+      "fonte": "Nord Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85aEIyZGlwR3pPY3B3blVseFM5Y1NMWGtSQUZEY3JKUnlZNk1CSjd1cGM0cU8xbkJicFc3RWZiXzBHSDRLYmRzMnFiN1lncTE0NDdaaXZVbHFNeVlWcFVIOW1tUTFaWkR2TUpQcXFlWEpJdXNZWDdvVUJR0gF_QVVfeXFMTmJuc2JGaldxT05xVlgyeFJVOEVOdWxUN3pxdUREcHpiaWxGa1Bpa2tvRm9ubUFxd2lVRElkUndTMFlsUXkzWmhRbnZjZk9vMjRzVTlsU2xRbWh3OGNYcVdZMHVOOFo0YWpFem5DRE1xaTZWNXN1c3RtSkFOcmtsYw?oc=5",
+      "publicado": "Thu, 24 Dec 2026 00:37:44 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "PCE americano sobe 0,1% em novembro, após 0,3% em outubro",
-      "fonte": "Reuters / UOL",
-      "url": "https://economia.uol.com.br/noticias/reuters/2026/12/23/ibovespa-tem-queda-discreta-na-abertura-pressionado-por-petrobras.amp.htm",
-      "publicado": "Wed, 23 Dec 2026 13:20:00 GMT"
+      "titulo": "Wall Street abre sem rumo com inflação acima do esperado - BPMoney",
+      "fonte": "BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkpkeDFqci10LTdMcGJ6QXNUcGs4RzZoMDlkcEZMYVlGNHhpdDllRE54WW1iT0VZaVI1cjBTMWdfUFNkdXBuUWltTGVpWkZCZEU4WXFURVUteXdZTUkza09La3U2a1ZsaVhaTk80SXljM3ZuVjU3dC16d0I5eTZucnBsOWNMTUZqeGFwbjVrLVJfQkRHRENjTjVwNWJnNmNlQzNOZzBYNA?oc=5",
+      "publicado": "Wed, 23 Dec 2026 18:30:13 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Santander inicia oferta para adquirir capital remanescente da unidade brasileira",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://c-level.folha.uol.com.br/financas/2026/12/santander-inicia-oferta-para-assumir-todo-o-capital-da-unidade-brasileira.shtml",
-      "publicado": "2026-12-24"
+      "area": "Mundo",
+      "titulo": "Ouro fecha em leve alta, com realização de lucros e dólar no radar - Tribuna do Sertão",
+      "fonte": "Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNazNBMVpVQzFOeVpPTW9lMllsa0IwZU1hbC13YjNQdldDaFJFcDc4VlRhNDBYRnEyOENXbDJBRXh3clp2akZQWXZNdU9xck9ENWt6a0FZUWtvUFl2REtlLVUtcmllbTE1dFFQNWpMdnptZ09LSk04cWdZUVNFYkJCUE9HTWxtQmdqcnM4al83UkE1dV9ja2gxNWxfMEVrTDdmWmlnemlnc1RiMGNtNEI4QTYzZmNTS2Z1UDBUUGF3T0NIdjA?oc=5",
+      "publicado": "Wed, 23 Dec 2026 18:40:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Inflação dos EUA cai a 3,8%, mas núcleo mantém Fed sob pressão - Guia do Investidor",
+      "fonte": "Guia do Investidor",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oaHl1NG04ZzdmeTZFNkJtQWs3V3lRelR3QzNrWW5mdlBGWmFReEduWm40RVk2TFJpYnF5VzVjWWFTYjV2Y3AwRFZXX1lXTUVRams5ajlYVGM2LVBoUEQ1bGY1WVZtLTktWTJHdW9OQ2UzeW9XZWs4OEtOaFVGQQ?oc=5",
+      "publicado": "Wed, 23 Dec 2026 20:09:39 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar fecha em queda e Ibovespa opera em alta após anúncio da equipe econômica de Lula - MundoBA",
+      "fonte": "MundoBA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVcxZzZkNWljVXNZYjh2WmFlaVQzYVRWM1VhZjUzRHFUSzYwc2RhLV9KMjVfWU9RRzJ6aUpTX0I2T1VtUC11SHpWYzFHWXgyTEFvNUhCbC1nbXViQ25RcDlzNUdNMnByeVJnZ216OGpTVXFlMHJHVW12VFNyYWtTdk5EXzYtUU1iQVhtcF9WNElxX0NkX2Z0N2NWbk9Ra1NCTmgtZU13OTdxbS15Z3p2alpzNF9GUHpLYkhR?oc=5",
+      "publicado": "Wed, 23 Dec 2026 23:40:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar fecha a R$ 5,64 e Bolsa sobe após anúncio da equipe econômica de Trabuco - O Hoje",
+      "fonte": "O Hoje",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OQzI3T1ZRdU1tVF9EdGJKcHp1MG5UOHJWN3M2NTlHeFlnVkV6MmREa2dHWENiRVk4WDhINXFrejd2NHA5RzFBdFR4bEtBZFJoSUtFVHNxQWFnOEh1R0NYVE5wc3BWbzJ1Ykd4RzBYV1dGQ1dfZzNid0g4ZjQ4S193amNrX0s2eGlOdUw0TXdIYkt3QnQ3VFhWVTk1aEZvQVFBMnY5MjA2QQ?oc=5",
+      "publicado": "Wed, 23 Dec 2026 23:10:26 GMT"
     }
   ]
 }

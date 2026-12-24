@@ -256,7 +256,7 @@
       "nome": "CDI diário",
       "valor": 0.050788,
       "unidade": "% a.d.",
-      "referencia": "22/12/2026",
+      "referencia": "23/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
@@ -383,16 +383,20 @@
         {
           "data": "22/12/2026",
           "valor": 0.050788
+        },
+        {
+          "data": "23/12/2026",
+          "valor": 0.050788
         }
       ]
     },
     "dolar": {
-      "nome": "Dólar PTAX venda",
-      "valor": 5.6568,
+      "nome": "Dólar comercial venda",
+      "valor": 5.6772,
       "unidade": "R$/US$",
-      "referencia": "23/12/2026",
+      "referencia": "24/12/2026",
       "fonte": "Banco Central do Brasil",
-      "url_fonte": "https://www.anbima.com.br/informacoes/indicadores/",
+      "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
       "historico": [
         {
           "data": "09/11/2026",
@@ -520,10 +524,14 @@
         },
         {
           "data": "23/12/2026",
-          "valor": 5.6568
+          "valor": 5.6562
+        },
+        {
+          "data": "24/12/2026",
+          "valor": 5.6772
         }
       ]
     }
   },
-  "consultado_em": "2026-12-24T00:20-03:00"
+  "consultado_em": "2026-12-24T14:26-03:00"
 }

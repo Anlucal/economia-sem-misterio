@@ -131,16 +131,12 @@
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "sp500": {
-      "valor": 7378.43994,
+      "valor": 7434.77002,
       "unidade": "pontos",
-      "referencia": "23/12/2026",
-      "variacao": 0.82,
+      "referencia": "24/12/2026",
+      "variacao": 0.76,
       "decimais": 2,
       "historico": [
-        {
-          "data": "11/11/2026",
-          "valor": 7619.37988
-        },
         {
           "data": "12/11/2026",
           "valor": 7592.3999
@@ -256,15 +252,19 @@
         {
           "data": "23/12/2026",
           "valor": 7378.43994
+        },
+        {
+          "data": "24/12/2026",
+          "valor": 7434.77002
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3644.0,
+      "valor": 3648.19995,
       "unidade": "US$",
       "referencia": "24/12/2026",
-      "variacao": 0.7,
+      "variacao": 0.82,
       "decimais": 2,
       "historico": [
         {
@@ -385,16 +385,16 @@
         },
         {
           "data": "24/12/2026",
-          "valor": 3644.0
+          "valor": 3648.19995
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 88.1,
+      "valor": 88.29,
       "unidade": "US$",
       "referencia": "24/12/2026",
-      "variacao": -2.81,
+      "variacao": -2.6,
       "decimais": 2,
       "historico": [
         {
@@ -515,16 +515,16 @@
         },
         {
           "data": "24/12/2026",
-          "valor": 88.1
+          "valor": 88.29
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 47087.08,
+      "valor": 49773.34,
       "unidade": "US$",
       "referencia": "24/12/2026",
-      "variacao": -1.95,
+      "variacao": 3.65,
       "decimais": 2,
       "historico": [
         {
@@ -645,7 +645,7 @@
         },
         {
           "data": "24/12/2026",
-          "valor": 47087.08
+          "valor": 49773.34
         }
       ],
       "fonte_interna": "CoinGecko"
@@ -781,5 +781,5 @@
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-24T00:21-03:00"
+  "consultado_em": "2026-12-24T14:26-03:00"
 }
