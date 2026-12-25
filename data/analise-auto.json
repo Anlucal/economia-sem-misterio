@@ -1,87 +1,66 @@
 {
-  "titulo": "Perspectivas econômicas finais de 2026: dívida, inflação e mercados no Brasil e no mundo",
-  "resumo_executivo": "Com base nas manchetes recentes, destaca-se a dívida pública brasileira alcançando R$ 11,3 trilhões no governo Lula e a manutenção da Selic em 13,75% para 2027, com juros elevados. Lula pode encerrar seu terceiro mandato com a menor inflação acumulada desde o Plano Real. No cenário internacional, Wall Street apresenta incertezas diante de inflação acima do esperado e o dólar opera em queda. A bolsa brasileira reage a anúncios econômicos, com impacto seletivo nos mercados. É importante notar que esta análise considera apenas títulos, sem acesso integral às notícias.",
-  "mundo": "Mercados globais demonstram volatilidade, com Wall Street abrindo sem direção clara devido a inflação acima do esperado nos EUA, onde a taxa geral caiu a 3,8%, mas o núcleo inflacionário ainda pressiona o Fed. O dólar tem fechado em queda, e o ouro registra leve alta em meio a realização de lucros. Essas dinâmicas refletem incertezas sobre a trajetória monetária e econômica internacional em 2027.",
-  "brasil": "No Brasil, a dívida pública atingiu R$ 11,3 trilhões durante o governo Lula. A taxa Selic está mantida em 13,75% para 2027, indicando juros elevados para controlar a economia. A inflação pode atingir o menor acumulado desde o Plano Real neste mandato. Ajustes econômicos serão decisivos para os rumos do câmbio, juros e bolsa. Investidores avaliam estratégias para proteger patrimônio em ano eleitoral, refletindo cautela no ambiente político e econômico.",
-  "impacto_pessoal": "Para o cidadão, a inflação potencialmente baixa pode melhorar o poder de compra e elevar o padrão de vida. Por outro lado, juros elevados podem encarecer financiamentos e empréstimos. Em ano eleitoral, recomenda-se atenção à gestão das finanças pessoais diante da volatilidade econômica e política. Investidores devem acompanhar mudanças no cenário econômico e fiscal para avaliar seus impactos no patrimônio e no custo de crédito.",
+  "titulo": "Perspectivas Econômicas para 2027: Juros, Investimentos e Cenários Globais e Nacionais",
+  "resumo_executivo": "Com base nas manchetes coletadas até 25 de dezembro de 2026, observam-se discussões sobre investimentos para 2027 no Brasil, expectativas de sinalizações do Banco Central sobre juros reais, análises sobre previsões econômicas de 2026, e movimentos em mercados globais como o preço da prata e relações comerciais EUA-China. Há opiniões divergentes sobre os impactos das políticas de juros dos Estados Unidos. Esta análise foi feita sem o conteúdo integral das notícias, apenas com base nos títulos disponíveis.",
+  "mundo": "No âmbito internacional, a prateada retomou tendência de alta, refletindo mudanças no mercado de commodities. Wall Street teve avanços após a extensão da trégua comercial por seis meses entre EUA e China. Juros americanos em alta podem impactar o crédito privado brasileiro, enquanto ex-presidente Trump destaca o Federal Reserve como maior desafio em relação à China por causa do aumento dos juros. Análises revisaram acertos e erros das previsões para 2026.",
+  "brasil": "Para o Brasil, há avaliações sobre as melhores opções de investimento para R$ 1 mil em 2027, considerando Tesouro Selic, bolsa e exterior. Um economista aposta que o Banco Central deve indicar juros reais mais baixos em seu próximo comunicado, o que deve influenciar cenários financeiros locais. As notícias sugerem atenção às políticas monetárias futuras, mas carecem de dados completos para projeções firmes.",
+  "impacto_pessoal": "Investidores e poupadores devem acompanhar os movimentos do Banco Central em relação aos juros reais e avaliar suas carteiras diante das opções de investimento disponíveis para 2027. A influência dos mercados globais, especialmente dos EUA, pode afetar o ambiente econômico doméstico. Contudo, sem informações detalhadas, a compreensão das tendências permanece limitada e requer prudência na interpretação.",
   "pontos_atencao": [
-    "Dívida pública brasileira alcança R$ 11,3 trilhões, influenciando finanças públicas.",
-    "Manutenção da Selic em 13,75%, juros altos mantidos até 2027.",
-    "Inflação no Brasil pode ser a menor desde o Plano Real no atual mandato.",
-    "Mercados globais enfrentam volatilidade com inflação alta nos EUA e dólar em queda."
+    "Expectativa de sinalização do Banco Central sobre juros reais mais baixos no Brasil.",
+    "Movimento do preço da prata indica retomada de alta no mercado internacional.",
+    "EUA e China estendem trégua comercial por seis meses, contribuindo para avanços em Wall Street.",
+    "Divergências sobre impactos das políticas de juros dos EUA, incluindo críticas do ex-presidente Trump."
   ],
-  "atualizado_em": "2026-12-24T14:26-03:00",
+  "atualizado_em": "2026-12-25T14:23-03:00",
   "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Dívida pública no governo Lula chega a R$ 11,3 trilhões - 40graus.com.br",
-      "fonte": "40graus.com.br",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xNGw2TUhjV2M4b1QwRGNBWk1WYnhSTi1tSUg1M2ZMTkllZ3ZlRGdoY01VZk9WQzdTNUQ1Z09JNXI4YUZFSFFHQndLQ1EyTVhWSlMzR2otakhlMWFkdS0xNzVCMU10U1FNSkVMY1FaWlEyTTZKdEN6UA?oc=5",
-      "publicado": "Thu, 24 Dec 2026 15:35:53 GMT"
+      "titulo": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027? - InfoMoney",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaW9qbldYQl9nY254RGd0QjAzYmhhZ1AwanlsZkY3VTFkb1BHQUVMSzl3YzBjX1NzSXdvUmNfNjZjVXBvcEcyYWpOcWRyXzdsb1h4dVJNRzlqeU5DbEtjYzhpR0Itam1VcEx6WXdpVWJDYjg3anVUN3poc1VEUEU3UWNKTEtOZDM5MGxVdFNFeENpbFpUS0ZrY1lMcEZ3eWxFV2tGdkRSQ0HSAa4BQVVfeXFMTlJRem5KRVFVV0l4d3NzeVpaa2hWUVp2OHdaaVlBN012emVvc3hEQnYtblBRVmJySldaeW9LWXZsZl9mTzBtNk9rV0xVUFFGdno5TzVRX1haR1J0R3IxWGpyZy1YY3RMaHMydDVGY0FrMnJkQ3RZbHBxMS1udl9zUjF1WkkxYnNIbm1VSHpPZEY3Tk0zeWZKTmw4dnJ3ZzFRX3FDRUpjX2pEbXl2TzlB?oc=5",
+      "publicado": "Fri, 25 Dec 2026 08:00:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Ajuste será a variável que definirá juros, câmbio e bolsa em 2027 - Monitor Mercantil",
-      "fonte": "Monitor Mercantil",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWRaSjZnMHE3bGtyNDlaMktzNndQNlZZX0lVUGtqWF8zNWJBVEFLd09GaEVMeFhOckhObi15SUZuS2wweUdOY29sbVRUZVMxNmtnbUhUUW4tTWdyb0RzZjFLdFJnUDZPbVYtbnJBem1KckNYcm0wdGZuZmZ3czBRZDJmQlpwbC02ZmZPcTNnR3lhYVJxejNnR1Y1emNHUQ?oc=5",
-      "publicado": "Thu, 24 Dec 2026 00:05:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Lula pode encerrar terceiro mandato com a menor inflação acumulada desde o Plano Real - Gazeta do Paraná",
-      "fonte": "Gazeta do Paraná",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmczVGllTExPNEtpTVFRUVBxZEdNNlpqRDBfZ0U5NENwSmxKMWRuMTNsal9JV3h4cl9VWmlMRUJBeFM1bkxBOEpraGxhbWF3anRhdEltQ2FUYWtwVTZkUWd1OTZlYzlFenRyWE1mYmZHSEd3VWNVVFRQNUdDT3JpUWJ4R0pvTzlISGNoVjliN1gxd3hJbkU0enNmNnRhMS14ekU0Z3hIT1RCRWdldUVQa0ZqX0ZmVmplSDZ6a0JMbl8?oc=5",
-      "publicado": "Thu, 24 Dec 2026 17:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Selic fica em 13,75% e mantém juros altos até 2027 - Guia do Investidor",
-      "fonte": "Guia do Investidor",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZY05oUVpySVRxdW9WQjZVWGNwWXRpSjFiNzJPVzg0aHBiSnRDSGs4emVfUFZXRHlvSHl2OEt4aDBCM1l5b0syQkZWNWpUUFJBeGVtdlhfS3ZIN0hSN3FPUmkzQkY2UXFYRVFHWDljazdXNVlnU1FDZUxqSjQ?oc=5",
-      "publicado": "Wed, 23 Dec 2026 20:04:57 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Investimentos em ano eleitoral: como proteger seu patrimônio em 2026 - Nord Investimentos",
-      "fonte": "Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85aEIyZGlwR3pPY3B3blVseFM5Y1NMWGtSQUZEY3JKUnlZNk1CSjd1cGM0cU8xbkJicFc3RWZiXzBHSDRLYmRzMnFiN1lncTE0NDdaaXZVbHFNeVlWcFVIOW1tUTFaWkR2TUpQcXFlWEpJdXNZWDdvVUJR0gF_QVVfeXFMTmJuc2JGaldxT05xVlgyeFJVOEVOdWxUN3pxdUREcHpiaWxGa1Bpa2tvRm9ubUFxd2lVRElkUndTMFlsUXkzWmhRbnZjZk9vMjRzVTlsU2xRbWh3OGNYcVdZMHVOOFo0YWpFem5DRE1xaTZWNXN1c3RtSkFOcmtsYw?oc=5",
-      "publicado": "Thu, 24 Dec 2026 00:37:44 GMT"
+      "titulo": "'BC deve sinalizar juros reais mais baixos', aposta economista - Correio Braziliense",
+      "fonte": "Correio Braziliense",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDFWX015LTJROUZ6Qmx5MXVmeXB2UzFFUE1JX293ZlBGUDhsN2xnbzBxNHV0T0tERFRXd0pES050dkRQYWNnZElKZUE4MjU2MnBDU2tfQUQyaXZkYUhxdnljZjVYQ2duekwxdWdFUVlhdVp4aEpieklvbFlMQVprWmhMLWVodlNlQ05aRS13VzRlLXBraXZQdm1LQ1VjVW5PRHZRRG01S1hWOHJ4ekxHTGJ1U0owODAxR20xUlFXalJ4emZLQ3fSAcsBQVVfeXFMTlJSWG44UUZUMVVYSGRZTHloaEczVlE2UEZpRmREZ3Nvb09PcDBBQWtzaTVlTTJObFBFb2xTNXBFOTNpRG9mUDZlMFpLaHVyQlZHNjZYN052ek5PUFJUam9NYVU5VUhWX0o1alJPcklINWlhQjlqX1dNbHFqakw1UHEza2ljdkxWUDNFb3FRdnZOT0NYWGxNVXROT1JwTmdQYUJIX0lhMGlUa1JxS09KMEpNY2lZazRDNHhINFNrWXdienpabGVIbVlxTlk?oc=5",
+      "publicado": "Thu, 24 Dec 2026 23:00:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Wall Street abre sem rumo com inflação acima do esperado - BPMoney",
+      "titulo": "Opinião: Os acertos e erros de nossas previsões para 2026 - Folha de S.Paulo",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHJzUG5xWDAtUHR2UnNVMjdxVVRnRmFkSFUtSUE3Ti1ZZzl6RzRmNjA2c3dQOUlnak1haTVhSG9YQnlDQVNJREtiSEQ1UW1iSXE3QVVfVnk1NjBzR3psM2pua3ZlUXlwRFBHZVRjdmsxUmdYeTAwWFIxVkZUc2NJV01mUGFGQkt5SE1QU0hTT3BMcTZoXy1xZnIzTW90RlB2M2c?oc=5",
+      "publicado": "Fri, 25 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Preço da prata hoje, 25 de dezembro de 2026: A prata retoma o ritmo de alta. - Vietnam.vn",
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VZXBaeTlaRUZvZmU0dVVVRTZVdFk3eWRPbm5qb1R0cWE1OHUzdkVOSlNFMEFTNG5HNHhQdE1HQjR4VFFjb0tic003Tk1sUzZENXZ4WmlzeC1jZDhiNTl4UnlCWWpVVW1GV2N3RFdnNzkxaWFCQXhJWmxBV04?oc=5",
+      "publicado": "Thu, 24 Dec 2026 23:12:08 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Juros em alta nos Estados Unidos podem acelerar aquisições e expansão do crédito privado no Brasil em 2027 - Times Brasil | CNBC",
+      "fonte": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQThHSl8yUC1GdHN3TmYtREtISHZOTE55UHVZUC0wbnFRdEFQMkE4VWNxS3JNaUJReWFma3YzbjlBNjdCVmRNbk5aQjZiQ3dyUUFYaU5nNHV0MHJaUHZfYTNaOTZMd1Zrcl9Kd2F2M2M1djQ2Zks5RHBVRkdsc1AzQTVMXzB4NHdyZUgwWWFjT1FBVFdiUmcxanI2LUJVUDU4cHpmMmZDMldCRFQ1YmI1dkFnZ3djd2FY?oc=5",
+      "publicado": "Fri, 25 Dec 2026 13:30:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Wall Street avança após EUA e China estenderem trégua comercial por seis meses - BPMoney",
       "fonte": "BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkpkeDFqci10LTdMcGJ6QXNUcGs4RzZoMDlkcEZMYVlGNHhpdDllRE54WW1iT0VZaVI1cjBTMWdfUFNkdXBuUWltTGVpWkZCZEU4WXFURVUteXdZTUkza09La3U2a1ZsaVhaTk80SXljM3ZuVjU3dC16d0I5eTZucnBsOWNMTUZqeGFwbjVrLVJfQkRHRENjTjVwNWJnNmNlQzNOZzBYNA?oc=5",
-      "publicado": "Wed, 23 Dec 2026 18:30:13 GMT"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcTRhYkNaY2hadHlVQ1l2ZHJiSmpodExrRmdqNnlORzlSOUFBdFZ2aWpPTWNjMzk3RnVYLUFOTVowM2p2UDJQa0ZSR19KR3Nhb0xOS3lvWkdpSTlBa0szWk9WZWl0bTl0YmRLZHFiQjZQWGF3aHRUVk81dnNSUFpMbDctOGZ6RGVxRi1WdnJ3MXJMdmJJclhQcjJDSm5UNDctLS1tMElnYWV1NTBsQkE?oc=5",
+      "publicado": "Thu, 24 Dec 2026 18:35:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Ouro fecha em leve alta, com realização de lucros e dólar no radar - Tribuna do Sertão",
-      "fonte": "Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNazNBMVpVQzFOeVpPTW9lMllsa0IwZU1hbC13YjNQdldDaFJFcDc4VlRhNDBYRnEyOENXbDJBRXh3clp2akZQWXZNdU9xck9ENWt6a0FZUWtvUFl2REtlLVUtcmllbTE1dFFQNWpMdnptZ09LSk04cWdZUVNFYkJCUE9HTWxtQmdqcnM4al83UkE1dV9ja2gxNWxfMEVrTDdmWmlnemlnc1RiMGNtNEI4QTYzZmNTS2Z1UDBUUGF3T0NIdjA?oc=5",
-      "publicado": "Wed, 23 Dec 2026 18:40:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Inflação dos EUA cai a 3,8%, mas núcleo mantém Fed sob pressão - Guia do Investidor",
-      "fonte": "Guia do Investidor",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oaHl1NG04ZzdmeTZFNkJtQWs3V3lRelR3QzNrWW5mdlBGWmFReEduWm40RVk2TFJpYnF5VzVjWWFTYjV2Y3AwRFZXX1lXTUVRams5ajlYVGM2LVBoUEQ1bGY1WVZtLTktWTJHdW9OQ2UzeW9XZWs4OEtOaFVGQQ?oc=5",
-      "publicado": "Wed, 23 Dec 2026 20:09:39 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Dólar fecha em queda e Ibovespa opera em alta após anúncio da equipe econômica de Lula - MundoBA",
-      "fonte": "MundoBA",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVcxZzZkNWljVXNZYjh2WmFlaVQzYVRWM1VhZjUzRHFUSzYwc2RhLV9KMjVfWU9RRzJ6aUpTX0I2T1VtUC11SHpWYzFHWXgyTEFvNUhCbC1nbXViQ25RcDlzNUdNMnByeVJnZ216OGpTVXFlMHJHVW12VFNyYWtTdk5EXzYtUU1iQVhtcF9WNElxX0NkX2Z0N2NWbk9Ra1NCTmgtZU13OTdxbS15Z3p2alpzNF9GUHpLYkhR?oc=5",
-      "publicado": "Wed, 23 Dec 2026 23:40:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Dólar fecha a R$ 5,64 e Bolsa sobe após anúncio da equipe econômica de Trabuco - O Hoje",
-      "fonte": "O Hoje",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC1OQzI3T1ZRdU1tVF9EdGJKcHp1MG5UOHJWN3M2NTlHeFlnVkV6MmREa2dHWENiRVk4WDhINXFrejd2NHA5RzFBdFR4bEtBZFJoSUtFVHNxQWFnOEh1R0NYVE5wc3BWbzJ1Ykd4RzBYV1dGQ1dfZzNid0g4ZjQ4S193amNrX0s2eGlOdUw0TXdIYkt3QnQ3VFhWVTk1aEZvQVFBMnY5MjA2QQ?oc=5",
-      "publicado": "Wed, 23 Dec 2026 23:10:26 GMT"
+      "titulo": "Trump diz que Fed é “maior problema” que China sobre altas de juros - Bitcoin News",
+      "fonte": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHFkQlpEbzZqeDJRSk1hYWkxMmxWUVJpd2J3TzlNbEo4bHdlY0puUk5TVTJqY0p3SmFvaUpZT0xoWTNoT0tGOWw3a3pKUjN5cUg3U2FNVjFKbWR0SF9QRUo0VXdQQlN4QVMxazNENFQyTEJ6TW1ESkJ2YW5NUjA1ZGd5RXp0WmZGVm5TS2hJZldEV2xsRi1sLXNkRFZVNHBYeXVBbg?oc=5",
+      "publicado": "Fri, 25 Dec 2026 02:17:05 GMT"
     }
   ]
 }
