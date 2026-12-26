@@ -1,37 +1,87 @@
 {
-  "titulo": "Emprego e adaptação tributária",
-  "resumo_executivo": "Reportagem de hoje aponta que créditos tributários podem favorecer cadeias industriais, enquanto serviços intensivos em mão de obra podem enfrentar custos maiores. O efeito depende do regime e da estrutura de custos. Segundo reportagem de hoje, o saldo do Novo Caged em outubro foi de 3.271 vagas; de janeiro a outubro, 1,26 milhão. São dados históricos, não novas vagas de hoje. Coluna publicada hoje discute exigências de capital e liquidez e possíveis efeitos sobre a concorrência. Propostas futuras não são regras já vigentes.",
-  "mundo": "Sem atualização internacional validada nesta edição.",
-  "brasil": "Reportagem de hoje aponta que créditos tributários podem favorecer cadeias industriais, enquanto serviços intensivos em mão de obra podem enfrentar custos maiores. O efeito depende do regime e da estrutura de custos. Segundo reportagem de hoje, o saldo do Novo Caged em outubro foi de 3.271 vagas; de janeiro a outubro, 1,26 milhão. São dados históricos, não novas vagas de hoje.",
-  "impacto_pessoal": "Mudanças tributárias podem afetar preços e custos; saldo de empregos não equivale à taxa de desemprego.",
+  "titulo": "Panorama econômico global e brasileiro para 2027 segundo recentes manchetes",
+  "resumo_executivo": "Esta análise sintetiza informações provenientes exclusivamente de títulos recentes de notícias sobre economia mundial e brasileira, sem acesso ao conteúdo integral dos artigos. No Brasil, preços dos serviços e inflação no núcleo seguem como desafios para a política de juros em 2027; diversas previsões de mercado foram avaliadas para 2026. Internacionalmente, o preço do ouro mostra queda, com expectativas de valorização em 2027, enquanto o Brasil enfrenta um cenário global considerado tenso.",
+  "mundo": "O mercado mundial de ouro apresenta queda contínua por três semanas, embora bancos prevejam recuperação do preço para cerca de US$ 5.000 em 2027. O cenário global é descrito como tenso para o Brasil, indicando instabilidades ou riscos externos que podem afetar a economia nacional. Relatos sobre acertos e erros em previsões de mercados globais, como bolsa e dólar, indicam incertezas e volatilidade.",
+  "brasil": "No Brasil, o avanço do preço dos serviços se configura como obstáculo para a redução dos juros em 2027, mesmo diante de desaceleração da inflação de serviços; o núcleo inflacionário, contudo, avança. O desemprego está em 5,1% e o PIB mostra queda, sugerindo um freio do Banco Central no poder de compra. Avaliações do mercado no ano foram feitas, incluindo desempenho da bolsa, dólar, Selic e bitcoin. Adicionalmente, há percepções de que os mercados subestimam a influência de agentes como Trabuco.",
+  "impacto_pessoal": "Para o cidadão comum, a dinâmica dos preços dos serviços pode dificultar a queda dos juros, impactando custos de crédito e consumo. Inflação no núcleo em avanço pode afetar poder de compra, enquanto a estabilidade relativa do emprego é um alívio. No âmbito global, a volatilidade no preço do ouro e o ambiente externo tenso podem repercutir em investimentos e condições econômicas domésticas. A atenção a estas variáveis é crucial para entender o contexto econômico futuro.",
   "pontos_atencao": [
-    "Reforma tributária: efeitos diferentes para indústria e serviços",
-    "Mercado formal de trabalho perde ritmo",
-    "Regulação financeira após o caso Master"
+    "Pressão dos preços dos serviços pode barrar queda da taxa de juros no Brasil em 2027.",
+    "Inflação de serviços desacelera, mas núcleo inflacionário avança a 5,43% em 12 meses.",
+    "Cenário global tenso para o Brasil em 2027, com impacto em decisões econômicas.",
+    "Preços do ouro caem mundialmente, porém bancos projetam alta para 2027."
   ],
-  "atualizado_em": "2026-12-26T08:17-03:00",
-  "base": "Reportagens publicadas em 26/12/2026, consultadas nesta edição; interpretações atribuídas às fontes.",
+  "atualizado_em": "2026-12-26T13:38-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Reforma tributária: efeitos diferentes para indústria e serviços",
-      "fonte": "UOL",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/26/reforma-tributaria-pode-favorecer-a-industria-e-elevar-a-carga-dos-servicos.ghtm",
-      "publicado": "2026-12-26"
+      "titulo": "Preço dos serviços vira obstáculo para a queda dos juros em 2027 - Diário da Manhã",
+      "fonte": "Diário da Manhã",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY09kamE2NE1tcXViLWtySm1CUUVUdGt3bFJ2TVBLb3BlWDZqbTh1bjQtSnhTRzZXaDRDNDd6UlRqZlkyZ0NCd2lnQU05VlN0cFJNTjBZWXF1WFJUbDNTSVlVWnBON0ZzNDlkaG5UaDVZV3BfSVFzZGRIZDRnZ3c1MHI4Qm8?oc=5",
+      "publicado": "Sat, 26 Dec 2026 10:54:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Mercado formal de trabalho perde ritmo",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
-      "publicado": "2026-12-26"
+      "titulo": "Inflação de serviços desacelera, mas núcleo avança a 5,43% em 12 meses - ISTOÉ DINHEIRO",
+      "fonte": "ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmlmQ1hMRWN5UUg4SWRpeFpaSTNPVkozbVZQdUZkSEpwb3FLMVdybTNNbmppeXJMMTRyUmxtNzJPVzZWZVYwUFI3akpyUTdKbmlJN3NnVnJxZXpZTVU3bVRLVVJQelRSYl9fRGMtS2N0VFdrR1pHdUpFSUlyTWQwR1BzZw?oc=5",
+      "publicado": "Sat, 26 Dec 2026 11:23:46 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Regulação financeira após o caso Master",
-      "fonte": "UOL — coluna",
-      "url": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/26/apos-caso-master-novas-regras-apertam-bancos-fundos-e-previdencia.ghtm",
-      "publicado": "2026-12-26"
+      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
+      "publicado": "Sat, 26 Dec 2026 08:30:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso - Band",
+      "fonte": "Band",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjZUZURuUDV2ZldfbjNWV2ZVenlzT09HakcyM3g1TlgzcVVKeURUcUhSR3Q5WE84V3pyM3NyZ1Z6aVJyOUYwX0pXeUFzd2lhMzYzaFJYMEhCczdhSHh5emJtNkFtUDQxTWg1c0dxa3cxMVp5TEsxQzBZa1NEU1JXZ01JM2xmMW9oN2RkbU9zX0ZwNGRIckNGeWlXXzBSUjhK?oc=5",
+      "publicado": "Sat, 26 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "“Mercados estão subestimando o poder de Trabuco”, diz Roberto Troster - Times Brasil | CNBC",
+      "fonte": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaENla0RmV29JTF9FT2lRc3J3U1NHa1c4SE5tbk1HZGYwZ0hUNUFZVGVVOF9GMC1qcXF0ck9BMHpqQWo4VGRHek9nS3hxaGxaUXhwaU9kck9rUG1HNzFVRjA3THNBaUlJV1ZGN0JLdzJlSXpQNEFRbDluUWF2QWlmV1lNME41bXJyb1dOenVNdXNDbnpCa2puRzIxU0NMWHg0cVBB?oc=5",
+      "publicado": "Fri, 25 Dec 2026 23:45:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Os preços do ouro no mercado mundial caíram pela terceira semana consecutiva. - Vietnam.vn",
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVpBR2thakxvLVdQaVFFWWwtZ3FEdVQtbVZWNmVManZNVm5kSWh6dENqT1ZWZjVZd3RjNVdWRzZmclFkSlNjNEducXFGQXMxSnJEb21HdFFJVTdZUmJXWGZSdnN3UVE3cXBEZjZsbUJaZDFLSTNNckpPdXg1N1NFTzZpMXZtb1R1LW5SaWIwdw?oc=5",
+      "publicado": "Sat, 26 Dec 2026 05:49:51 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Os preços do ouro em SJC permanecem inalterados, ainda cerca de 21 milhões de VND/onça acima dos preços mundiais. - Vietnam.vn",
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclpJamV2RDZORkRUWFBFMUxrNV9zdDVqbGl1SjI1Zk1vZ0NEbEpFNlZlV0o4TERHY2g0UEg1NWVtOXI5U1daQzgteHc1UnFRVjB5eklZVkJwdkFXTUxpbDBkaXZ4bUNaVzAxZkxDQkdkR2dFZFpLNHU4SzVCN3VxdnZCZzcwbGMwQ2hzRi02bHFZY3JsMG9QanBTSQ?oc=5",
+      "publicado": "Sat, 26 Dec 2026 03:55:35 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
+      "publicado": "Sat, 26 Dec 2026 08:30:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Preço do ouro deve voltar a US$ 5.000 em 2027, dizem bancos - TV Sim Brasil",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSU9Oa2Jva2FlNGk1cDVZNEUwLVg1bmxybmw2cG80S05wU0c3UVhtaElqVl9oZDd3RVl3bWhlZnZ3cVY0eFBxUGtadUIybTgtNF9td1NpR01fZlpRSWpsTmFSbDJIN2pQUnFtbklCdklsZzZHdkpvc0lYYWFsTHRXaHpQVDJmQWxMZkZiUE5EZjM1dXdQR2kwUEFJQ0FyQXpzazVFYmk4WHdMTFE1S0E?oc=5",
+      "publicado": "Sat, 26 Dec 2026 01:35:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Brasil enfrenta cenário global tenso em 2027 - Correio do Povo Penedo",
+      "fonte": "Correio do Povo Penedo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkxOc2Q5eTloaXMzcWdmalo4UTIzdlc3OWtWeTh4TDJJS0liWnZqa3hGZnkyTURkSHlpT3hXSGdVVFdmbjRaNGkzanNOYUZuNkNTcnMySlo0a1l2YWV5dVZqT19RU0p5RFJWeWFIbjl6a0pFbDU0WGE5bF9nQ0RrS09mcGxGQ3F3ZlFfd3NMdGlPUEYtQTdQUDZ2Yw?oc=5",
+      "publicado": "Fri, 25 Dec 2026 21:11:03 GMT"
     }
   ]
 }

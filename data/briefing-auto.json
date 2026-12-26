@@ -1,27 +1,76 @@
 {
-  "atualizado_em": "2026-12-26T08:17-03:00",
+  "atualizado_em": "2026-12-26T13:38-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "Reforma tributária: efeitos diferentes para indústria e serviços",
-      "fonte": "UOL",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/26/reforma-tributaria-pode-favorecer-a-industria-e-elevar-a-carga-dos-servicos.ghtm",
-      "publicado": "2026-12-26"
+      "titulo": "Preço dos serviços vira obstáculo para a queda dos juros em 2027 - Diário da Manhã",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY09kamE2NE1tcXViLWtySm1CUUVUdGt3bFJ2TVBLb3BlWDZqbTh1bjQtSnhTRzZXaDRDNDd6UlRqZlkyZ0NCd2lnQU05VlN0cFJNTjBZWXF1WFJUbDNTSVlVWnBON0ZzNDlkaG5UaDVZV3BfSVFzZGRIZDRnZ3c1MHI4Qm8?oc=5",
+      "fonte": "Diário da Manhã",
+      "publicado": "Sat, 26 Dec 2026 10:54:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Mercado formal de trabalho perde ritmo",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
-      "publicado": "2026-12-26"
+      "titulo": "Inflação de serviços desacelera, mas núcleo avança a 5,43% em 12 meses - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmlmQ1hMRWN5UUg4SWRpeFpaSTNPVkozbVZQdUZkSEpwb3FLMVdybTNNbmppeXJMMTRyUmxtNzJPVzZWZVYwUFI3akpyUTdKbmlJN3NnVnJxZXpZTVU3bVRLVVJQelRSYl9fRGMtS2N0VFdrR1pHdUpFSUlyTWQwR1BzZw?oc=5",
+      "fonte": "ISTOÉ DINHEIRO",
+      "publicado": "Sat, 26 Dec 2026 11:23:46 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Regulação financeira após o caso Master",
-      "fonte": "UOL — coluna",
-      "url": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/26/apos-caso-master-novas-regras-apertam-bancos-fundos-e-previdencia.ghtm",
-      "publicado": "2026-12-26"
+      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
+      "fonte": "Estadão",
+      "publicado": "Sat, 26 Dec 2026 08:30:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso - Band",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjZUZURuUDV2ZldfbjNWV2ZVenlzT09HakcyM3g1TlgzcVVKeURUcUhSR3Q5WE84V3pyM3NyZ1Z6aVJyOUYwX0pXeUFzd2lhMzYzaFJYMEhCczdhSHh5emJtNkFtUDQxTWg1c0dxa3cxMVp5TEsxQzBZa1NEU1JXZ01JM2xmMW9oN2RkbU9zX0ZwNGRIckNGeWlXXzBSUjhK?oc=5",
+      "fonte": "Band",
+      "publicado": "Sat, 26 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "“Mercados estão subestimando o poder de Trabuco”, diz Roberto Troster - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaENla0RmV29JTF9FT2lRc3J3U1NHa1c4SE5tbk1HZGYwZ0hUNUFZVGVVOF9GMC1qcXF0ck9BMHpqQWo4VGRHek9nS3hxaGxaUXhwaU9kck9rUG1HNzFVRjA3THNBaUlJV1ZGN0JLdzJlSXpQNEFRbDluUWF2QWlmV1lNME41bXJyb1dOenVNdXNDbnpCa2puRzIxU0NMWHg0cVBB?oc=5",
+      "fonte": "Times Brasil | CNBC",
+      "publicado": "Fri, 25 Dec 2026 23:45:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Os preços do ouro no mercado mundial caíram pela terceira semana consecutiva. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVpBR2thakxvLVdQaVFFWWwtZ3FEdVQtbVZWNmVManZNVm5kSWh6dENqT1ZWZjVZd3RjNVdWRzZmclFkSlNjNEducXFGQXMxSnJEb21HdFFJVTdZUmJXWGZSdnN3UVE3cXBEZjZsbUJaZDFLSTNNckpPdXg1N1NFTzZpMXZtb1R1LW5SaWIwdw?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "Sat, 26 Dec 2026 05:49:51 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Os preços do ouro em SJC permanecem inalterados, ainda cerca de 21 milhões de VND/onça acima dos preços mundiais. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclpJamV2RDZORkRUWFBFMUxrNV9zdDVqbGl1SjI1Zk1vZ0NEbEpFNlZlV0o4TERHY2g0UEg1NWVtOXI5U1daQzgteHc1UnFRVjB5eklZVkJwdkFXTUxpbDBkaXZ4bUNaVzAxZkxDQkdkR2dFZFpLNHU4SzVCN3VxdnZCZzcwbGMwQ2hzRi02bHFZY3JsMG9QanBTSQ?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "Sat, 26 Dec 2026 03:55:35 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
+      "fonte": "Estadão",
+      "publicado": "Sat, 26 Dec 2026 08:30:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Preço do ouro deve voltar a US$ 5.000 em 2027, dizem bancos - TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSU9Oa2Jva2FlNGk1cDVZNEUwLVg1bmxybmw2cG80S05wU0c3UVhtaElqVl9oZDd3RVl3bWhlZnZ3cVY0eFBxUGtadUIybTgtNF9td1NpR01fZlpRSWpsTmFSbDJIN2pQUnFtbklCdklsZzZHdkpvc0lYYWFsTHRXaHpQVDJmQWxMZkZiUE5EZjM1dXdQR2kwUEFJQ0FyQXpzazVFYmk4WHdMTFE1S0E?oc=5",
+      "fonte": "TV Sim Brasil",
+      "publicado": "Sat, 26 Dec 2026 01:35:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Brasil enfrenta cenário global tenso em 2027 - Correio do Povo Penedo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkxOc2Q5eTloaXMzcWdmalo4UTIzdlc3OWtWeTh4TDJJS0liWnZqa3hGZnkyTURkSHlpT3hXSGdVVFdmbjRaNGkzanNOYUZuNkNTcnMySlo0a1l2YWV5dVZqT19RU0p5RFJWeWFIbjl6a0pFbDU0WGE5bF9nQ0RrS09mcGxGQ3F3ZlFfd3NMdGlPUEYtQTdQUDZ2Yw?oc=5",
+      "fonte": "Correio do Povo Penedo",
+      "publicado": "Fri, 25 Dec 2026 21:11:03 GMT"
     }
   ]
 }
