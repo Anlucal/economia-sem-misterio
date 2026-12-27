@@ -1,87 +1,80 @@
 {
-  "titulo": "Panorama econômico global e brasileiro para 2027 segundo recentes manchetes",
-  "resumo_executivo": "Esta análise sintetiza informações provenientes exclusivamente de títulos recentes de notícias sobre economia mundial e brasileira, sem acesso ao conteúdo integral dos artigos. No Brasil, preços dos serviços e inflação no núcleo seguem como desafios para a política de juros em 2027; diversas previsões de mercado foram avaliadas para 2026. Internacionalmente, o preço do ouro mostra queda, com expectativas de valorização em 2027, enquanto o Brasil enfrenta um cenário global considerado tenso.",
-  "mundo": "O mercado mundial de ouro apresenta queda contínua por três semanas, embora bancos prevejam recuperação do preço para cerca de US$ 5.000 em 2027. O cenário global é descrito como tenso para o Brasil, indicando instabilidades ou riscos externos que podem afetar a economia nacional. Relatos sobre acertos e erros em previsões de mercados globais, como bolsa e dólar, indicam incertezas e volatilidade.",
-  "brasil": "No Brasil, o avanço do preço dos serviços se configura como obstáculo para a redução dos juros em 2027, mesmo diante de desaceleração da inflação de serviços; o núcleo inflacionário, contudo, avança. O desemprego está em 5,1% e o PIB mostra queda, sugerindo um freio do Banco Central no poder de compra. Avaliações do mercado no ano foram feitas, incluindo desempenho da bolsa, dólar, Selic e bitcoin. Adicionalmente, há percepções de que os mercados subestimam a influência de agentes como Trabuco.",
-  "impacto_pessoal": "Para o cidadão comum, a dinâmica dos preços dos serviços pode dificultar a queda dos juros, impactando custos de crédito e consumo. Inflação no núcleo em avanço pode afetar poder de compra, enquanto a estabilidade relativa do emprego é um alívio. No âmbito global, a volatilidade no preço do ouro e o ambiente externo tenso podem repercutir em investimentos e condições econômicas domésticas. A atenção a estas variáveis é crucial para entender o contexto econômico futuro.",
+  "titulo": "Perspectivas econômicas para 2027: incertezas globais e desafios no Brasil",
+  "resumo_executivo": "Com base nas manchetes coletadas em dezembro de 2026, observam-se incertezas tanto globais quanto no Brasil para 2027. No cenário mundial, o ano termina sem certezas, com divergências sobre inflação e juros face a previsões de mercado, e expectativas de aumento da taxa de juros nos EUA impactando o dólar. No Brasil, a inflação de serviços preocupa e leva o Copom a manter a Selic em 13,75%, adiando possível corte da taxa. A análise é feita a partir dos títulos, sem acesso aos textos completos.",
+  "mundo": "Globalmente, 2026 encerra com dúvidas, sem consenso claro sobre rumo da economia. Inflação e juros divergem das expectativas do mercado, e o fortalecimento do dólar reflete antecipação de aumento dos juros pelo Fed. Dados de emprego e contas públicas estão no radar para a última semana do ano, reforçando cenário instável e volátil para 2027.",
+  "brasil": "No Brasil, o IPCA de serviços tem alta, gerando preocupação na política monetária. O Copom manteve a Selic em 13,75%, destacando pressões inflacionárias persistentes que podem atrasar cortes da taxa básica de juros em 2027. As expectativas para a economia brasileira ainda são incertas, com desafios para domar a inflação e estimular o crescimento.",
+  "impacto_pessoal": "Os brasileiros devem acompanhar de perto a manutenção da Selic elevada, o que influencia custos de crédito, poupança e investimentos. A inflação persistente pode afetar o custo de vida, especialmente nos serviços. No contexto internacional, volatilidade do dólar e preços do petróleo podem repercutir em preços domésticos. A conjuntura exige atenção para ajustes financeiros e planejamento cuidadoso.",
   "pontos_atencao": [
-    "Pressão dos preços dos serviços pode barrar queda da taxa de juros no Brasil em 2027.",
-    "Inflação de serviços desacelera, mas núcleo inflacionário avança a 5,43% em 12 meses.",
-    "Cenário global tenso para o Brasil em 2027, com impacto em decisões econômicas.",
-    "Preços do ouro caem mundialmente, porém bancos projetam alta para 2027."
+    "IPCA de serviços elevando pressões inflacionárias no Brasil",
+    "Manutenção da Selic em 13,75% e possível atraso no corte dos juros",
+    "Incertezas globais quanto à inflação e política monetária nos EUA",
+    "Impacto do fortalecimento do dólar e preço do petróleo no cenário econômico"
   ],
-  "atualizado_em": "2026-12-26T13:38-03:00",
+  "atualizado_em": "2026-12-27T12:02-03:00",
   "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Preço dos serviços vira obstáculo para a queda dos juros em 2027 - Diário da Manhã",
-      "fonte": "Diário da Manhã",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY09kamE2NE1tcXViLWtySm1CUUVUdGt3bFJ2TVBLb3BlWDZqbTh1bjQtSnhTRzZXaDRDNDd6UlRqZlkyZ0NCd2lnQU05VlN0cFJNTjBZWXF1WFJUbDNTSVlVWnBON0ZzNDlkaG5UaDVZV3BfSVFzZGRIZDRnZ3c1MHI4Qm8?oc=5",
-      "publicado": "Sat, 26 Dec 2026 10:54:00 GMT"
+      "titulo": "O QUE ESPERAR DA ECONOMIA BRASILEIRA PARA 2027? - Portal North News",
+      "fonte": "Portal North News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0RGa1B4VTEwNzdrOXo5ckdtZU9TaWhydVNaLUJPNDZLVVpzams3U040OWgtN2MwNzgxSmdXbWg3ZVlrSDRLSm1LcHpFMm1XcmYxLTd0bXkySHB3YVJlOFo3SF9oR19IT25TNW1ad2RvYmluMUJjREhwM280ZWgtb2R6Y1JFZHBTaTJjTXJB?oc=5",
+      "publicado": "Sun, 27 Dec 2026 11:07:59 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Inflação de serviços desacelera, mas núcleo avança a 5,43% em 12 meses - ISTOÉ DINHEIRO",
-      "fonte": "ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmlmQ1hMRWN5UUg4SWRpeFpaSTNPVkozbVZQdUZkSEpwb3FLMVdybTNNbmppeXJMMTRyUmxtNzJPVzZWZVYwUFI3akpyUTdKbmlJN3NnVnJxZXpZTVU3bVRLVVJQelRSYl9fRGMtS2N0VFdrR1pHdUpFSUlyTWQwR1BzZw?oc=5",
-      "publicado": "Sat, 26 Dec 2026 11:23:46 GMT"
+      "titulo": "IPCA de serviços sobe e Copom mantém Selic em 13,75% - BNT - Boca no Trombone",
+      "fonte": "BNT - Boca no Trombone",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUdxODlveHBMYkU1QjhVOFdJQVI1NGVXZ0xuVE1MdENuRVhrNUgxWERFVk9tdmZQZS00REpzNEdCTEtaMHpNRTJXdmlZVWVsSzJRazBncmh5VDNuN0JMaV80YmgtV00zRVI3UTN4cmdpNFRFQ3UwUEFqTnB5WkticQ?oc=5",
+      "publicado": "Sun, 27 Dec 2026 07:39:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
-      "publicado": "Sat, 26 Dec 2026 08:30:00 GMT"
+      "titulo": "Inflação persistente pode adiar corte da Selic em 2027 - BNT - Boca no Trombone",
+      "fonte": "BNT - Boca no Trombone",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPem54WG00MnRZd04ybktXZ19WSjNMWGlaSmwyMDhuOVhKUF9XaEVRRTdtT1JBUC1vRTJfVWd6ZjFjMGhhQl9TNEczbVpZTUlnbFU0UmJseVg4Q1BsUkJtU05kRGxlNEE5MUMwR21KNXJGZEFWckY4dXZYR2ozWmF5SVRLMG53clk?oc=5",
+      "publicado": "Sun, 27 Dec 2026 03:04:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso - Band",
-      "fonte": "Band",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjZUZURuUDV2ZldfbjNWV2ZVenlzT09HakcyM3g1TlgzcVVKeURUcUhSR3Q5WE84V3pyM3NyZ1Z6aVJyOUYwX0pXeUFzd2lhMzYzaFJYMEhCczdhSHh5emJtNkFtUDQxTWg1c0dxa3cxMVp5TEsxQzBZa1NEU1JXZ01JM2xmMW9oN2RkbU9zX0ZwNGRIckNGeWlXXzBSUjhK?oc=5",
-      "publicado": "Sat, 26 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "“Mercados estão subestimando o poder de Trabuco”, diz Roberto Troster - Times Brasil | CNBC",
-      "fonte": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaENla0RmV29JTF9FT2lRc3J3U1NHa1c4SE5tbk1HZGYwZ0hUNUFZVGVVOF9GMC1qcXF0ck9BMHpqQWo4VGRHek9nS3hxaGxaUXhwaU9kck9rUG1HNzFVRjA3THNBaUlJV1ZGN0JLdzJlSXpQNEFRbDluUWF2QWlmV1lNME41bXJyb1dOenVNdXNDbnpCa2puRzIxU0NMWHg0cVBB?oc=5",
-      "publicado": "Fri, 25 Dec 2026 23:45:00 GMT"
+      "titulo": "IPCA de serviços preocupa e Copom mantém Selic em 13,75% - BNT - Boca no Trombone",
+      "fonte": "BNT - Boca no Trombone",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNk82Szh3dWNUQmxTYkVock1ITkNHaEhmRU40bWVia1JuMi1ocElTMDJEVEhwSlIzeGdla2YwZUhNeHFibjZpWUJXdGo0Qmc5X2c2eUFaQ19EMlRISm9fUW9WWU1mMEJJRERKSzllREJCWnhXaXA0TDZDazFTRzRKVk5sQmtlZw?oc=5",
+      "publicado": "Sat, 26 Dec 2026 17:53:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Os preços do ouro no mercado mundial caíram pela terceira semana consecutiva. - Vietnam.vn",
+      "titulo": "Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNejJyUEM4c1hSZTVDMlpfcEdEQWNNTTN2T1lCMnliUl9GUXdUd0JRTHVHLVZyQWFBbWdncmpVSkNuWF9ydFJtSVdWSEpUSVZQU0hHU2tIMVVpVzdqU05LeWhkZzRvU05kME5WRHpmUzlXdW5mUVpNUzdDakNramlDRlVsSktELXI5RUlKQWR1Rk5DanFyMVpr?oc=5",
+      "publicado": "Sun, 27 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEdoRGtpWjU5dmgzZFI0dUxLMTI1eG9Ed2V2aktobTB4eWZ5RFNIM0xudE5uRGd0RmtjNC1EOG50ZzZEeFpabHlDZEwxY294VDNxSXd4VU1uT2gwWF8yM1pBWGtHSDhwSTBwMDh4RTdlOHVKUmVrVFRZZkN3VkZBTm5OclFEUi1Oc0c1bGJPOWR5N2lEYWxLek15QjE1dENjUDczR3NHYkxJbEhtNjIxcVVCZ1piOVhYNllSWXo3Yw?oc=5",
+      "publicado": "Sun, 27 Dec 2026 14:45:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Inflação e juros divergem das previsões do mercado para 2026 - Acia Araçatuba",
+      "fonte": "Acia Araçatuba",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR1AzWFlTSnkwSnZ3UGpwbk9TXzdLaGdxVzJWTllRRkxHSEVNZV9UTVFINVpIQlhkMGM3OHF6emF6Nlg0VWV0Q2M4SEcyOXZxbXdGWUVnaDBBTFJqTjNTZENqaGFwS1ZSbWlkNmRHcTNHQ3hIQWctN2NuVWNHeGtvWHlzTlY3WjR5?oc=5",
+      "publicado": "Sat, 26 Dec 2026 23:38:29 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "O dólar americano está a caminho de registrar seu maior ganho anual desde 2022, devido às expectativas de um aumento na taxa de juros do Fed. - Vietnam.vn",
       "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVpBR2thakxvLVdQaVFFWWwtZ3FEdVQtbVZWNmVManZNVm5kSWh6dENqT1ZWZjVZd3RjNVdWRzZmclFkSlNjNEducXFGQXMxSnJEb21HdFFJVTdZUmJXWGZSdnN3UVE3cXBEZjZsbUJaZDFLSTNNckpPdXg1N1NFTzZpMXZtb1R1LW5SaWIwdw?oc=5",
-      "publicado": "Sat, 26 Dec 2026 05:49:51 GMT"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEd3Y295VXJ3X245WmNfZEtnT0R5U1FUMFl3VDM1cGRmNTctVHNLUWx6aGdiLVNtc2tPWVVnVThvUE9wNTdIeU5ETVhueTFfVlhnTFQwSENhdFNyMGJvOXNfakQxalFZbEstWGRsSUdodG94Ym1qYUdickxhX3VKMElsbjZWZFVySlZDTjIzbS1TbGV0N3FMWlhpdjY3SXJaMXJnQjRocw?oc=5",
+      "publicado": "Sun, 27 Dec 2026 03:02:04 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Os preços do ouro em SJC permanecem inalterados, ainda cerca de 21 milhões de VND/onça acima dos preços mundiais. - Vietnam.vn",
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclpJamV2RDZORkRUWFBFMUxrNV9zdDVqbGl1SjI1Zk1vZ0NEbEpFNlZlV0o4TERHY2g0UEg1NWVtOXI5U1daQzgteHc1UnFRVjB5eklZVkJwdkFXTUxpbDBkaXZ4bUNaVzAxZkxDQkdkR2dFZFpLNHU4SzVCN3VxdnZCZzcwbGMwQ2hzRi02bHFZY3JsMG9QanBTSQ?oc=5",
-      "publicado": "Sat, 26 Dec 2026 03:55:35 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
-      "publicado": "Sat, 26 Dec 2026 08:30:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Preço do ouro deve voltar a US$ 5.000 em 2027, dizem bancos - TV Sim Brasil",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSU9Oa2Jva2FlNGk1cDVZNEUwLVg1bmxybmw2cG80S05wU0c3UVhtaElqVl9oZDd3RVl3bWhlZnZ3cVY0eFBxUGtadUIybTgtNF9td1NpR01fZlpRSWpsTmFSbDJIN2pQUnFtbklCdklsZzZHdkpvc0lYYWFsTHRXaHpQVDJmQWxMZkZiUE5EZjM1dXdQR2kwUEFJQ0FyQXpzazVFYmk4WHdMTFE1S0E?oc=5",
-      "publicado": "Sat, 26 Dec 2026 01:35:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Brasil enfrenta cenário global tenso em 2027 - Correio do Povo Penedo",
-      "fonte": "Correio do Povo Penedo",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkxOc2Q5eTloaXMzcWdmalo4UTIzdlc3OWtWeTh4TDJJS0liWnZqa3hGZnkyTURkSHlpT3hXSGdVVFdmbjRaNGkzanNOYUZuNkNTcnMySlo0a1l2YWV5dVZqT19RU0p5RFJWeWFIbjl6a0pFbDU0WGE5bF9nQ0RrS09mcGxGQ3F3ZlFfd3NMdGlPUEYtQTdQUDZ2Yw?oc=5",
-      "publicado": "Fri, 25 Dec 2026 21:11:03 GMT"
+      "titulo": "Petróleo a US$ 60? O cenário que pode mudar o rumo do dólar em 2027 - BM&C",
+      "fonte": "BM&C",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUEzOVo1bHA1T1pqV1lRLXltTEVmdl9RZWwzUkgycGpoYzAzRXplMGdYT2RwQjFYTnRPNFdjdlE1R1FCanJZTHNfMzl3aDN5alhCTVpDZGpUWlRlZHJxLVVGVjMxUDNxX0hRX3VzWl90MHRKTDVJR3dJaGNwdklhVHhpQ3U0RTJhTWkyQVVwQkVEXzhrOEFmeEpGVllzb2s?oc=5",
+      "publicado": "Sun, 27 Dec 2026 10:00:00 GMT"
     }
   ]
 }
