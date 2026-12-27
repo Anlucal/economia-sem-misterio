@@ -521,10 +521,10 @@
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 49902.05,
+      "valor": 49876.01,
       "unidade": "US$",
       "referencia": "27/12/2026",
-      "variacao": 0.08,
+      "variacao": 0.03,
       "decimais": 2,
       "historico": [
         {
@@ -645,7 +645,7 @@
         },
         {
           "data": "27/12/2026",
-          "valor": 49902.05
+          "valor": 49876.01
         }
       ],
       "fonte_interna": "CoinGecko"
@@ -781,5 +781,5 @@
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-27T14:05-03:00"
+  "consultado_em": "2026-12-27T14:24-03:00"
 }
