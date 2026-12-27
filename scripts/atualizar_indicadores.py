@@ -19,8 +19,12 @@ def get(url):
 series = {
     "selic": (432, "Selic meta", "% a.a.", "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom"),
     "cdi": (12, "CDI diário", "% a.d.", "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi"),
-    "dolar": (10813, "Dólar comercial venda", "R$/US$", "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda"),
+    "dolar": (1, "Dólar PTAX venda (fechamento)", "R$/US$", "https://dadosabertos.bcb.gov.br/dataset/1-taxa-de-cambio---livre---dolar-americano-venda---diario"),
 }
+# Only a cache explicitly produced by the sale series is safe to reuse.
+previous_dollar = state["indicadores"].get("dolar", {})
+if previous_dollar.get("serie_sgs") != 1:
+    state["indicadores"].pop("dolar", None)
 for key, (code, label, unit, source) in series.items():
     try:
         url = f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados/ultimos/30?formato=json"
@@ -28,19 +32,22 @@ for key, (code, label, unit, source) in series.items():
             rows = get(url)
         except Exception:
             # Alternativa com datas explícitas, caso /ultimos seja recusado.
-            start = (now - dt.timedelta(days=45)).strftime("%d/%m/%Y")
+            start = (now - dt.timedelta(days=65)).strftime("%d/%m/%Y")
             end = now.strftime("%d/%m/%Y")
             from urllib.parse import urlencode
             base = f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados"
             rows = get(base + "?" + urlencode({"formato": "json", "dataInicial": start, "dataFinal": end}))
         if not rows: raise ValueError("série vazia")
-        valid = [x for x in rows if x.get("valor") not in ("", None)]
+        valid = sorted((x for x in rows if x.get("valor") not in ("", None)), key=lambda x: dt.datetime.strptime(x["data"], "%d/%m/%Y"))[-30:]
+        if not valid: raise ValueError("série sem valores")
         row = valid[-1]
         history = [{"data": x["data"], "valor": float(x["valor"].replace(",", "."))} for x in valid]
         state["indicadores"][key] = {"nome": label, "valor": history[-1]["valor"], "unidade": unit,
-            "referencia": row["data"], "fonte": "Banco Central do Brasil", "url_fonte": source, "historico": history}
+            "referencia": row["data"], "fonte": "Banco Central do Brasil", "url_fonte": source, "historico": history, "serie_sgs": code, "status": "consultado"}
         print("OK", key, row["data"])
     except Exception as exc:
+        if key in state["indicadores"]:
+            state["indicadores"][key]["status"] = "desatualizado"
         print("Falha", key, str(exc), "- valor anterior mantido se existir")
 try:
     rows = get("https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63/p/last%2012")
@@ -51,9 +58,11 @@ try:
     state["indicadores"]["ipca"] = {"nome": "IPCA mensal", "valor": last["valor"], "unidade": "%",
         "referencia": last["data"][4:6] + "/" + last["data"][:4],
         "fonte": "IBGE / SIDRA", "url_fonte": "https://sidra.ibge.gov.br/tabela/1737",
-        "historico": valid}
+        "historico": valid, "status": "consultado"}
     print("OK ipca", last["data"])
 except Exception as exc:
+    if "ipca" in state["indicadores"]:
+        state["indicadores"]["ipca"]["status"] = "desatualizado"
     print("Falha ipca", str(exc), "- valor anterior mantido se existir")
 if not state["indicadores"]:
     raise SystemExit("Nenhuma fonte respondeu e não há valores anteriores")
