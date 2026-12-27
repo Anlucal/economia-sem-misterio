@@ -1,18 +1,25 @@
 {
-  "titulo": "Perspectivas econômicas para 2027: incertezas globais e desafios no Brasil",
-  "resumo_executivo": "Com base nas manchetes coletadas em dezembro de 2026, observam-se incertezas tanto globais quanto no Brasil para 2027. No cenário mundial, o ano termina sem certezas, com divergências sobre inflação e juros face a previsões de mercado, e expectativas de aumento da taxa de juros nos EUA impactando o dólar. No Brasil, a inflação de serviços preocupa e leva o Copom a manter a Selic em 13,75%, adiando possível corte da taxa. A análise é feita a partir dos títulos, sem acesso aos textos completos.",
-  "mundo": "Globalmente, 2026 encerra com dúvidas, sem consenso claro sobre rumo da economia. Inflação e juros divergem das expectativas do mercado, e o fortalecimento do dólar reflete antecipação de aumento dos juros pelo Fed. Dados de emprego e contas públicas estão no radar para a última semana do ano, reforçando cenário instável e volátil para 2027.",
-  "brasil": "No Brasil, o IPCA de serviços tem alta, gerando preocupação na política monetária. O Copom manteve a Selic em 13,75%, destacando pressões inflacionárias persistentes que podem atrasar cortes da taxa básica de juros em 2027. As expectativas para a economia brasileira ainda são incertas, com desafios para domar a inflação e estimular o crescimento.",
-  "impacto_pessoal": "Os brasileiros devem acompanhar de perto a manutenção da Selic elevada, o que influencia custos de crédito, poupança e investimentos. A inflação persistente pode afetar o custo de vida, especialmente nos serviços. No contexto internacional, volatilidade do dólar e preços do petróleo podem repercutir em preços domésticos. A conjuntura exige atenção para ajustes financeiros e planejamento cuidadoso.",
+  "titulo": "Desafios econômicos para o Brasil e perspectivas globais no fim de 2026",
+  "resumo_executivo": "A análise das manchetes de dezembro de 2026 indica que o Brasil enfrenta desafios como risco de estagnação econômica, inflação alta e aumento da dívida, com expectativas de manutenção da taxa básica de juros (Selic) em 13,75% devido a preocupações com o IPCA de serviços. No cenário global, o ano termina sem certezas, com divergências nas previsões de inflação e juros, além de dados econômicos relevantes aguardados para a última semana do ano. As informações foram obtidas exclusivamente a partir dos títulos das notícias, sem acesso aos conteúdos integrais.",
+  "mundo": "O ano de 2026 fecha com incertezas na economia mundial, refletidas em divergências entre previsões de inflação e juros. Indicadores como dados de emprego, contas públicas e inflação estão na agenda para a última semana do ano. Cenários relacionados ao preço do petróleo, como o patamar de US$ 60, são apontados como potenciais influenciadores do dólar em 2027. O ambiente global sugere cautela em relação a previsões econômicas futuras.",
+  "brasil": "No Brasil, o início do governo Lula 4 está marcado por desafios significativos, incluindo risco de estagnação, inflação elevada e aumento da dívida pública. O Comitê de Política Monetária (Copom) manteve a Selic em 13,75% diante da alta do IPCA de serviços, e há indicativos de que a persistência da inflação pode adiar cortes nos juros ao longo de 2027. As expectativas para a economia brasileira permanecem cautelosas, com menção a cinco desafios críticos para o governo.",
+  "impacto_pessoal": "Para o cidadão comum, a manutenção da Selic em patamares elevados pode resultar em custos maiores de empréstimos e financiamento. A inflação persistente, especialmente nos serviços, pode impactar o custo de vida e o poder de compra. A incerteza econômica também influencia o ambiente de negócios e investimentos, reforçando a necessidade de acompanhamento dos indicadores e ajustes financeiros pessoais conforme o contexto econômico.",
   "pontos_atencao": [
-    "IPCA de serviços elevando pressões inflacionárias no Brasil",
-    "Manutenção da Selic em 13,75% e possível atraso no corte dos juros",
-    "Incertezas globais quanto à inflação e política monetária nos EUA",
-    "Impacto do fortalecimento do dólar e preço do petróleo no cenário econômico"
+    "Risco de estagnação e crescimento da dívida no Brasil refletem desafios fiscais e econômicos.",
+    "Inflação de serviços crescente e manutenção da Selic em 13,75% indicam pressão inflacionária persistente.",
+    "Cenário global marcado por incertezas, com divergências nas expectativas de inflação e juros.",
+    "A agenda econômica global para o final de 2026 inclui dados-chave que podem influenciar mercados em 2027."
   ],
-  "atualizado_em": "2026-12-27T12:02-03:00",
+  "atualizado_em": "2026-12-27T14:05-03:00",
   "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
+    {
+      "area": "Brasil",
+      "titulo": "Lula 4 começa com risco de estagnação, inflação alta e dívida crescente; veja os 5 desafios do governo para 2027 - Seu Dinheiro",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGF4T3FqOUloY0lPamJ5WlFqMHZ6UUN2clgtRVh1V3hxeHZudVJtVGJWWGhiUlJBQXJ5SXJuLXZuUlpvei1ubmMzVll0RUNUWmpYX2ZvT3V1YmtMbXg3X2xiRC04SGs0VTZXdm5kTGhHelM2UlA2dnRta3k4dDNwUHdDbi1kZ1VQallqcFhqSmFwQm90UVBjb0RzRm1QT053elpQLVlMQVpnQ3MweEhrWTVPUEQtQ0VmTXJqdFdYZ0Q2cV9TRGR1UDBuUmZSaldCd2ZJajNNeEhBWnRtRzRJVFR0SWU3TXh2N0piS1p3dw?oc=5",
+      "publicado": "Sun, 27 Dec 2026 16:21:20 GMT"
+    },
     {
       "area": "Brasil",
       "titulo": "O QUE ESPERAR DA ECONOMIA BRASILEIRA PARA 2027? - Portal North News",
@@ -64,17 +71,17 @@
     },
     {
       "area": "Mundo",
-      "titulo": "O dólar americano está a caminho de registrar seu maior ganho anual desde 2022, devido às expectativas de um aumento na taxa de juros do Fed. - Vietnam.vn",
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEd3Y295VXJ3X245WmNfZEtnT0R5U1FUMFl3VDM1cGRmNTctVHNLUWx6aGdiLVNtc2tPWVVnVThvUE9wNTdIeU5ETVhueTFfVlhnTFQwSENhdFNyMGJvOXNfakQxalFZbEstWGRsSUdodG94Ym1qYUdickxhX3VKMElsbjZWZFVySlZDTjIzbS1TbGV0N3FMWlhpdjY3SXJaMXJnQjRocw?oc=5",
-      "publicado": "Sun, 27 Dec 2026 03:02:04 GMT"
-    },
-    {
-      "area": "Mundo",
       "titulo": "Petróleo a US$ 60? O cenário que pode mudar o rumo do dólar em 2027 - BM&C",
       "fonte": "BM&C",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUEzOVo1bHA1T1pqV1lRLXltTEVmdl9RZWwzUkgycGpoYzAzRXplMGdYT2RwQjFYTnRPNFdjdlE1R1FCanJZTHNfMzl3aDN5alhCTVpDZGpUWlRlZHJxLVVGVjMxUDNxX0hRX3VzWl90MHRKTDVJR3dJaGNwdklhVHhpQ3U0RTJhTWkyQVVwQkVEXzhrOEFmeEpGVllzb2s?oc=5",
       "publicado": "Sun, 27 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "B3 terá apenas três pregões até o fim de 2026; Focus, IGP-M, desemprego e ata do Fed movimentam a semana - Gazeta Mercantil",
+      "fonte": "Gazeta Mercantil",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ1V3VGxZQ0FuMDNxRFlqZzhScndMRmIzcXVCbzAtOGNpdFZ4bHNxUDFHM1hPM3Uwbmp5XzNFMGhYMU9lekp5ZFBKd1FBTzZNbGtuajAwb0gzQWt3emdPX29sOTRqZllXVHdHNlozSVp4RG5xSWNv?oc=5",
+      "publicado": "Sat, 26 Dec 2026 18:39:17 GMT"
     }
   ]
 }

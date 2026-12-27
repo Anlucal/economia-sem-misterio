@@ -1,7 +1,14 @@
 {
-  "atualizado_em": "2026-12-27T12:02-03:00",
+  "atualizado_em": "2026-12-27T14:05-03:00",
   "tipo": "manchetes",
   "noticias": [
+    {
+      "area": "Brasil",
+      "titulo": "Lula 4 começa com risco de estagnação, inflação alta e dívida crescente; veja os 5 desafios do governo para 2027 - Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGF4T3FqOUloY0lPamJ5WlFqMHZ6UUN2clgtRVh1V3hxeHZudVJtVGJWWGhiUlJBQXJ5SXJuLXZuUlpvei1ubmMzVll0RUNUWmpYX2ZvT3V1YmtMbXg3X2xiRC04SGs0VTZXdm5kTGhHelM2UlA2dnRta3k4dDNwUHdDbi1kZ1VQallqcFhqSmFwQm90UVBjb0RzRm1QT053elpQLVlMQVpnQ3MweEhrWTVPUEQtQ0VmTXJqdFdYZ0Q2cV9TRGR1UDBuUmZSaldCd2ZJajNNeEhBWnRtRzRJVFR0SWU3TXh2N0piS1p3dw?oc=5",
+      "fonte": "Seu Dinheiro",
+      "publicado": "Sun, 27 Dec 2026 16:21:20 GMT"
+    },
     {
       "area": "Brasil",
       "titulo": "O QUE ESPERAR DA ECONOMIA BRASILEIRA PARA 2027? - Portal North News",
@@ -53,17 +60,17 @@
     },
     {
       "area": "Mundo",
-      "titulo": "O dólar americano está a caminho de registrar seu maior ganho anual desde 2022, devido às expectativas de um aumento na taxa de juros do Fed. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEd3Y295VXJ3X245WmNfZEtnT0R5U1FUMFl3VDM1cGRmNTctVHNLUWx6aGdiLVNtc2tPWVVnVThvUE9wNTdIeU5ETVhueTFfVlhnTFQwSENhdFNyMGJvOXNfakQxalFZbEstWGRsSUdodG94Ym1qYUdickxhX3VKMElsbjZWZFVySlZDTjIzbS1TbGV0N3FMWlhpdjY3SXJaMXJnQjRocw?oc=5",
-      "fonte": "Vietnam.vn",
-      "publicado": "Sun, 27 Dec 2026 03:02:04 GMT"
-    },
-    {
-      "area": "Mundo",
       "titulo": "Petróleo a US$ 60? O cenário que pode mudar o rumo do dólar em 2027 - BM&C",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUEzOVo1bHA1T1pqV1lRLXltTEVmdl9RZWwzUkgycGpoYzAzRXplMGdYT2RwQjFYTnRPNFdjdlE1R1FCanJZTHNfMzl3aDN5alhCTVpDZGpUWlRlZHJxLVVGVjMxUDNxX0hRX3VzWl90MHRKTDVJR3dJaGNwdklhVHhpQ3U0RTJhTWkyQVVwQkVEXzhrOEFmeEpGVllzb2s?oc=5",
       "fonte": "BM&C",
       "publicado": "Sun, 27 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "B3 terá apenas três pregões até o fim de 2026; Focus, IGP-M, desemprego e ata do Fed movimentam a semana - Gazeta Mercantil",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ1V3VGxZQ0FuMDNxRFlqZzhScndMRmIzcXVCbzAtOGNpdFZ4bHNxUDFHM1hPM3Uwbmp5XzNFMGhYMU9lekp5ZFBKd1FBTzZNbGtuajAwb0gzQWt3emdPX29sOTRqZllXVHdHNlozSVp4RG5xSWNv?oc=5",
+      "fonte": "Gazeta Mercantil",
+      "publicado": "Sat, 26 Dec 2026 18:39:17 GMT"
     }
   ]
 }
