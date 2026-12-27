@@ -56,84 +56,17 @@
           "data": "202611",
           "valor": 0.36
         }
-      ]
+      ],
+      "status": "consultado"
     },
     "selic": {
       "nome": "Selic meta",
       "valor": 13.75,
       "unidade": "% a.a.",
-      "referencia": "26/12/2026",
+      "referencia": "27/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
       "historico": [
-        {
-          "data": "11/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "12/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "13/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "14/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "15/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "16/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "17/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "18/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "19/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "20/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "21/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "22/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "23/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "24/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "25/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "26/11/2026",
-          "valor": 13.75
-        },
-        {
-          "data": "27/11/2026",
-          "valor": 13.75
-        },
         {
           "data": "28/11/2026",
           "valor": 13.75
@@ -249,8 +182,14 @@
         {
           "data": "26/12/2026",
           "valor": 13.75
+        },
+        {
+          "data": "27/12/2026",
+          "valor": 13.75
         }
-      ]
+      ],
+      "serie_sgs": 432,
+      "status": "consultado"
     },
     "cdi": {
       "nome": "CDI diário",
@@ -380,142 +319,142 @@
           "data": "23/12/2026",
           "valor": 0.050788
         }
-      ]
+      ],
+      "serie_sgs": 12,
+      "status": "consultado"
     },
     "dolar": {
-      "nome": "Dólar comercial venda",
-      "valor": 5.6772,
+      "nome": "Dólar PTAX venda (fechamento)",
+      "valor": 5.6779,
       "unidade": "R$/US$",
       "referencia": "24/12/2026",
       "fonte": "Banco Central do Brasil",
-      "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/10813-taxa-de-cambio---livre---dolar-americano-venda",
+      "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/1-taxa-de-cambio---livre---dolar-americano-venda---diario",
       "historico": [
         {
-          "data": "11/11/2026",
-          "valor": 5.56
-        },
-        {
           "data": "12/11/2026",
-          "valor": 5.6137
+          "valor": 5.6143
         },
         {
           "data": "13/11/2026",
-          "valor": 5.6512
+          "valor": 5.6518
         },
         {
           "data": "16/11/2026",
-          "valor": 5.7318
+          "valor": 5.7324
         },
         {
           "data": "17/11/2026",
-          "valor": 5.7845
+          "valor": 5.7851
         },
         {
           "data": "18/11/2026",
-          "valor": 5.8096
+          "valor": 5.8102
         },
         {
           "data": "19/11/2026",
-          "valor": 5.8883
+          "valor": 5.8889
         },
         {
           "data": "23/11/2026",
-          "valor": 5.9702
+          "valor": 5.9708
         },
         {
           "data": "24/11/2026",
-          "valor": 5.8567
+          "valor": 5.8573
         },
         {
           "data": "25/11/2026",
-          "valor": 5.8819
+          "valor": 5.8825
         },
         {
           "data": "26/11/2026",
-          "valor": 5.744
+          "valor": 5.7446
         },
         {
           "data": "27/11/2026",
-          "valor": 5.5424
+          "valor": 5.543
         },
         {
           "data": "30/11/2026",
-          "valor": 5.5495
+          "valor": 5.5501
         },
         {
           "data": "01/12/2026",
-          "valor": 5.568
+          "valor": 5.5686
         },
         {
           "data": "02/12/2026",
-          "valor": 5.5906
+          "valor": 5.5912
         },
         {
           "data": "03/12/2026",
-          "valor": 5.6059
+          "valor": 5.6065
         },
         {
           "data": "04/12/2026",
-          "valor": 5.6928
+          "valor": 5.6934
         },
         {
           "data": "07/12/2026",
-          "valor": 5.67
+          "valor": 5.6706
         },
         {
           "data": "08/12/2026",
-          "valor": 5.772
+          "valor": 5.7726
         },
         {
           "data": "09/12/2026",
-          "valor": 5.6847
+          "valor": 5.6853
         },
         {
           "data": "10/12/2026",
-          "valor": 5.7338
+          "valor": 5.7344
         },
         {
           "data": "11/12/2026",
-          "valor": 5.7401
+          "valor": 5.7407
         },
         {
           "data": "14/12/2026",
-          "valor": 5.768
+          "valor": 5.7686
         },
         {
           "data": "15/12/2026",
-          "valor": 5.7862
+          "valor": 5.7868
         },
         {
           "data": "16/12/2026",
-          "valor": 5.7685
+          "valor": 5.7691
         },
         {
           "data": "17/12/2026",
-          "valor": 5.725
+          "valor": 5.7256
         },
         {
           "data": "18/12/2026",
-          "valor": 5.6801
+          "valor": 5.6807
         },
         {
           "data": "21/12/2026",
-          "valor": 5.6753
+          "valor": 5.6759
         },
         {
           "data": "22/12/2026",
-          "valor": 5.6629
+          "valor": 5.6635
         },
         {
           "data": "23/12/2026",
-          "valor": 5.6562
+          "valor": 5.6568
         },
         {
           "data": "24/12/2026",
-          "valor": 5.6772
+          "valor": 5.6779
         }
-      ]
+      ],
+      "serie_sgs": 1,
+      "status": "consultado"
     }
   },
-  "consultado_em": "2026-12-26T21:52-03:00"
+  "consultado_em": "2026-12-27T11:58-03:00"
 }
