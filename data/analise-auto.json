@@ -1,87 +1,86 @@
 {
-  "titulo": "Desafios econômicos para o Brasil e perspectivas globais no fim de 2026",
-  "resumo_executivo": "A análise das manchetes de dezembro de 2026 indica que o Brasil enfrenta desafios como risco de estagnação econômica, inflação alta e aumento da dívida, com expectativas de manutenção da taxa básica de juros (Selic) em 13,75% devido a preocupações com o IPCA de serviços. No cenário global, o ano termina sem certezas, com divergências nas previsões de inflação e juros, além de dados econômicos relevantes aguardados para a última semana do ano. As informações foram obtidas exclusivamente a partir dos títulos das notícias, sem acesso aos conteúdos integrais.",
-  "mundo": "O ano de 2026 fecha com incertezas na economia mundial, refletidas em divergências entre previsões de inflação e juros. Indicadores como dados de emprego, contas públicas e inflação estão na agenda para a última semana do ano. Cenários relacionados ao preço do petróleo, como o patamar de US$ 60, são apontados como potenciais influenciadores do dólar em 2027. O ambiente global sugere cautela em relação a previsões econômicas futuras.",
-  "brasil": "No Brasil, o início do governo Lula 4 está marcado por desafios significativos, incluindo risco de estagnação, inflação elevada e aumento da dívida pública. O Comitê de Política Monetária (Copom) manteve a Selic em 13,75% diante da alta do IPCA de serviços, e há indicativos de que a persistência da inflação pode adiar cortes nos juros ao longo de 2027. As expectativas para a economia brasileira permanecem cautelosas, com menção a cinco desafios críticos para o governo.",
-  "impacto_pessoal": "Para o cidadão comum, a manutenção da Selic em patamares elevados pode resultar em custos maiores de empréstimos e financiamento. A inflação persistente, especialmente nos serviços, pode impactar o custo de vida e o poder de compra. A incerteza econômica também influencia o ambiente de negócios e investimentos, reforçando a necessidade de acompanhamento dos indicadores e ajustes financeiros pessoais conforme o contexto econômico.",
+  "titulo": "Mercado revisa expectativas na última semana de 2026",
+  "resumo_executivo": "As manchetes coletadas hoje apontam revisão das projeções do Focus para a inflação deste ano, discussão sobre a taxa Selic em 2027 e movimentos do dólar associados ao ambiente internacional. O panorama abaixo resume títulos de notícias, sem leitura integral ou checagem independente.",
+  "brasil": "Manchetes atribuem ao Focus inflação projetada de 5,21% e crescimento de 1,67% para 2026; uma delas cita Selic esperada de 12,75% ao fim de 2027. Esses valores são expectativas, não resultados consolidados nem decisões futuras.",
+  "mundo": "As notícias destacam a reação do dólar ao cenário internacional e a atenção ao Fed. As manchetes não bastam para estabelecer a dimensão ou duração desse movimento.",
+  "impacto_pessoal": "A expectativa de juros menores não garante redução do custo de um financiamento. Compare taxas e o custo efetivo total, sem tomar decisões com base apenas em uma manchete.",
   "pontos_atencao": [
-    "Risco de estagnação e crescimento da dívida no Brasil refletem desafios fiscais e econômicos.",
-    "Inflação de serviços crescente e manutenção da Selic em 13,75% indicam pressão inflacionária persistente.",
-    "Cenário global marcado por incertezas, com divergências nas expectativas de inflação e juros.",
-    "A agenda econômica global para o final de 2026 inclui dados-chave que podem influenciar mercados em 2027."
+    "Acompanhar a confirmação dos próximos indicadores de atividade e preços.",
+    "Distinguir projeções de inflação de dados realizados.",
+    "Separar variações durante o pregão de cotações de fechamento."
   ],
-  "atualizado_em": "2026-12-27T14:05-03:00",
+  "atualizado_em": "2026-12-28T12:34-03:00",
   "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Lula 4 começa com risco de estagnação, inflação alta e dívida crescente; veja os 5 desafios do governo para 2027 - Seu Dinheiro",
-      "fonte": "Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbGF4T3FqOUloY0lPamJ5WlFqMHZ6UUN2clgtRVh1V3hxeHZudVJtVGJWWGhiUlJBQXJ5SXJuLXZuUlpvei1ubmMzVll0RUNUWmpYX2ZvT3V1YmtMbXg3X2xiRC04SGs0VTZXdm5kTGhHelM2UlA2dnRta3k4dDNwUHdDbi1kZ1VQallqcFhqSmFwQm90UVBjb0RzRm1QT053elpQLVlMQVpnQ3MweEhrWTVPUEQtQ0VmTXJqdFdYZ0Q2cV9TRGR1UDBuUmZSaldCd2ZJajNNeEhBWnRtRzRJVFR0SWU3TXh2N0piS1p3dw?oc=5",
-      "publicado": "Sun, 27 Dec 2026 16:21:20 GMT"
+      "titulo": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakJBMk5ZejBRYW81dmFzb0htTFltNEZCcXpLZXRXLVlnc0lFSE9iUkFOLS1YdGdBOEVfZHFJQW1IelNseGdvenhxelJsaFRPbXhmaVIxWW8xbE5NU3l3NU5qZTRRUm43SnFDMWg5Wkk5Vm5EVk5pRzJ3TnVnbmRsZ3JIZzhlbTNid0N4TUZNWVNfLV9UWUZwMTN5SdIBoAFBVV95cUxPWXpEX0N0bDFZMVRNWXprTFp4MTZmaFRrV2pNOUFfRVo4cjZsZTVNWXJVcDZuYTBiaXFwdmFjWWdHZktaOVNucTVUQUFicmo4dzlQOGpyRkJVaTZzcVdWMGgxUUt4Uk1uOE9ReEVyMHVTNUxKSDZYbnBlOC1nbUtnVnJ6YTJQZTJSOFFTTlJkeDVCNWhKeDdsbDZpREhKdU92?oc=5",
+      "fonte": "Estadão",
+      "publicado": "Mon, 28 Dec 2026 13:14:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "O QUE ESPERAR DA ECONOMIA BRASILEIRA PARA 2027? - Portal North News",
-      "fonte": "Portal North News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0RGa1B4VTEwNzdrOXo5ckdtZU9TaWhydVNaLUJPNDZLVVpzams3U040OWgtN2MwNzgxSmdXbWg3ZVlrSDRLSm1LcHpFMm1XcmYxLTd0bXkySHB3YVJlOFo3SF9oR19IT25TNW1ad2RvYmluMUJjREhwM280ZWgtb2R6Y1JFZHBTaTJjTXJB?oc=5",
-      "publicado": "Sun, 27 Dec 2026 11:07:59 GMT"
+      "titulo": "Boletim Focus aponta IPCA de 5,21% e PIB em alta de 1,67% - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54YlpKQVJGQlBXdlpzVWFmVDl1V0c1azhyamZncFpOakFMSTR0b3UwRlFxRzItQVp0RkJ2Q0I1blBQNDNkR3VZRmhJVnpLdnV6OXVlekZRakpOanBZa3RmcFN1MFVDWU51UlcyYXZiS1RBbDQzUlpWLTFvOEpEMHM?oc=5",
+      "fonte": "ISTOÉ DINHEIRO",
+      "publicado": "Mon, 28 Dec 2026 13:32:03 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "IPCA de serviços sobe e Copom mantém Selic em 13,75% - BNT - Boca no Trombone",
-      "fonte": "BNT - Boca no Trombone",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUdxODlveHBMYkU1QjhVOFdJQVI1NGVXZ0xuVE1MdENuRVhrNUgxWERFVk9tdmZQZS00REpzNEdCTEtaMHpNRTJXdmlZVWVsSzJRazBncmh5VDNuN0JMaV80YmgtV00zRVI3UTN4cmdpNFRFQ3UwUEFqTnB5WkticQ?oc=5",
-      "publicado": "Sun, 27 Dec 2026 07:39:00 GMT"
+      "titulo": "Juros em 2027: o que a Selic pode indicar para comprar um apartamento - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0VzeGU0Y1pyQWt0Y0hkRW5uUDFDb2QweUxiWnpPNTkycFQ0N2lONnNjTnhuRTM0MnQzdTFzbnB1dFlibEtjS1lMMW9MQkdMQlA5eFVtV1U1SmE4Ny0xTlBXcXRKc0lBYjEzdmFQU3RRN1QyRmk3X1hGSV81OEw0Nm9CQ3NKXzdiUmhsakRiVnBwR0lVa0NHV2gySVdlRXJ2WU4yM3g4TXlfWVY5ZHVydG9jT2p4UmNZTExnQ0FFdw?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado": "Mon, 28 Dec 2026 11:00:08 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Inflação persistente pode adiar corte da Selic em 2027 - BNT - Boca no Trombone",
-      "fonte": "BNT - Boca no Trombone",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPem54WG00MnRZd04ybktXZ19WSjNMWGlaSmwyMDhuOVhKUF9XaEVRRTdtT1JBUC1vRTJfVWd6ZjFjMGhhQl9TNEczbVpZTUlnbFU0UmJseVg4Q1BsUkJtU05kRGxlNEE5MUMwR21KNXJGZEFWckY4dXZYR2ozWmF5SVRLMG53clk?oc=5",
-      "publicado": "Sun, 27 Dec 2026 03:04:00 GMT"
+      "titulo": "Focus: mercado sobe projeção de inflação de 2026 para 5,21% e vê Selic em 12,75% ao fim de 2027 - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52Q2dpdVJuUThvbklySDBrYXBiQ1pVanp5c2RGZFZVSEtmVmQxUWYyUFdDRWVaRDBNdnd3Z1F3SE1iSld3VGpzUFM3aXdZQ0NqNjhTb1N5T1VEWGJGWEhRbElNVlhhdVdPTlY4WldCaFZvS2xNV0E?oc=5",
+      "fonte": "BPMoney",
+      "publicado": "Mon, 28 Dec 2026 13:10:08 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "IPCA de serviços preocupa e Copom mantém Selic em 13,75% - BNT - Boca no Trombone",
-      "fonte": "BNT - Boca no Trombone",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNk82Szh3dWNUQmxTYkVock1ITkNHaEhmRU40bWVia1JuMi1ocElTMDJEVEhwSlIzeGdla2YwZUhNeHFibjZpWUJXdGo0Qmc5X2c2eUFaQ19EMlRISm9fUW9WWU1mMEJJRERKSzllREJCWnhXaXA0TDZDazFTRzRKVk5sQmtlZw?oc=5",
-      "publicado": "Sat, 26 Dec 2026 17:53:00 GMT"
+      "titulo": "Mercado eleva projeção da inflação de 2026 para 5,21% no último Focus do ano - Correio Braziliense",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdkJJNU1TTDBKelpuTDkwT3czYTMydUo4R1A5cjR6eTJoVGNQdzJZeFdtbFVENUp4bk05alZlVUctVmRzdzhCYXdzbDFqQ29xdFdtcENOMnF1eVlFOWJwZkpVRURPbjRRRFJuNWJvOGNpUlZKcnViaTVIWDlOY3VPajBlRXZZck9LdndCMUlYbnlVNHhKTDFCcy1kQlRhMWlhRUdEZF9TaHZCdEtNekRTZm1nZUh1SDdKR2E3WUhubFFxcUttVmFjcUlaRjhTWlB4MFpja0l0OFg4d9IB3wFBVV95cUxQSVhndkFVTF93T1N3NmhjdFkwUnNRRHowNk1qWUplOVhpUEo1VDV0WnRZaXNOWXlrMEcyQ0tuMHJYTEF5dWJDdG8zbGZsdjlvbTRGNm5uT2hEUnJWVmZ0YkNGSWxhLVd4b2JReTFacHdVWFE4SVo0aG05NW5zVUJXWUtTVVhoTzNzU2VvTzdFZFpGRWtJcnlPTmpNdldmWmlDSUpLM2hOdG42djZOR25mX2ZEUmFfd3FjUEloQ3p1a2VGREY5LW14eGZndXNTbHZwaU1uVlNDbWZlYmVpdGRF?oc=5",
+      "fonte": "Correio Braziliense",
+      "publicado": "Mon, 28 Dec 2026 12:37:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas - Money Times",
+      "titulo": "Economia brasileira em 2027: sete fatores que podem limitar o crescimento do PIB e afetar os investimentos - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObGpVVy01RmZFZ3dtM1V2ekVCZWdNNjF4T0hKbUgzc2xpTFRqLXZhMk1ZSXJFTG5lSVp0MXotMVNuTThWb0FGbk11NGZwbVF0SEo4dzIyLUd4OXBzUVZ5bjFST0daaktJQjVoS3NGX2JPTi05U1d0UXBZSkpWTmhydzhEMlo5Z1JXRWNyN215eFhuYzVGcFEtMHJNQ2VJdlc1VWhLVkFBcFZ4Z2dPX3phRzIyN05QZDFnWmdydkt2MWFXS2pLWlVWU1d5Y2ZGWlIxQ3hCNDY3bEZfa1JiLWExRVJ5amM3dFFnbm5qbWFtS295MU1TQVNGa0NDeWl5Zw?oc=5",
+      "fonte": "Portal do Agronegócio",
+      "publicado": "Mon, 28 Dec 2026 12:30:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026 - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ09SNkdIU2gycy1SbnhpZGVNbGFIRk1NSzd3T3dNTHJEcHdXOEFvY3p5eTh1UFIxVGdIMUh0VzExSG9DTXltMnNidjl4cFhmUHlpT3RCY2s0dVZDZGsyUHpmUlJKYllrUzJ0R3NDNFJoZ1h0MEkwbTMzRnp6a1AtYlZULVEyRUtTemRHeGM1RGRha09KcnJtVXR3TG1VNGdVYmYzRzRHdWRDc3MtekJ4aE8wcUZhYnE0S0JYSQ?oc=5",
       "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNejJyUEM4c1hSZTVDMlpfcEdEQWNNTTN2T1lCMnliUl9GUXdUd0JRTHVHLVZyQWFBbWdncmpVSkNuWF9ydFJtSVdWSEpUSVZQU0hHU2tIMVVpVzdqU05LeWhkZzRvU05kME5WRHpmUzlXdW5mUVpNUzdDakNramlDRlVsSktELXI5RUlKQWR1Rk5DanFyMVpr?oc=5",
-      "publicado": "Sun, 27 Dec 2026 11:00:00 GMT"
+      "publicado": "Mon, 28 Dec 2026 10:00:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda - Money Times",
-      "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEdoRGtpWjU5dmgzZFI0dUxLMTI1eG9Ed2V2aktobTB4eWZ5RFNIM0xudE5uRGd0RmtjNC1EOG50ZzZEeFpabHlDZEwxY294VDNxSXd4VU1uT2gwWF8yM1pBWGtHSDhwSTBwMDh4RTdlOHVKUmVrVFRZZkN3VkZBTm5OclFEUi1Oc0c1bGJPOWR5N2lEYWxLek15QjE1dENjUDczR3NHYkxJbEhtNjIxcVVCZ1piOVhYNllSWXo3Yw?oc=5",
-      "publicado": "Sun, 27 Dec 2026 14:45:00 GMT"
+      "titulo": "Dólar sobe em linha com exterior após ataque dos EUA a Cuba e com Fed no radar - Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb0sxRER1MF9Qc1dYM2dLVEdzZ2hackRWQjBHeHgwS1UzeVBsQXhKWXdTZ19aMEtuSjJ5LXB0UV9wVmh2T18wRFBqV0dERENwWlhDWDVBWXpSOVBZTG0zNGRnU2xWSXU3YnhVX1ltbmIxV29ZRnp5RGhDclhTSGViM3F6TWtManpRdWFQb0xjVVFVZ2VQTFB0VXplWDNBT0gtM3QzYU15VWJ3STVNUURld3B5a0NfQTFKVjlZRU1NRUpOeExzekVPWWxDSno0YzNrcm1jMQ?oc=5",
+      "fonte": "Tribuna do Sertão",
+      "publicado": "Mon, 28 Dec 2026 12:57:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Inflação e juros divergem das previsões do mercado para 2026 - Acia Araçatuba",
-      "fonte": "Acia Araçatuba",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR1AzWFlTSnkwSnZ3UGpwbk9TXzdLaGdxVzJWTllRRkxHSEVNZV9UTVFINVpIQlhkMGM3OHF6emF6Nlg0VWV0Q2M4SEcyOXZxbXdGWUVnaDBBTFJqTjNTZENqaGFwS1ZSbWlkNmRHcTNHQ3hIQWctN2NuVWNHeGtvWHlzTlY3WjR5?oc=5",
-      "publicado": "Sat, 26 Dec 2026 23:38:29 GMT"
+      "titulo": "Ataque a Cuba deve ter impacto limitado nos mercados, diz Avenue - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaktDOHM3R0syanhyNWgtS0RjR2loMkdvSnB5NUw5dnNwbUJmSW51VzZQUW53ZXltWGxXNGVBY2pMMGhwYThHeDZUNGVveDBkMlNrdEsxZzFXbENxaVFJalN3Wi1SS2gzMmlqbWdCZDZyZ091bXRwSWFuQWY3MkIzMDN1VjM0NHhoSXllY2FwWVU5TklFeHBmdl9Haw?oc=5",
+      "fonte": "BPMoney",
+      "publicado": "Mon, 28 Dec 2026 14:07:04 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Petróleo a US$ 60? O cenário que pode mudar o rumo do dólar em 2027 - BM&C",
-      "fonte": "BM&C",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUEzOVo1bHA1T1pqV1lRLXltTEVmdl9RZWwzUkgycGpoYzAzRXplMGdYT2RwQjFYTnRPNFdjdlE1R1FCanJZTHNfMzl3aDN5alhCTVpDZGpUWlRlZHJxLVVGVjMxUDNxX0hRX3VzWl90MHRKTDVJR3dJaGNwdklhVHhpQ3U0RTJhTWkyQVVwQkVEXzhrOEFmeEpGVllzb2s?oc=5",
-      "publicado": "Sun, 27 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "B3 terá apenas três pregões até o fim de 2026; Focus, IGP-M, desemprego e ata do Fed movimentam a semana - Gazeta Mercantil",
-      "fonte": "Gazeta Mercantil",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ1V3VGxZQ0FuMDNxRFlqZzhScndMRmIzcXVCbzAtOGNpdFZ4bHNxUDFHM1hPM3Uwbmp5XzNFMGhYMU9lekp5ZFBKd1FBTzZNbGtuajAwb0gzQWt3emdPX29sOTRqZllXVHdHNlozSVp4RG5xSWNv?oc=5",
-      "publicado": "Sat, 26 Dec 2026 18:39:17 GMT"
+      "titulo": "Dólar abre em alta após ataque dos EUA a Cuba e chega a R$ 5,66 - Jornal da Orla",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uZUwyTDJtNUg4QlphdTdWOXJLVnQ1cjNNRHF2TUxDQmxvelFXYndicmVrb201aFBwTlFRYWtlM0tsVW9CdzBPUXVqTGZXcHBXeFV3c2o4ZjZiS0tHcGE0aGlydXcwU216c082OUQxN05PZw?oc=5",
+      "fonte": "Jornal da Orla",
+      "publicado": "Mon, 28 Dec 2026 14:13:00 GMT"
     }
   ]
 }
