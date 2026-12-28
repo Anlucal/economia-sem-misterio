@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-12-28T12:34-03:00",
+  "atualizado_em": "2026-12-28T18:07-03:00",
   "tipo": "manchetes",
   "noticias": [
+    {
+      "area": "Brasil",
+      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5",
+      "fonte": "Agência Brasil",
+      "publicado": "Mon, 28 Dec 2026 18:13:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Focus: mercado eleva inflação e reduz previsão do PIB para 2026 - SBT News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVd3RGFzM2oxcUR0WjdFOXJZRWtuQXdxcl96UjZscHlwY2FEUDhkc1JSRkpUQ0RXTWZ4TEZ3V2U4ZnE0TmpPRDlHdWpXeVpLc1hNWnFQTkt3Z1lGNkdmaWQ0M2FZSVRZSUxsVlFCSTZoMTdQVnZNTnluOEQ0RW9OdmlIM0pzY0JYb01NWFktcVZlbjJyNlJSZW9HY0pFNzR0cFpPd2RhQmt2UQ?oc=5",
+      "fonte": "SBT News",
+      "publicado": "Mon, 28 Dec 2026 20:12:47 GMT"
+    },
     {
       "area": "Brasil",
       "titulo": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano - Estadão",
@@ -11,24 +25,10 @@
     },
     {
       "area": "Brasil",
-      "titulo": "Boletim Focus aponta IPCA de 5,21% e PIB em alta de 1,67% - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54YlpKQVJGQlBXdlpzVWFmVDl1V0c1azhyamZncFpOakFMSTR0b3UwRlFxRzItQVp0RkJ2Q0I1blBQNDNkR3VZRmhJVnpLdnV6OXVlekZRakpOanBZa3RmcFN1MFVDWU51UlcyYXZiS1RBbDQzUlpWLTFvOEpEMHM?oc=5",
-      "fonte": "ISTOÉ DINHEIRO",
-      "publicado": "Mon, 28 Dec 2026 13:32:03 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Juros em 2027: o que a Selic pode indicar para comprar um apartamento - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0VzeGU0Y1pyQWt0Y0hkRW5uUDFDb2QweUxiWnpPNTkycFQ0N2lONnNjTnhuRTM0MnQzdTFzbnB1dFlibEtjS1lMMW9MQkdMQlA5eFVtV1U1SmE4Ny0xTlBXcXRKc0lBYjEzdmFQU3RRN1QyRmk3X1hGSV81OEw0Nm9CQ3NKXzdiUmhsakRiVnBwR0lVa0NHV2gySVdlRXJ2WU4yM3g4TXlfWVY5ZHVydG9jT2p4UmNZTExnQ0FFdw?oc=5",
-      "fonte": "CNN Brasil",
-      "publicado": "Mon, 28 Dec 2026 11:00:08 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Focus: mercado sobe projeção de inflação de 2026 para 5,21% e vê Selic em 12,75% ao fim de 2027 - BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52Q2dpdVJuUThvbklySDBrYXBiQ1pVanp5c2RGZFZVSEtmVmQxUWYyUFdDRWVaRDBNdnd3Z1F3SE1iSld3VGpzUFM3aXdZQ0NqNjhTb1N5T1VEWGJGWEhRbElNVlhhdVdPTlY4WldCaFZvS2xNV0E?oc=5",
-      "fonte": "BPMoney",
-      "publicado": "Mon, 28 Dec 2026 13:10:08 GMT"
+      "titulo": "Boletim Focus encerra 2026 com pressão inflacionária e freio no crescimento - Ao Vivo de Brasília",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXpGMWNlUHNkTVdIZjhzRFppTkl3aGozMGpkWE9TWkszdmFtQjRCczVab1h0RklzT295XzM4VUcwdVhiOFRNdUtveTQ3VjFyQWhXUG1aZjBRVXBqOUdHZFFENUdld1RvZUxrLUhOZEtMeC1EcThaS1JXNGV5czhTUGdFSUpXcW5qdEVnYmZIRHhsclNoTWRmSkpkYUhPMjhuZkpyRG12MTJNRFNGWVJQa0dB?oc=5",
+      "fonte": "Ao Vivo de Brasília",
+      "publicado": "Mon, 28 Dec 2026 20:26:33 GMT"
     },
     {
       "area": "Brasil",
@@ -39,17 +39,24 @@
     },
     {
       "area": "Mundo",
-      "titulo": "Economia brasileira em 2027: sete fatores que podem limitar o crescimento do PIB e afetar os investimentos - Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObGpVVy01RmZFZ3dtM1V2ekVCZWdNNjF4T0hKbUgzc2xpTFRqLXZhMk1ZSXJFTG5lSVp0MXotMVNuTThWb0FGbk11NGZwbVF0SEo4dzIyLUd4OXBzUVZ5bjFST0daaktJQjVoS3NGX2JPTi05U1d0UXBZSkpWTmhydzhEMlo5Z1JXRWNyN215eFhuYzVGcFEtMHJNQ2VJdlc1VWhLVkFBcFZ4Z2dPX3phRzIyN05QZDFnWmdydkt2MWFXS2pLWlVWU1d5Y2ZGWlIxQ3hCNDY3bEZfa1JiLWExRVJ5amM3dFFnbm5qbWFtS295MU1TQVNGa0NDeWl5Zw?oc=5",
+      "titulo": "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcDQwZGFrQ3JueHlKRDRGa0F1ZzBuNFBWVWtIRWhxNFpwUUozelpTbUJEU29fQzFQVmNEVERXRGs5bTFUWmJkeUsxYnNMVnNwN2NRaXV6YTBXWjhzRDdvb3o0S0dHZmNtb1E0ajRoX01VMnNtNEExZ3c1bldjSnhFY2hFMUJSQVVoVFlTLTJpR19DUEVvWUxaVVlPQmdDTGVwRTBTQW5Pa2JjSmhjWDhQZlRCd2JITEN4VzJCMHN1LUxRckVYMVdiUzJuMk1kRDVNRXhhaE9KS0tzU3JENUdVS3FYaFU5ZS1RUEd5VmxHTGdoN0owTW8zLV9jVDBCSEp3ejVV?oc=5",
       "fonte": "Portal do Agronegócio",
-      "publicado": "Mon, 28 Dec 2026 12:30:00 GMT"
+      "publicado": "Mon, 28 Dec 2026 16:36:49 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026 - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ09SNkdIU2gycy1SbnhpZGVNbGFIRk1NSzd3T3dNTHJEcHdXOEFvY3p5eTh1UFIxVGdIMUh0VzExSG9DTXltMnNidjl4cFhmUHlpT3RCY2s0dVZDZGsyUHpmUlJKYllrUzJ0R3NDNFJoZ1h0MEkwbTMzRnp6a1AtYlZULVEyRUtTemRHeGM1RGRha09KcnJtVXR3TG1VNGdVYmYzRzRHdWRDc3MtekJ4aE8wcUZhYnE0S0JYSQ?oc=5",
-      "fonte": "Money Times",
-      "publicado": "Mon, 28 Dec 2026 10:00:00 GMT"
+      "titulo": "Trump chama Federal Reserve de “inimigo mais perigoso” dos EUA e volta a exigir cortes de juros - ADVFN",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEF5WGctSEpqWUJfWngzNHljSTV2Sk96bV9HMEtRbUtOOHUyRXREN3AxRllzOS1ZTTBGSWZHQkJsMFk2Snh2VDk1VjZ0Nl85LXMzV2tld0Q3OW5fYjBzSGpDN2YzWi1jbm5JS2ZWZTdSZnhtNGdkSHdCZ19TWlFkazZfbnlOczFvVmF3?oc=5",
+      "fonte": "ADVFN",
+      "publicado": "Mon, 28 Dec 2026 16:33:37 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Trump chama o Fed de 'inimigo mais perigoso' dos EUA e cobra corte de juros - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSmphZTNUbkZ4dllRNG1zdjZrblZoYnRQa3FHMXc3RUlBV3Q3M1R3M3JlV3c2OEFCNDBKQnJhcHVxZldvZHppNUVQQzRncWg3NXMzLU9xTHExcXBYbE9Kem4zMVUyQU5ocmpDbWJOVnB2bDBERUN6ZE1UZ0xfUG9Mb1A1Q0tIcTBIVFJoREU5V3RTa1MydVRCSjVLeWN3NzZxa1hTZUVqWHowaUxyNGlxeXU4YWkzdl9BZjJuZVZKdlQyMzBjUmc?oc=5",
+      "fonte": "BPMoney",
+      "publicado": "Mon, 28 Dec 2026 16:56:31 GMT"
     },
     {
       "area": "Mundo",
@@ -60,17 +67,10 @@
     },
     {
       "area": "Mundo",
-      "titulo": "Ataque a Cuba deve ter impacto limitado nos mercados, diz Avenue - BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaktDOHM3R0syanhyNWgtS0RjR2loMkdvSnB5NUw5dnNwbUJmSW51VzZQUW53ZXltWGxXNGVBY2pMMGhwYThHeDZUNGVveDBkMlNrdEsxZzFXbENxaVFJalN3Wi1SS2gzMmlqbWdCZDZyZ091bXRwSWFuQWY3MkIzMDN1VjM0NHhoSXllY2FwWVU5TklFeHBmdl9Haw?oc=5",
-      "fonte": "BPMoney",
-      "publicado": "Mon, 28 Dec 2026 14:07:04 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Dólar abre em alta após ataque dos EUA a Cuba e chega a R$ 5,66 - Jornal da Orla",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uZUwyTDJtNUg4QlphdTdWOXJLVnQ1cjNNRHF2TUxDQmxvelFXYndicmVrb201aFBwTlFRYWtlM0tsVW9CdzBPUXVqTGZXcHBXeFV3c2o4ZjZiS0tHcGE0aGlydXcwU216c082OUQxN05PZw?oc=5",
-      "fonte": "Jornal da Orla",
-      "publicado": "Mon, 28 Dec 2026 14:13:00 GMT"
+      "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026 - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ09SNkdIU2gycy1SbnhpZGVNbGFIRk1NSzd3T3dNTHJEcHdXOEFvY3p5eTh1UFIxVGdIMUh0VzExSG9DTXltMnNidjl4cFhmUHlpT3RCY2s0dVZDZGsyUHpmUlJKYllrUzJ0R3NDNFJoZ1h0MEkwbTMzRnp6a1AtYlZULVEyRUtTemRHeGM1RGRha09KcnJtVXR3TG1VNGdVYmYzRzRHdWRDc3MtekJ4aE8wcUZhYnE0S0JYSQ?oc=5",
+      "fonte": "Money Times",
+      "publicado": "Mon, 28 Dec 2026 10:00:00 GMT"
     }
   ]
 }
