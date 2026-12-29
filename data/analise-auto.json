@@ -1,87 +1,87 @@
 {
-  "titulo": "Mercado reajusta projeções para inflação e crescimento no Brasil; cenário global de cautela e tensão geopolítica",
-  "resumo_executivo": "Com base nas manchetes coletadas em 28 de dezembro de 2026, o mercado brasileiro elevou as previsões para a inflação e reduziu as expectativas para o crescimento do PIB em 2026, segundo o Boletim Focus e outras fontes. No cenário internacional, houve recuo global dos mercados perante tensões geopolíticas e cautela em Wall Street, além de declarações de ex-presidente Trump contra o Federal Reserve. A análise se restringe ao conteúdo das manchetes disponíveis, sem verificação adicional dos dados.",
-  "mundo": "Os mercados globais apresentaram queda diante de tensões geopolíticas recentes e cautela dos investidores, com o dólar se valorizando. Além disso, o ex-presidente Donald Trump classificou o Federal Reserve como o \"inimigo mais perigoso\" dos EUA e novamente pediu cortes nos juros, indicando um ambiente político-econômico conturbado no país. Esses fatores influenciam a volatilidade do câmbio e das bolsas internacionais.",
-  "brasil": "No Brasil, o mercado financeiro revisou para cima a previsão de inflação de 2026, chegando a 5,21% no último Boletim Focus do ano, enquanto a projeção para o crescimento econômico foi reduzida. O cenário indica pressão inflacionária e um freio no crescimento, refletindo o ajuste das expectativas diante dos dados recentes e do ambiente econômico. A informação é baseada exclusivamente nas manchetes divulgadas.",
-  "impacto_pessoal": "Para o cidadão brasileiro, a elevação da inflação e a menor expectativa de crescimento podem afetar o custo de vida e as oportunidades de emprego ou renda. A volatilidade cambial também pode refletir impactos em preços de produtos importados e na economia em geral. Ressalta-se que as projeções estão sujeitas a mudanças conforme novas informações e decisões econômicas surgirem.",
+  "titulo": "Emprego melhora e IGP-M desacelera; mercados atentos à tensão internacional",
+  "resumo_executivo": "As manchetes coletadas até a manhã de 29/12 apontam menor taxa de desemprego no trimestre até novembro e alta de 0,43% do IGP-M em dezembro. O Focus divulgado ontem revê projeções de inflação e PIB. No exterior, notícias indicam cautela. Este resumo descreve as manchetes e não equivale à leitura integral de todos os artigos.",
+  "brasil": "O desemprego de 5,0% é a medida referente ao trimestre encerrado em novembro. O FGV IBRE informa variação de 0,43% no IGP-M de dezembro, com alta de 6,73% no ano. As previsões do Focus não são resultados oficiais de inflação ou PIB.",
+  "mundo": "Manchetes mencionam a evolução das tensões internacionais, os movimentos do dólar e pressão política sobre o Fed. Pedido de corte nos juros não significa decisão do banco central.",
+  "impacto_pessoal": "Compare reajustes de aluguel ao índice e à data previstos no contrato; desaceleração de um índice não significa recuo generalizado de preços. Juros e oscilações cambiais podem afetar custos.",
   "pontos_atencao": [
-    "A inflação projetada para 2026 foi aumentada para cerca de 5,21% no Brasil.",
-    "Previsão para o crescimento do PIB brasileiro foi reduzida em 2026.",
-    "Mercados mundiais reagiram com queda à tensão geopolítica e incertezas nos EUA.",
-    "Declarações do ex-presidente Trump contra o Federal Reserve adicionam instabilidade ao cenário econômico global."
+    "Dados do emprego: período de referência setembro a novembro",
+    "IGP-M não é IPCA",
+    "Projeções do Focus não são resultados",
+    "Cotações intradiárias não são fechamentos"
   ],
-  "atualizado_em": "2026-12-28T18:07-03:00",
-  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
+  "atualizado_em": "2026-12-29T10:44-03:00",
+  "base": "Manchetes RSS e fontes diretas de IBGE/Reuters e FGV IBRE, com dados confirmados na edição editorial; demais artigos sem leitura integral.",
   "fontes": [
     {
       "area": "Brasil",
+      "titulo": "Desocupação recua a 5,0% no trimestre até novembro, segundo o IBGE",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm",
+      "fonte": "Reuters / UOL",
+      "publicado": "Tue, 29 Dec 2026 12:04:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "IGP-M sobe 0,43% em dezembro e encerra 2026 em 6,73%",
+      "url": "https://portalibre.fgv.br/noticias/igp-m-sobe-043-em-dezembro",
+      "fonte": "FGV IBRE",
+      "publicado": "29/12/2026"
+    },
+    {
+      "area": "Brasil",
       "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Agência Brasil",
-      "fonte": "Agência Brasil",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5",
+      "fonte": "Agência Brasil",
       "publicado": "Mon, 28 Dec 2026 18:13:00 GMT"
     },
     {
       "area": "Brasil",
       "titulo": "Focus: mercado eleva inflação e reduz previsão do PIB para 2026 - SBT News",
-      "fonte": "SBT News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVd3RGFzM2oxcUR0WjdFOXJZRWtuQXdxcl96UjZscHlwY2FEUDhkc1JSRkpUQ0RXTWZ4TEZ3V2U4ZnE0TmpPRDlHdWpXeVpLc1hNWnFQTkt3Z1lGNkdmaWQ0M2FZSVRZSUxsVlFCSTZoMTdQVnZNTnluOEQ0RW9OdmlIM0pzY0JYb01NWFktcVZlbjJyNlJSZW9HY0pFNzR0cFpPd2RhQmt2UQ?oc=5",
+      "fonte": "SBT News",
       "publicado": "Mon, 28 Dec 2026 20:12:47 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano - Estadão",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakJBMk5ZejBRYW81dmFzb0htTFltNEZCcXpLZXRXLVlnc0lFSE9iUkFOLS1YdGdBOEVfZHFJQW1IelNseGdvenhxelJsaFRPbXhmaVIxWW8xbE5NU3l3NU5qZTRRUm43SnFDMWg5Wkk5Vm5EVk5pRzJ3TnVnbmRsZ3JIZzhlbTNid0N4TUZNWVNfLV9UWUZwMTN5SdIBoAFBVV95cUxPWXpEX0N0bDFZMVRNWXprTFp4MTZmaFRrV2pNOUFfRVo4cjZsZTVNWXJVcDZuYTBiaXFwdmFjWWdHZktaOVNucTVUQUFicmo4dzlQOGpyRkJVaTZzcVdWMGgxUUt4Uk1uOE9ReEVyMHVTNUxKSDZYbnBlOC1nbUtnVnJ6YTJQZTJSOFFTTlJkeDVCNWhKeDdsbDZpREhKdU92?oc=5",
-      "publicado": "Mon, 28 Dec 2026 13:14:00 GMT"
+      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
+      "fonte": "Nord Investimentos",
+      "publicado": "Tue, 29 Dec 2026 01:43:08 GMT"
     },
     {
       "area": "Brasil",
       "titulo": "Boletim Focus encerra 2026 com pressão inflacionária e freio no crescimento - Ao Vivo de Brasília",
-      "fonte": "Ao Vivo de Brasília",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXpGMWNlUHNkTVdIZjhzRFppTkl3aGozMGpkWE9TWkszdmFtQjRCczVab1h0RklzT295XzM4VUcwdVhiOFRNdUtveTQ3VjFyQWhXUG1aZjBRVXBqOUdHZFFENUdld1RvZUxrLUhOZEtMeC1EcThaS1JXNGV5czhTUGdFSUpXcW5qdEVnYmZIRHhsclNoTWRmSkpkYUhPMjhuZkpyRG12MTJNRFNGWVJQa0dB?oc=5",
+      "fonte": "Ao Vivo de Brasília",
       "publicado": "Mon, 28 Dec 2026 20:26:33 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Mercado eleva projeção da inflação de 2026 para 5,21% no último Focus do ano - Correio Braziliense",
-      "fonte": "Correio Braziliense",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdkJJNU1TTDBKelpuTDkwT3czYTMydUo4R1A5cjR6eTJoVGNQdzJZeFdtbFVENUp4bk05alZlVUctVmRzdzhCYXdzbDFqQ29xdFdtcENOMnF1eVlFOWJwZkpVRURPbjRRRFJuNWJvOGNpUlZKcnViaTVIWDlOY3VPajBlRXZZck9LdndCMUlYbnlVNHhKTDFCcy1kQlRhMWlhRUdEZF9TaHZCdEtNekRTZm1nZUh1SDdKR2E3WUhubFFxcUttVmFjcUlaRjhTWlB4MFpja0l0OFg4d9IB3wFBVV95cUxQSVhndkFVTF93T1N3NmhjdFkwUnNRRHowNk1qWUplOVhpUEo1VDV0WnRZaXNOWXlrMEcyQ0tuMHJYTEF5dWJDdG8zbGZsdjlvbTRGNm5uT2hEUnJWVmZ0YkNGSWxhLVd4b2JReTFacHdVWFE4SVo0aG05NW5zVUJXWUtTVVhoTzNzU2VvTzdFZFpGRWtJcnlPTmpNdldmWmlDSUpLM2hOdG42djZOR25mX2ZEUmFfd3FjUEloQ3p1a2VGREY5LW14eGZndXNTbHZwaU1uVlNDbWZlYmVpdGRF?oc=5",
-      "publicado": "Mon, 28 Dec 2026 12:37:00 GMT"
-    },
-    {
       "area": "Mundo",
-      "titulo": "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street - Portal do Agronegócio",
-      "fonte": "Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcDQwZGFrQ3JueHlKRDRGa0F1ZzBuNFBWVWtIRWhxNFpwUUozelpTbUJEU29fQzFQVmNEVERXRGs5bTFUWmJkeUsxYnNMVnNwN2NRaXV6YTBXWjhzRDdvb3o0S0dHZmNtb1E0ajRoX01VMnNtNEExZ3c1bldjSnhFY2hFMUJSQVVoVFlTLTJpR19DUEVvWUxaVVlPQmdDTGVwRTBTQW5Pa2JjSmhjWDhQZlRCd2JITEN4VzJCMHN1LUxRckVYMVdiUzJuMk1kRDVNRXhhaE9KS0tzU3JENUdVS3FYaFU5ZS1RUEd5VmxHTGdoN0owTW8zLV9jVDBCSEp3ejVV?oc=5",
-      "publicado": "Mon, 28 Dec 2026 16:36:49 GMT"
+      "titulo": "Dólar tem leve alta em meio à crise entre EUA e Cuba - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzJGUVVneUI5a0kwSnViLWJ5VTZNSTN6OEg1Y3o2TWlMV2o1b1JieVE0ZGJhR0lZY25QVDMwbG1oczdVcnpXY2dqUlU2SnNUZzVkS29rSjFKZXdEQmxpYXREYWNOdHJCUUhZazJBSUFhc2tBb09SRWtXUDFnWXktOVFLVE5EMFR0TC1QazYycWV1QWNYdFBKLXR0NkptVzIzTTJmWTk0cVh0czBRWTgxSEtpcUcxQkM0SkVSYVZR?oc=5",
+      "fonte": "UOL Economia",
+      "publicado": "Tue, 29 Dec 2026 12:38:56 GMT"
     },
     {
       "area": "Mundo",
       "titulo": "Trump chama Federal Reserve de “inimigo mais perigoso” dos EUA e volta a exigir cortes de juros - ADVFN",
-      "fonte": "ADVFN",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEF5WGctSEpqWUJfWngzNHljSTV2Sk96bV9HMEtRbUtOOHUyRXREN3AxRllzOS1ZTTBGSWZHQkJsMFk2Snh2VDk1VjZ0Nl85LXMzV2tld0Q3OW5fYjBzSGpDN2YzWi1jbm5JS2ZWZTdSZnhtNGdkSHdCZ19TWlFkazZfbnlOczFvVmF3?oc=5",
+      "fonte": "ADVFN",
       "publicado": "Mon, 28 Dec 2026 16:33:37 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Trump chama o Fed de 'inimigo mais perigoso' dos EUA e cobra corte de juros - BPMoney",
-      "fonte": "BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSmphZTNUbkZ4dllRNG1zdjZrblZoYnRQa3FHMXc3RUlBV3Q3M1R3M3JlV3c2OEFCNDBKQnJhcHVxZldvZHppNUVQQzRncWg3NXMzLU9xTHExcXBYbE9Kem4zMVUyQU5ocmpDbWJOVnB2bDBERUN6ZE1UZ0xfUG9Mb1A1Q0tIcTBIVFJoREU5V3RTa1MydVRCSjVLeWN3NzZxa1hTZUVqWHowaUxyNGlxeXU4YWkzdl9BZjJuZVZKdlQyMzBjUmc?oc=5",
-      "publicado": "Mon, 28 Dec 2026 16:56:31 GMT"
+      "titulo": "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcDQwZGFrQ3JueHlKRDRGa0F1ZzBuNFBWVWtIRWhxNFpwUUozelpTbUJEU29fQzFQVmNEVERXRGs5bTFUWmJkeUsxYnNMVnNwN2NRaXV6YTBXWjhzRDdvb3o0S0dHZmNtb1E0ajRoX01VMnNtNEExZ3c1bldjSnhFY2hFMUJSQVVoVFlTLTJpR19DUEVvWUxaVVlPQmdDTGVwRTBTQW5Pa2JjSmhjWDhQZlRCd2JITEN4VzJCMHN1LUxRckVYMVdiUzJuMk1kRDVNRXhhaE9KS0tzU3JENUdVS3FYaFU5ZS1RUEd5VmxHTGdoN0owTW8zLV9jVDBCSEp3ejVV?oc=5",
+      "fonte": "Portal do Agronegócio",
+      "publicado": "Mon, 28 Dec 2026 14:00:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Dólar sobe em linha com exterior após ataque dos EUA a Cuba e com Fed no radar - Tribuna do Sertão",
-      "fonte": "Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb0sxRER1MF9Qc1dYM2dLVEdzZ2hackRWQjBHeHgwS1UzeVBsQXhKWXdTZ19aMEtuSjJ5LXB0UV9wVmh2T18wRFBqV0dERENwWlhDWDVBWXpSOVBZTG0zNGRnU2xWSXU3YnhVX1ltbmIxV29ZRnp5RGhDclhTSGViM3F6TWtManpRdWFQb0xjVVFVZ2VQTFB0VXplWDNBT0gtM3QzYU15VWJ3STVNUURld3B5a0NfQTFKVjlZRU1NRUpOeExzekVPWWxDSno0YzNrcm1jMQ?oc=5",
-      "publicado": "Mon, 28 Dec 2026 12:57:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026 - Money Times",
-      "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ09SNkdIU2gycy1SbnhpZGVNbGFIRk1NSzd3T3dNTHJEcHdXOEFvY3p5eTh1UFIxVGdIMUh0VzExSG9DTXltMnNidjl4cFhmUHlpT3RCY2s0dVZDZGsyUHpmUlJKYllrUzJ0R3NDNFJoZ1h0MEkwbTMzRnp6a1AtYlZULVEyRUtTemRHeGM1RGRha09KcnJtVXR3TG1VNGdVYmYzRzRHdWRDc3MtekJ4aE8wcUZhYnE0S0JYSQ?oc=5",
-      "publicado": "Mon, 28 Dec 2026 10:00:00 GMT"
+      "titulo": "Dólar sobe para R$ 5,67 após ataque dos EUA a Cuba e Ibovespa fica estável - GPS Brasília",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOV81dGJnWDdxSWdDeDM0UTJhbUpKeTdTVUU5NzlEd29vNndCX19SR0JWd0xvdm9Dd2ZkdjdIN1lnVGRwNlRQbVFzUFRRS1pyWE5iRGNIMkZ3NlhkZVZIOXBqb0ZONDY1TlIzRm84cnlhaTdvNEtES0JIMzcwTllHZA?oc=5",
+      "fonte": "GPS Brasília",
+      "publicado": "Mon, 28 Dec 2026 22:37:15 GMT"
     }
   ]
 }

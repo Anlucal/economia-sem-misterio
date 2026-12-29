@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-12-28T18:07-03:00",
+  "atualizado_em": "2026-12-29T10:44-03:00",
   "tipo": "manchetes",
   "noticias": [
+    {
+      "area": "Brasil",
+      "titulo": "Desocupação recua a 5,0% no trimestre até novembro, segundo o IBGE",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm",
+      "fonte": "Reuters / UOL",
+      "publicado": "Tue, 29 Dec 2026 12:04:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "IGP-M sobe 0,43% em dezembro e encerra 2026 em 6,73%",
+      "url": "https://portalibre.fgv.br/noticias/igp-m-sobe-043-em-dezembro",
+      "fonte": "FGV IBRE",
+      "publicado": "29/12/2026"
+    },
     {
       "area": "Brasil",
       "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Agência Brasil",
@@ -18,10 +32,10 @@
     },
     {
       "area": "Brasil",
-      "titulo": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakJBMk5ZejBRYW81dmFzb0htTFltNEZCcXpLZXRXLVlnc0lFSE9iUkFOLS1YdGdBOEVfZHFJQW1IelNseGdvenhxelJsaFRPbXhmaVIxWW8xbE5NU3l3NU5qZTRRUm43SnFDMWg5Wkk5Vm5EVk5pRzJ3TnVnbmRsZ3JIZzhlbTNid0N4TUZNWVNfLV9UWUZwMTN5SdIBoAFBVV95cUxPWXpEX0N0bDFZMVRNWXprTFp4MTZmaFRrV2pNOUFfRVo4cjZsZTVNWXJVcDZuYTBiaXFwdmFjWWdHZktaOVNucTVUQUFicmo4dzlQOGpyRkJVaTZzcVdWMGgxUUt4Uk1uOE9ReEVyMHVTNUxKSDZYbnBlOC1nbUtnVnJ6YTJQZTJSOFFTTlJkeDVCNWhKeDdsbDZpREhKdU92?oc=5",
-      "fonte": "Estadão",
-      "publicado": "Mon, 28 Dec 2026 13:14:00 GMT"
+      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
+      "fonte": "Nord Investimentos",
+      "publicado": "Tue, 29 Dec 2026 01:43:08 GMT"
     },
     {
       "area": "Brasil",
@@ -31,18 +45,11 @@
       "publicado": "Mon, 28 Dec 2026 20:26:33 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Mercado eleva projeção da inflação de 2026 para 5,21% no último Focus do ano - Correio Braziliense",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdkJJNU1TTDBKelpuTDkwT3czYTMydUo4R1A5cjR6eTJoVGNQdzJZeFdtbFVENUp4bk05alZlVUctVmRzdzhCYXdzbDFqQ29xdFdtcENOMnF1eVlFOWJwZkpVRURPbjRRRFJuNWJvOGNpUlZKcnViaTVIWDlOY3VPajBlRXZZck9LdndCMUlYbnlVNHhKTDFCcy1kQlRhMWlhRUdEZF9TaHZCdEtNekRTZm1nZUh1SDdKR2E3WUhubFFxcUttVmFjcUlaRjhTWlB4MFpja0l0OFg4d9IB3wFBVV95cUxQSVhndkFVTF93T1N3NmhjdFkwUnNRRHowNk1qWUplOVhpUEo1VDV0WnRZaXNOWXlrMEcyQ0tuMHJYTEF5dWJDdG8zbGZsdjlvbTRGNm5uT2hEUnJWVmZ0YkNGSWxhLVd4b2JReTFacHdVWFE4SVo0aG05NW5zVUJXWUtTVVhoTzNzU2VvTzdFZFpGRWtJcnlPTmpNdldmWmlDSUpLM2hOdG42djZOR25mX2ZEUmFfd3FjUEloQ3p1a2VGREY5LW14eGZndXNTbHZwaU1uVlNDbWZlYmVpdGRF?oc=5",
-      "fonte": "Correio Braziliense",
-      "publicado": "Mon, 28 Dec 2026 12:37:00 GMT"
-    },
-    {
       "area": "Mundo",
-      "titulo": "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street - Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcDQwZGFrQ3JueHlKRDRGa0F1ZzBuNFBWVWtIRWhxNFpwUUozelpTbUJEU29fQzFQVmNEVERXRGs5bTFUWmJkeUsxYnNMVnNwN2NRaXV6YTBXWjhzRDdvb3o0S0dHZmNtb1E0ajRoX01VMnNtNEExZ3c1bldjSnhFY2hFMUJSQVVoVFlTLTJpR19DUEVvWUxaVVlPQmdDTGVwRTBTQW5Pa2JjSmhjWDhQZlRCd2JITEN4VzJCMHN1LUxRckVYMVdiUzJuMk1kRDVNRXhhaE9KS0tzU3JENUdVS3FYaFU5ZS1RUEd5VmxHTGdoN0owTW8zLV9jVDBCSEp3ejVV?oc=5",
-      "fonte": "Portal do Agronegócio",
-      "publicado": "Mon, 28 Dec 2026 16:36:49 GMT"
+      "titulo": "Dólar tem leve alta em meio à crise entre EUA e Cuba - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzJGUVVneUI5a0kwSnViLWJ5VTZNSTN6OEg1Y3o2TWlMV2o1b1JieVE0ZGJhR0lZY25QVDMwbG1oczdVcnpXY2dqUlU2SnNUZzVkS29rSjFKZXdEQmxpYXREYWNOdHJCUUhZazJBSUFhc2tBb09SRWtXUDFnWXktOVFLVE5EMFR0TC1QazYycWV1QWNYdFBKLXR0NkptVzIzTTJmWTk0cVh0czBRWTgxSEtpcUcxQkM0SkVSYVZR?oc=5",
+      "fonte": "UOL Economia",
+      "publicado": "Tue, 29 Dec 2026 12:38:56 GMT"
     },
     {
       "area": "Mundo",
@@ -53,24 +60,17 @@
     },
     {
       "area": "Mundo",
-      "titulo": "Trump chama o Fed de 'inimigo mais perigoso' dos EUA e cobra corte de juros - BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSmphZTNUbkZ4dllRNG1zdjZrblZoYnRQa3FHMXc3RUlBV3Q3M1R3M3JlV3c2OEFCNDBKQnJhcHVxZldvZHppNUVQQzRncWg3NXMzLU9xTHExcXBYbE9Kem4zMVUyQU5ocmpDbWJOVnB2bDBERUN6ZE1UZ0xfUG9Mb1A1Q0tIcTBIVFJoREU5V3RTa1MydVRCSjVLeWN3NzZxa1hTZUVqWHowaUxyNGlxeXU4YWkzdl9BZjJuZVZKdlQyMzBjUmc?oc=5",
-      "fonte": "BPMoney",
-      "publicado": "Mon, 28 Dec 2026 16:56:31 GMT"
+      "titulo": "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcDQwZGFrQ3JueHlKRDRGa0F1ZzBuNFBWVWtIRWhxNFpwUUozelpTbUJEU29fQzFQVmNEVERXRGs5bTFUWmJkeUsxYnNMVnNwN2NRaXV6YTBXWjhzRDdvb3o0S0dHZmNtb1E0ajRoX01VMnNtNEExZ3c1bldjSnhFY2hFMUJSQVVoVFlTLTJpR19DUEVvWUxaVVlPQmdDTGVwRTBTQW5Pa2JjSmhjWDhQZlRCd2JITEN4VzJCMHN1LUxRckVYMVdiUzJuMk1kRDVNRXhhaE9KS0tzU3JENUdVS3FYaFU5ZS1RUEd5VmxHTGdoN0owTW8zLV9jVDBCSEp3ejVV?oc=5",
+      "fonte": "Portal do Agronegócio",
+      "publicado": "Mon, 28 Dec 2026 14:00:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Dólar sobe em linha com exterior após ataque dos EUA a Cuba e com Fed no radar - Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb0sxRER1MF9Qc1dYM2dLVEdzZ2hackRWQjBHeHgwS1UzeVBsQXhKWXdTZ19aMEtuSjJ5LXB0UV9wVmh2T18wRFBqV0dERENwWlhDWDVBWXpSOVBZTG0zNGRnU2xWSXU3YnhVX1ltbmIxV29ZRnp5RGhDclhTSGViM3F6TWtManpRdWFQb0xjVVFVZ2VQTFB0VXplWDNBT0gtM3QzYU15VWJ3STVNUURld3B5a0NfQTFKVjlZRU1NRUpOeExzekVPWWxDSno0YzNrcm1jMQ?oc=5",
-      "fonte": "Tribuna do Sertão",
-      "publicado": "Mon, 28 Dec 2026 12:57:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026 - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ09SNkdIU2gycy1SbnhpZGVNbGFIRk1NSzd3T3dNTHJEcHdXOEFvY3p5eTh1UFIxVGdIMUh0VzExSG9DTXltMnNidjl4cFhmUHlpT3RCY2s0dVZDZGsyUHpmUlJKYllrUzJ0R3NDNFJoZ1h0MEkwbTMzRnp6a1AtYlZULVEyRUtTemRHeGM1RGRha09KcnJtVXR3TG1VNGdVYmYzRzRHdWRDc3MtekJ4aE8wcUZhYnE0S0JYSQ?oc=5",
-      "fonte": "Money Times",
-      "publicado": "Mon, 28 Dec 2026 10:00:00 GMT"
+      "titulo": "Dólar sobe para R$ 5,67 após ataque dos EUA a Cuba e Ibovespa fica estável - GPS Brasília",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOV81dGJnWDdxSWdDeDM0UTJhbUpKeTdTVUU5NzlEd29vNndCX19SR0JWd0xvdm9Dd2ZkdjdIN1lnVGRwNlRQbVFzUFRRS1pyWE5iRGNIMkZ3NlhkZVZIOXBqb0ZONDY1TlIzRm84cnlhaTdvNEtES0JIMzcwTllHZA?oc=5",
+      "fonte": "GPS Brasília",
+      "publicado": "Mon, 28 Dec 2026 22:37:15 GMT"
     }
   ]
 }
