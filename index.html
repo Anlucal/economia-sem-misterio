@@ -95,21 +95,34 @@ const cards=[['ibovespa','Ibovespa'],['dolar','Dólar PTAX venda'],['bitcoin','B
 const grid=document.getElementById('mercados-grid'),status=document.getElementById('mercados-status');
 const get=window.esmGetData;
 const num=(v,d=2)=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+function dateKey(v){
+if(typeof v!=='string')return '';
+const match=v.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+return match?match[3]+'-'+match[2]+'-'+match[1]:(/^\d{4}-\d{2}-\d{2}/.test(v)?v.slice(0,10):'');
+}
+function equityQuote(key,v){
+const equity=key==='ibovespa'||key==='sp500';
+if(!equity||!v)return {provisional:false,history:v?.historico};
+const day=dateKey(v.referencia), collected=dateKey(v.coletado_em);
+const provisional=v.tipo_cotacao==='provisoria'||(!v.tipo_cotacao&&(!collected||day===collected));
+return {provisional,history:Array.isArray(v.historico)?v.historico.filter(x=>!provisional||!day||dateKey(x.data)!==day):[]};
+}
 function draw(data){
 grid.replaceChildren();let count=0;
 for(const [key,label] of cards){
-const v=data[key],tile=document.createElement('div');tile.className='tile';
+const v=data[key],quote=equityQuote(key,v),tile=document.createElement('div');tile.className='tile';
 const title=document.createElement('strong');title.textContent=label;tile.append(title);
 const value=document.createElement('p');const valid=v&&v.valor!==null&&v.valor!==undefined&&Number.isFinite(Number(v.valor));
 if(valid){count++;const unit=v.unidade||'';value.textContent=(unit==='R$'?'R$ ':unit==='US$'?'US$ ':'')+num(v.valor,v.decimais??2)+(unit.startsWith('%')?' '+unit:unit==='pontos'?' pts':'');}
 else value.textContent='—';tile.append(value);
-const ref=document.createElement('small');ref.textContent=valid?'Referência: '+(v.referencia||'não informada')+(v.variacao!==null&&v.variacao!==undefined&&Number.isFinite(Number(v.variacao))?' | Variação: '+(Number(v.variacao)>0?'+':'')+num(v.variacao)+'%':'')+(v.status==='desatualizado'?' • Fonte indisponível; último valor confirmado':''):'Cotação indisponível';tile.append(ref);
-if(valid&&Array.isArray(v.historico)){const values=v.historico.map(x=>Number(x.valor)).filter(Number.isFinite);if(values.length>1){const low=Math.min(...values),range=Math.max(...values)-low||1;const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 240 48');svg.setAttribute('role','img');svg.setAttribute('aria-label','Histórico de '+label);svg.style.cssText='width:100%;height:48px;margin-top:10px';const line=document.createElementNS('http://www.w3.org/2000/svg','polyline');line.setAttribute('fill','none');line.setAttribute('stroke','#47b9ed');line.setAttribute('stroke-width','2.5');line.setAttribute('points',values.map((n,i)=>(i*240/(values.length-1)).toFixed(1)+','+(44-(n-low)/range*40).toFixed(1)).join(' '));svg.append(line);tile.append(svg)}}
+const ref=document.createElement('small');ref.textContent=valid?'Referência: '+(v.referencia||'não informada')+(v.variacao!==null&&v.variacao!==undefined&&Number.isFinite(Number(v.variacao))?' | Variação: '+(Number(v.variacao)>0?'+':'')+num(v.variacao)+'%':'')+(quote.provisional?' • Leitura provisória; fechamento não confirmado':'')+(v.status==='desatualizado'?' • Fonte indisponível; último valor disponível':''):'Cotação indisponível';tile.append(ref);
+if(valid&&Array.isArray(quote.history)){const values=quote.history.map(x=>Number(x.valor)).filter(Number.isFinite);if(values.length>1){const low=Math.min(...values),range=Math.max(...values)-low||1;const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 240 48');svg.setAttribute('role','img');svg.setAttribute('aria-label','Histórico de '+label);svg.style.cssText='width:100%;height:48px;margin-top:10px';const line=document.createElementNS('http://www.w3.org/2000/svg','polyline');line.setAttribute('fill','none');line.setAttribute('stroke','#47b9ed');line.setAttribute('stroke-width','2.5');line.setAttribute('points',values.map((n,i)=>(i*240/(values.length-1)).toFixed(1)+','+(44-(n-low)/range*40).toFixed(1)).join(' '));svg.append(line);tile.append(svg)}}
 grid.append(tile)}
 status.textContent=count+' de 8 indicadores com dados disponíveis. Confira a data de referência de cada cotação: valores anteriores não são cotações em tempo real.';
 }
 Promise.allSettled([get('mercados-auto.json'),get('indicadores-auto.json')]).then(([m,o])=>{
 const data=m.status==='fulfilled'?{...(m.value.mercados||{})}:{};
+if(m.status==='fulfilled'){for(const key of ['ibovespa','sp500']){if(data[key]&&!data[key].coletado_em)data[key]={...data[key],coletado_em:m.value.consultado_em}}}
 delete data.dolar; // Nunca use outra fonte ou série sob o rótulo PTAX de venda.
 if(o.status==='fulfilled'){for(const key of ['selic','dolar']){const v=o.value.indicadores?.[key];if(v&&(key!=='dolar'||v.serie_sgs===1))data[key]={...v,unidade:key==='selic'?'% a.a.':'R$',decimais:key==='dolar'?4:v.decimais,variacao:null}}}
 draw(data);

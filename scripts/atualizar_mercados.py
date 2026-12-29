@@ -19,6 +19,26 @@ def read(url, accept="application/json"):
     req = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; EconomiaSemMisterio/1.0)", "Accept": accept})
     with urlopen(req, timeout=22) as r:
         return r.read().decode("utf-8")
+def market_date(value):
+    """Return a comparable calendar date for either data source format."""
+    for pattern in ("%d/%m/%Y", "%Y-%m-%d"):
+        try:
+            return dt.datetime.strptime(value, pattern).date()
+        except (TypeError, ValueError):
+            pass
+    return None
+
+def equity_history(key, points, collected_day):
+    # The latest daily candle may still be intraday. Only previous calendar
+    # days from a successful daily-source fetch enter the daily chart.
+    # This intentionally does not promise the same-day close even after hours.
+    if key not in ("ibovespa", "sp500"):
+        return points, None
+    day = market_date(points[-1]["data"])
+    if day is None or day >= collected_day:
+        return [p for p in points if (market_date(p["data"]) or collected_day) < collected_day], "provisoria"
+    return points, "historica"
+
 def save(key, points, unit, source, decimals=2):
     points = [p for p in points if p.get("valor") is not None]
     if not points:
@@ -26,9 +46,12 @@ def save(key, points, unit, source, decimals=2):
     last = points[-1]
     prev = points[-2]["valor"] if len(points)>1 else None
     change = round((last["valor"]/prev-1)*100, 2) if prev not in (None, 0) else None
+    history, quote_type = equity_history(key, points, now.date())
     state["mercados"][key] = {"valor": last["valor"], "unidade": unit,
         "referencia": last["data"], "variacao": change, "decimais": decimals,
-        "historico": points[-30:], "fonte_interna": source}
+        "historico": history[-30:], "fonte_interna": source, "coletado_em": now.isoformat(timespec="minutes")}
+    if quote_type:
+        state["mercados"][key]["tipo_cotacao"] = quote_type
     print("OK", key, last["data"], last["valor"])
 
 def yahoo(symbol):
@@ -59,6 +82,15 @@ for key,symbol,unit in [
         save(key,points,unit,"Yahoo Finance / Stooq")
     except Exception as exc:
         print("Falha",key,str(exc),"- dado anterior preservado")
+        if key in state["mercados"]:
+            old = state["mercados"][key]
+            old["status"] = "desatualizado"
+            if key in ("ibovespa", "sp500") and not old.get("tipo_cotacao"):
+                # Legacy cached rows have no verified close provenance.
+                old_day = market_date(old.get("referencia"))
+                if old_day is not None:
+                    old["historico"] = [x for x in old.get("historico", []) if market_date(x.get("data")) != old_day]
+                old["tipo_cotacao"] = "provisoria"
 
 try:
     data=json.loads(read("https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=30&interval=daily"))
