@@ -1,10 +1,10 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 167561.67188,
+      "valor": 168219.76562,
       "unidade": "pontos",
       "referencia": "29/12/2026",
-      "variacao": 0.34,
+      "variacao": 0.73,
       "decimais": 2,
       "historico": [
         {
@@ -125,22 +125,18 @@
         },
         {
           "data": "29/12/2026",
-          "valor": 167561.67188
+          "valor": 168219.76562
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "sp500": {
-      "valor": 7418.97021,
+      "valor": 7388.83008,
       "unidade": "pontos",
-      "referencia": "28/12/2026",
-      "variacao": -0.16,
+      "referencia": "29/12/2026",
+      "variacao": -0.41,
       "decimais": 2,
       "historico": [
-        {
-          "data": "13/11/2026",
-          "valor": 7561.66992
-        },
         {
           "data": "16/11/2026",
           "valor": 7416.58984
@@ -256,15 +252,19 @@
         {
           "data": "28/12/2026",
           "valor": 7418.97021
+        },
+        {
+          "data": "29/12/2026",
+          "valor": 7388.83008
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "ouro": {
-      "valor": 3611.19995,
+      "valor": 3563.3999,
       "unidade": "US$",
       "referencia": "29/12/2026",
-      "variacao": 0.22,
+      "variacao": -1.1,
       "decimais": 2,
       "historico": [
         {
@@ -385,16 +385,16 @@
         },
         {
           "data": "29/12/2026",
-          "valor": 3611.19995
+          "valor": 3563.3999
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "brent": {
-      "valor": 87.81,
+      "valor": 87.47,
       "unidade": "US$",
       "referencia": "29/12/2026",
-      "variacao": -2.6,
+      "variacao": -2.97,
       "decimais": 2,
       "historico": [
         {
@@ -515,16 +515,16 @@
         },
         {
           "data": "29/12/2026",
-          "valor": 87.81
+          "valor": 87.47
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq"
     },
     "bitcoin": {
-      "valor": 48152.99,
+      "valor": 47920.63,
       "unidade": "US$",
       "referencia": "29/12/2026",
-      "variacao": -2.2,
+      "variacao": -2.67,
       "decimais": 2,
       "historico": [
         {
@@ -645,7 +645,7 @@
         },
         {
           "data": "29/12/2026",
-          "valor": 48152.99
+          "valor": 47920.63
         }
       ],
       "fonte_interna": "CoinGecko"
@@ -781,5 +781,5 @@
       "fonte_interna": "FRED / US Treasury"
     }
   },
-  "consultado_em": "2026-12-29T10:43-03:00"
+  "consultado_em": "2026-12-29T15:17-03:00"
 }

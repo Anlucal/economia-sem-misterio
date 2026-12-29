@@ -325,16 +325,12 @@
     },
     "dolar": {
       "nome": "Dólar PTAX venda (fechamento)",
-      "valor": 5.6691,
+      "valor": 5.6797,
       "unidade": "R$/US$",
-      "referencia": "28/12/2026",
+      "referencia": "29/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/1-taxa-de-cambio---livre---dolar-americano-venda---diario",
       "historico": [
-        {
-          "data": "13/11/2026",
-          "valor": 5.6518
-        },
         {
           "data": "16/11/2026",
           "valor": 5.7324
@@ -450,11 +446,15 @@
         {
           "data": "28/12/2026",
           "valor": 5.6691
+        },
+        {
+          "data": "29/12/2026",
+          "valor": 5.6797
         }
       ],
       "serie_sgs": 1,
       "status": "consultado"
     }
   },
-  "consultado_em": "2026-12-29T10:43-03:00"
+  "consultado_em": "2026-12-29T15:17-03:00"
 }

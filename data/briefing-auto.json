@@ -1,34 +1,20 @@
 {
-  "atualizado_em": "2026-12-29T10:44-03:00",
+  "atualizado_em": "2026-12-29T15:17-03:00",
   "tipo": "manchetes",
   "noticias": [
-    {
-      "area": "Brasil",
-      "titulo": "Desocupação recua a 5,0% no trimestre até novembro, segundo o IBGE",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm",
-      "fonte": "Reuters / UOL",
-      "publicado": "Tue, 29 Dec 2026 12:04:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "IGP-M sobe 0,43% em dezembro e encerra 2026 em 6,73%",
-      "url": "https://portalibre.fgv.br/noticias/igp-m-sobe-043-em-dezembro",
-      "fonte": "FGV IBRE",
-      "publicado": "29/12/2026"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5",
-      "fonte": "Agência Brasil",
-      "publicado": "Mon, 28 Dec 2026 18:13:00 GMT"
-    },
     {
       "area": "Brasil",
       "titulo": "Focus: mercado eleva inflação e reduz previsão do PIB para 2026 - SBT News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVd3RGFzM2oxcUR0WjdFOXJZRWtuQXdxcl96UjZscHlwY2FEUDhkc1JSRkpUQ0RXTWZ4TEZ3V2U4ZnE0TmpPRDlHdWpXeVpLc1hNWnFQTkt3Z1lGNkdmaWQ0M2FZSVRZSUxsVlFCSTZoMTdQVnZNTnluOEQ0RW9OdmlIM0pzY0JYb01NWFktcVZlbjJyNlJSZW9HY0pFNzR0cFpPd2RhQmt2UQ?oc=5",
       "fonte": "SBT News",
       "publicado": "Mon, 28 Dec 2026 20:12:47 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - BOM DIA SOROCABA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORDczdlh3X2VFOW5Pamp4SXZwWVZYVk1lM01TZUQ0RUhiMzNoMk45RVZjTEtSSXN1M00xRmhyT1Q4akVQc3FYeHhHY3I3SUNVOGRLeExxZFRQaTVnQnNhTFRiaWR6ZnNobWVhOEVjajNwZE9LenBmS3QxSkVVY2ZBVkhRd1R0X1JKWW9CdUdnUEJRUkM4amJJdnYwMUd3QVIyLVVIU2ZRWGQ4TDNhTVZpc1VrZWo?oc=5",
+      "fonte": "BOM DIA SOROCABA",
+      "publicado": "Mon, 28 Dec 2026 19:04:00 GMT"
     },
     {
       "area": "Brasil",
@@ -46,6 +32,20 @@
     },
     {
       "area": "Mundo",
+      "titulo": "Calendário Econômico de 2027: confira as principais datas para o investidor - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ3cjRLSXNZNnpkbzdVcEV0c0E5eU9keThRTFBuU19VUWwxYnZlVmVMMF9POWFMRzE4cHVKdEdFVEJUamR2OFFsUEFwY0czOEItaEF6WEc1V1RvRTZTYWZSb0lJSlU4a3pQLVZHelVQekE5ZXlicE1aSGNnMlppOTd3eEhTRDBPakNsRjhNV0VaUTJER1A4c0puVTRHN2l5ekhId2VsZlB1blN4ZlNHZU5QQdIBuAFBVV95cUxOMk5BXzFPbXdvcW96bFJGYlFTZS1FZG1qOUhrZ2t5d3AwZF9BRU9lVTZvbXNsVFh4aEdPeUp1THBvTTNQTEJ2UkV1aU5zUU41bjNReVdyMTJpRC1icnVlSDVlOGtjS3JQVGRiMVpZZWJMc05TQ041SjBOcTJXck52Nk11djAtdXhBbHdvQnBETXFYTXdicEJKcnFCS3JuNlV0QWJYSlhocG5rU0FoZU9nRXNtZTJqdWE1?oc=5",
+      "fonte": "InfoMoney",
+      "publicado": "Tue, 29 Dec 2026 17:43:06 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Como ler a agenda de indicadores econômicos que move a bolsa e os juros - Safra",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16dnprZHpHM1pYNTNQNWlHcFhsUTNrZGx4emJ6b2JmeEtZSGl2MDhDb0VJbnRqZDRRbTc5VjBNN2l4SDNJSl93UjgzWXp4NERCSEdaNk1wWU9icllqaV9HZE1rVHg5SXAyRzR5Q2J2bXRBTk4xXy14X3dvR0JucTQ?oc=5",
+      "fonte": "Safra",
+      "publicado": "Tue, 29 Dec 2026 17:19:47 GMT"
+    },
+    {
+      "area": "Mundo",
       "titulo": "Dólar tem leve alta em meio à crise entre EUA e Cuba - UOL Economia",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzJGUVVneUI5a0kwSnViLWJ5VTZNSTN6OEg1Y3o2TWlMV2o1b1JieVE0ZGJhR0lZY25QVDMwbG1oczdVcnpXY2dqUlU2SnNUZzVkS29rSjFKZXdEQmxpYXREYWNOdHJCUUhZazJBSUFhc2tBb09SRWtXUDFnWXktOVFLVE5EMFR0TC1QazYycWV1QWNYdFBKLXR0NkptVzIzTTJmWTk0cVh0czBRWTgxSEtpcUcxQkM0SkVSYVZR?oc=5",
       "fonte": "UOL Economia",
@@ -53,24 +53,17 @@
     },
     {
       "area": "Mundo",
-      "titulo": "Trump chama Federal Reserve de “inimigo mais perigoso” dos EUA e volta a exigir cortes de juros - ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEF5WGctSEpqWUJfWngzNHljSTV2Sk96bV9HMEtRbUtOOHUyRXREN3AxRllzOS1ZTTBGSWZHQkJsMFk2Snh2VDk1VjZ0Nl85LXMzV2tld0Q3OW5fYjBzSGpDN2YzWi1jbm5JS2ZWZTdSZnhtNGdkSHdCZ19TWlFkazZfbnlOczFvVmF3?oc=5",
-      "fonte": "ADVFN",
-      "publicado": "Mon, 28 Dec 2026 16:33:37 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street - Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcDQwZGFrQ3JueHlKRDRGa0F1ZzBuNFBWVWtIRWhxNFpwUUozelpTbUJEU29fQzFQVmNEVERXRGs5bTFUWmJkeUsxYnNMVnNwN2NRaXV6YTBXWjhzRDdvb3o0S0dHZmNtb1E0ajRoX01VMnNtNEExZ3c1bldjSnhFY2hFMUJSQVVoVFlTLTJpR19DUEVvWUxaVVlPQmdDTGVwRTBTQW5Pa2JjSmhjWDhQZlRCd2JITEN4VzJCMHN1LUxRckVYMVdiUzJuMk1kRDVNRXhhaE9KS0tzU3JENUdVS3FYaFU5ZS1RUEd5VmxHTGdoN0owTW8zLV9jVDBCSEp3ejVV?oc=5",
+      "titulo": "Bolsas: Ásia sobe com recuperação da tecnologia, Wall Street sinaliza cautela e Ibovespa oscila perto da estabilidade - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbTVhbWJxa3dSc0t3ZnVINWdDOVdvV1EyVUdheEs4SENUcndnMWhCdC02ZEVfYjZsLWtDNU1HWndxQ2tUWG5KQzhnMnVVRi1hQVV4eXhuZzBzb005U3BLdnNJRHhKSjl0V1dicng4dnJ4VzdCQWRxTGxLQWwzd2IxVnVBbG5qRFFyNmFONFVldE45QkVfQUFSdVNVb094amgyTXJKNDF6QVZ6a2hBbHFzZFpvQ0lhcjU1QlhNOHYxZlk3SXg2UG9YTXRJVnFBVEloS2FuTzRHZXpZSUlRSXAwR2kyRUg2OVI3c1ByLUdqeHRzanFDRnVQTTFXa1NoLXZWQlJnWl9ydGM3TU9TS1dmMFlkNGNSS2VqWmln?oc=5",
       "fonte": "Portal do Agronegócio",
-      "publicado": "Mon, 28 Dec 2026 14:00:00 GMT"
+      "publicado": "Tue, 29 Dec 2026 14:00:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Dólar sobe para R$ 5,67 após ataque dos EUA a Cuba e Ibovespa fica estável - GPS Brasília",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOV81dGJnWDdxSWdDeDM0UTJhbUpKeTdTVUU5NzlEd29vNndCX19SR0JWd0xvdm9Dd2ZkdjdIN1lnVGRwNlRQbVFzUFRRS1pyWE5iRGNIMkZ3NlhkZVZIOXBqb0ZONDY1TlIzRm84cnlhaTdvNEtES0JIMzcwTllHZA?oc=5",
-      "fonte": "GPS Brasília",
-      "publicado": "Mon, 28 Dec 2026 22:37:15 GMT"
+      "titulo": "Entenda como o ouro pode recuperar seu brilho em 2027 - Valor Investe",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdU9CQ0djN05nMklheTBNcnh5V0xxd3FGc3JrcU5RM2ZZeWNhSDdsaW5SUVh4bHFaNG5tQURHSjNOR2hjMDBZdlZhcUU2VjNMNEYyVUgyVlZJdGpGQmc2TWx5R1ZncFlUUExuQ1dyQ3ZUQjBrRlI0dU54QXNCenVSQzVkenpTdE85X1FLNDRWYnFFY0NSU3JJWUpqNzJpaVRvdzJUQnFhMzhwYWVrdUZoQlRxeE5xUkZPbkxLd291QmxZY3E2dHhrZXhyMEhxc2RaaEhIbk9pZzh3LWRMVVlz0gHuAUFVX3lxTFBWei1URzRkX3Z4UFh6a3lyX1pFXzh5REd0RWI5QUdvS19RSTNxRXJiZjJKYWhRSi10WHNzYm4zZUhCTDBKVDBzM05IVkVTWldPV1RwbUZrbEtFaHpFb0NIMFpTaV9iQmx5WktlLU9DZnozUmtaWk1IUEVRaV8zWkNMWmtkRWdZZUlQV2xzQW4yZG1KN1huUE5Da2pSa1M1dXEzVU5pWGUzcG1iakk2LWZTRzlrd1ZWeF80NXhjLW51dllOUHJMVGFsVWZhZXpJcTZGclNGTWFMbE5ocVN1eUQ2T1I4UlZsOWtpSmNPQVE?oc=5",
+      "fonte": "Valor Investe",
+      "publicado": "Tue, 29 Dec 2026 11:00:00 GMT"
     }
   ]
 }
