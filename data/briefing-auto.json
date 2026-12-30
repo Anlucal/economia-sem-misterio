@@ -1,48 +1,27 @@
 {
-  "atualizado_em": "2026-12-30T08:27-03:00",
+  "atualizado_em": "2026-12-30T12:36-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "Último pregão de 2026 tem divulgação do Caged e ata do Fed na agenda",
-      "url": "https://www.moneytimes.com.br/caged-e-ata-do-federal-reserve-fecham-semana-antes-do-ano-novo-ibovespa-em-dolar-sobe-hoje-30-rens/",
-      "fonte": "Money Times",
-      "publicado": "30/12/2026"
+      "titulo": "O que esperar da Selic em 2027? Confira as projeções - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXQ0dtSWN6WGdPVTRhdEV1a29ZbFUwYlNpTTZXVy1JUXlJY0pkNE5jOTBnaW9NNHF6WXVleGkzZnNnZDdRRDFGWEt6UGdPemU1V1V2RmVFLVlxb1I1TklhNG4tQ2FLNFpfZlg2RGVjY1Y?oc=5",
+      "fonte": "BPMoney",
+      "publicado": "Wed, 30 Dec 2026 12:00:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Déficit primário do Governo Central cai para R$ 9,1 bilhões em novembro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
-      "fonte": "Agência Brasil",
-      "publicado": "Tue, 29 Dec 2026 19:00:00 GMT"
+      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - MT Econômico",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUJFMnZ0Mm9xX3JCbGpwcU1IS09GQUFWRk1VMGNtRmRpelJVR1k5X194VzNGZ1lVZlZzeDFxQzYwRGNKZFNiSE8yX2F3eVRaT2ZQS3pZWHkwVnl3dkY0c2NhMm1QUzJQUEVlRHd4RTlmTW9OUjVIOGpObXExZlRXZHpVVGM1cFFEWE04czhHNFBfb1lTSk1uQlZaRk1GVlpFWWhZZExfcXNlbXBKVnhmQUxVejY?oc=5",
+      "fonte": "MT Econômico",
+      "publicado": "Tue, 29 Dec 2026 20:26:29 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Selic em 13,75%: o que o Copom revelou sobre a credibilidade? - Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTVzNFMtS2gzMDR3UWczWFlJOUczcklTbS0wU3p2MU1OUk0yYVluTF9oZUdXdVZqeHFYVWhXTTFGbzBlVDZsV0ZOODlLQ0xtc01TdnRTQ3dBMlhJQjRXNHJLU0F3dUt2WG9JS2tLZ0NWSi1BRU1yRlhxS1dPNVBPbzZ5a21sNUM0cUx5QTlMWTlMLVFUazJ0bUF1YW1hc1BFdlpn0gGoAUFVX3lxTE9xOG0tNFJWb1d1YklsbGVFSnlKR2lXeUdRbEtwdEVFTm9CYzdibndVNzA5Um82TUNvRWxPSi1JempfTTQ2blJRc2ZIMlZCdmxrX0ZOYXBUd0lITzdzakRUR2t1N1lmTEhkWHBObVhyOE1wd1Vhc2FwYVVSSUxlMnB0eGNJeXRpRVhmRlAwTm5vVVBFemdGZkJDNFBKR3JZazV0azlCbWE0eQ?oc=5",
-      "fonte": "Nord Investimentos",
-      "publicado": "Tue, 29 Dec 2026 23:42:33 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros - MundoCoop",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVJTVzV3UG5vUWZpWmtySGwxQlQ4ZzJiSG5EU0NwY0tGUEtNS3JRRk5LeGxKZ2lSNl95eDRFdUZNcW9zZndvbXh5ODFPNEdvNXB0UVgxSmZIY3Jwb2pGcTBWUFF1VjVlNUhDam14Z2NHT1g0em5IemUxM1NmSWNaWFh5X01OalBMaHIxWUlPZjBlOWZqSXNaZkwtOExMZmxjLTV6MHBCcm9RZVJSX1A0?oc=5",
-      "fonte": "MundoCoop",
-      "publicado": "Tue, 29 Dec 2026 13:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado eleva previsão de inflação e reduz expectativa de crescimento econômico em 2026 - Rádio Peão Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmRPdUxXdGNtQzYyM1pkdUY2b1dMUUlMcVV1VlBSUUJXYzBfbktnSFhtZUh0dndfQ1pMZEFtZEo3S0plZEo1OVlyREhKNFBXNkVzMDNjU3otVGJUblRYcE9vSkZqMm9RaTRKYWx3VW92X0NJQTdZTkdzSExXb0h1QlhSMm95UnpKMHY4NnAzLVplRW4tUW1QaTlPdzR4SUduQUNCZVBKM3U3MUd6WjhZczVDUXRqOEJneHEw?oc=5",
-      "fonte": "Rádio Peão Brasil",
-      "publicado": "Tue, 29 Dec 2026 13:24:17 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Contadores.cnt.br",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDRIZnBrWVd1OFVLeTk2bF9Gdkw1VlVKYW9YYU53U1lEVFFKV19GaXdYSEQ3b1dTa3EtRzZtM3JWRnBDZmRKTDFGTXZUR2RtWUxHdFd0d3ZUa2V5UDVFWnZLaDVDdDVxNFVpVUF0SzdvNm9NdjhwbDBYTHl2NXpRNFBIUzNzZmxLemx1NGhtdEZjbk1WX0dyMEItMlk1VWZSbVZ3RHN1LU1wWFc1d19MSC1YT3BzNzE4ZEVEUHNnODU1Tl9zelA1SV9QV0JzSnRrYU1B?oc=5",
-      "fonte": "Contadores.cnt.br",
-      "publicado": "Tue, 29 Dec 2026 11:27:55 GMT"
+      "titulo": "Economia em 2027: inflação, juros, Selic e contas públicas no Brasil - Acionista.com.br",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUkhXemNIZTNibFpocU5mQlgxbUlOQmRORlhUNGJjQjgzREd2ZEtuMmxRNndOQ1NKdld0bnlMRW9UaTFzOUJ0VjhXYU01bGZYT2NKdnJ4a0FoaDhpVTUwM0JnNVg2YnFURGtrY1RIUTAxRDB0dHgyNkJabEpNemQ0MEF5ckh6NE1Uam9ud1E0eDJTTl9VUXc?oc=5",
+      "fonte": "Acionista.com.br",
+      "publicado": "Wed, 30 Dec 2026 15:02:17 GMT"
     },
     {
       "area": "Brasil",
@@ -52,11 +31,39 @@
       "publicado": "Tue, 29 Dec 2026 23:45:02 GMT"
     },
     {
+      "area": "Brasil",
+      "titulo": "Focus eleva inflação de 2027 e reduz previsão de juros - BNT - Boca no Trombone",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmdtcjVDSUFvZEEyd0g2dElQdUFMWHNXM1NqVXd6ZnMteExCbFFJRXNCNFlwY0RKZ2VrYTRZcHZHd3dxVkVMMUFVQTlmUVByODNsNkQ5dWszX3cxOWFhTkxsQzR0eVFTX3dUYlFISDFJZ1pPNUwwRDJZa2thckdBcmRSRTY?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado": "Wed, 30 Dec 2026 06:19:00 GMT"
+    },
+    {
       "area": "Mundo",
-      "titulo": "Último pregão do ano tem ata do Fed e Caged - Portal Terra da Luz",
+      "titulo": "Ata do Fed deve expor divisão sobre juros e nova visão de longo prazo da economia dos EUA - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0gzQlhFYXl4dTRHZWswazNrRFEwTUk0bmFmVmo2clBiRUVkVkhPX2F2ekxIR3hRSnpaSjRoQjVYOUhQRTJSdU4tXzVzRnVFN2xYS2V3VW15UEtIOGFsT0tvZ3RkQ1FaUUkwRzRLQXdfc0FleFNzaG1IZ3ZvTmFsVnRBSGhKOHBROGdFR0NicXFSZw?oc=5",
+      "fonte": "BPMoney",
+      "publicado": "Wed, 30 Dec 2026 12:05:45 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ibovespa busca alta no último pregão de 2026, dólar recua e mercados chineses avançam com estímulos - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcXk5ZmNrS0IxWUdzNlNjeXNqR1F5VE9jR2lxWThiYlFEdUdLeHFodW53OUtoN09BM1lrWWpTZnpVR0p5VG1Bc3A3R0FmcHBnTUp4d0hpZHlLeHJ1ck53Wk9Bd1MxMjl4QzdvaTJ0cDc5S2xMck91NHJERG9qeVdoUXZORURvZXM4cVhLakJjVWh0U0dISVlaRTVxVUZfR1VELTdyRmltYi1QeFlHcUZlb2ZJNmFfS2hRc0pKaFRWcjVKbDE5NmlrZTRqeEtYdkRFMTIzdjRkRzl2ZUJUOUJYQkNIOVBCdWg5UVB1REZOd1NTOTBPMktIWkN1a2I5VTJQM3dibg?oc=5",
+      "fonte": "Portal do Agronegócio",
+      "publicado": "Wed, 30 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Mercado: Último pregão do ano tem ata do Fed e Caged B3 fecha 2026 nesta quarta com contas públicas e emprego formal na agenda, e só reabre na segunda, dia 4 de janeiro - Portal Terra da Luz",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkVtSVNNcGJ4OUlwUEwxOGFVSEhodVRrUXRucElRVVRfM0dNT2hWRXJ3ZFM5UkktQm1mRWJMWkFBSkdaV1lmTm1rU2ZYZDRURTd1Yk1FcGRicno2a0hHRktvQUdUcWxMY19QNGNMbUQ5Qi1MRk4xVm1GakFCUlgyVG95SVl3TldGTDJQZUxkTE9PR2pNWXVCeEc3WWxmLTkyTGVGVQ?oc=5",
       "fonte": "Portal Terra da Luz",
       "publicado": "Wed, 30 Dec 2026 10:59:56 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUQ?oc=5",
+      "fonte": "Estadão",
+      "publicado": "Wed, 30 Dec 2026 08:52:50 GMT"
     },
     {
       "area": "Mundo",
@@ -64,13 +71,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16dnprZHpHM1pYNTNQNWlHcFhsUTNrZGx4emJ6b2JmeEtZSGl2MDhDb0VJbnRqZDRRbTc5VjBNN2l4SDNJSl93UjgzWXp4NERCSEdaNk1wWU9icllqaV9HZE1rVHg5SXAyRzR5Q2J2bXRBTk4xXy14X3dvR0JucTQ?oc=5",
       "fonte": "Safra",
       "publicado": "Tue, 29 Dec 2026 17:19:47 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Calendário Econômico de 2027: confira as principais datas para o investidor - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ3cjRLSXNZNnpkbzdVcEV0c0E5eU9keThRTFBuU19VUWwxYnZlVmVMMF9POWFMRzE4cHVKdEdFVEJUamR2OFFsUEFwY0czOEItaEF6WEc1V1RvRTZTYWZSb0lJSlU4a3pQLVZHelVQekE5ZXlicE1aSGNnMlppOTd3eEhTRDBPakNsRjhNV0VaUTJER1A4c0puVTRHN2l5ekhId2VsZlB1blN4ZlNHZU5QQdIBuAFBVV95cUxOMk5BXzFPbXdvcW96bFJGYlFTZS1FZG1qOUhrZ2t5d3AwZF9BRU9lVTZvbXNsVFh4aEdPeUp1THBvTTNQTEJ2UkV1aU5zUU41bjNReVdyMTJpRC1icnVlSDVlOGtjS3JQVGRiMVpZZWJMc05TQ041SjBOcTJXck52Nk11djAtdXhBbHdvQnBETXFYTXdicEJKcnFCS3JuNlV0QWJYSlhocG5rU0FoZU9nRXNtZTJqdWE1?oc=5",
-      "fonte": "InfoMoney",
-      "publicado": "Tue, 29 Dec 2026 17:43:06 GMT"
     }
   ]
 }

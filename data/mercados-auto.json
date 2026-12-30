@@ -1,10 +1,10 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 168335.21875,
+      "valor": 168292.57812,
       "unidade": "pontos",
       "referencia": "30/12/2026",
-      "variacao": 0.07,
+      "variacao": 0.04,
       "decimais": 2,
       "historico": [
         {
@@ -129,14 +129,14 @@
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2026-12-30T12:32-03:00",
+      "coletado_em": "2026-12-30T12:36-03:00",
       "tipo_cotacao": "provisoria"
     },
     "sp500": {
-      "valor": 7377.27002,
+      "valor": 7365.93018,
       "unidade": "pontos",
       "referencia": "30/12/2026",
-      "variacao": -0.22,
+      "variacao": -0.37,
       "decimais": 2,
       "historico": [
         {
@@ -261,14 +261,14 @@
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2026-12-30T12:32-03:00",
+      "coletado_em": "2026-12-30T12:36-03:00",
       "tipo_cotacao": "provisoria"
     },
     "ouro": {
-      "valor": 3561.8999,
+      "valor": 3560.1001,
       "unidade": "US$",
       "referencia": "30/12/2026",
-      "variacao": -0.06,
+      "variacao": -0.12,
       "decimais": 2,
       "historico": [
         {
@@ -393,15 +393,15 @@
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2026-12-30T12:32-03:00",
+      "coletado_em": "2026-12-30T12:36-03:00",
       "instrumento": "GC=F",
       "tipo_cotacao": "provisoria"
     },
     "brent": {
-      "valor": 84.93,
+      "valor": 84.92,
       "unidade": "US$",
       "referencia": "30/12/2026",
-      "variacao": -4.97,
+      "variacao": -4.98,
       "decimais": 2,
       "historico": [
         {
@@ -526,15 +526,15 @@
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2026-12-30T12:32-03:00",
+      "coletado_em": "2026-12-30T12:36-03:00",
       "instrumento": "BZ=F",
       "tipo_cotacao": "provisoria"
     },
     "bitcoin": {
-      "valor": 48886.59,
+      "valor": 48735.81,
       "unidade": "US$",
       "referencia": "30/12/2026",
-      "variacao": -0.21,
+      "variacao": -0.52,
       "decimais": 2,
       "historico": [
         {
@@ -655,11 +655,11 @@
         },
         {
           "data": "30/12/2026",
-          "valor": 48886.59
+          "valor": 48735.81
         }
       ],
       "fonte_interna": "CoinGecko",
-      "coletado_em": "2026-12-30T12:32-03:00"
+      "coletado_em": "2026-12-30T12:36-03:00"
     },
     "treasury10": {
       "valor": 5.04,
@@ -790,8 +790,8 @@
         }
       ],
       "fonte_interna": "FRED / US Treasury",
-      "coletado_em": "2026-12-30T12:32-03:00"
+      "coletado_em": "2026-12-30T12:36-03:00"
     }
   },
-  "consultado_em": "2026-12-30T12:32-03:00"
+  "consultado_em": "2026-12-30T12:36-03:00"
 }
