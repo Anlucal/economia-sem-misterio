@@ -1,10 +1,10 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 168311.20312,
+      "valor": 168224.9375,
       "unidade": "pontos",
       "referencia": "29/12/2026",
-      "variacao": 0.79,
+      "variacao": 0.74,
       "decimais": 2,
       "historico": [
         {
@@ -129,14 +129,14 @@
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq",
-      "coletado_em": "2026-12-29T17:32-03:00",
+      "coletado_em": "2026-12-29T21:45-03:00",
       "tipo_cotacao": "provisoria"
     },
     "sp500": {
-      "valor": 7397.10986,
+      "valor": 7393.3999,
       "unidade": "pontos",
       "referencia": "29/12/2026",
-      "variacao": -0.29,
+      "variacao": -0.34,
       "decimais": 2,
       "historico": [
         {
@@ -261,14 +261,14 @@
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq",
-      "coletado_em": "2026-12-29T17:32-03:00",
+      "coletado_em": "2026-12-29T21:45-03:00",
       "tipo_cotacao": "provisoria"
     },
     "ouro": {
-      "valor": 3556.69995,
+      "valor": 3556.3999,
       "unidade": "US$",
-      "referencia": "29/12/2026",
-      "variacao": -1.29,
+      "referencia": "30/12/2026",
+      "variacao": -1.3,
       "decimais": 2,
       "historico": [
         {
@@ -388,18 +388,18 @@
           "valor": 3603.1001
         },
         {
-          "data": "29/12/2026",
-          "valor": 3556.69995
+          "data": "30/12/2026",
+          "valor": 3556.3999
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq",
-      "coletado_em": "2026-12-29T17:32-03:00"
+      "coletado_em": "2026-12-29T21:45-03:00"
     },
     "brent": {
-      "valor": 87.02,
+      "valor": 86.93,
       "unidade": "US$",
-      "referencia": "29/12/2026",
-      "variacao": -3.47,
+      "referencia": "30/12/2026",
+      "variacao": -3.57,
       "decimais": 2,
       "historico": [
         {
@@ -519,24 +519,20 @@
           "valor": 90.15
         },
         {
-          "data": "29/12/2026",
-          "valor": 87.02
+          "data": "30/12/2026",
+          "valor": 86.93
         }
       ],
       "fonte_interna": "Yahoo Finance / Stooq",
-      "coletado_em": "2026-12-29T17:32-03:00"
+      "coletado_em": "2026-12-29T21:45-03:00"
     },
     "bitcoin": {
-      "valor": 47888.73,
+      "valor": 48150.66,
       "unidade": "US$",
-      "referencia": "29/12/2026",
-      "variacao": -2.74,
+      "referencia": "30/12/2026",
+      "variacao": -1.71,
       "decimais": 2,
       "historico": [
-        {
-          "data": "30/11/2026",
-          "valor": 59962.54
-        },
         {
           "data": "01/12/2026",
           "valor": 59551.73
@@ -651,23 +647,23 @@
         },
         {
           "data": "29/12/2026",
-          "valor": 47888.73
+          "valor": 48988.81
+        },
+        {
+          "data": "30/12/2026",
+          "valor": 48150.66
         }
       ],
       "fonte_interna": "CoinGecko",
-      "coletado_em": "2026-12-29T17:32-03:00"
+      "coletado_em": "2026-12-29T21:45-03:00"
     },
     "treasury10": {
       "valor": 5.04,
       "unidade": "% a.a.",
-      "referencia": "2026-12-24",
-      "variacao": 0.2,
+      "referencia": "2026-12-28",
+      "variacao": 0.0,
       "decimais": 3,
       "historico": [
-        {
-          "data": "2026-11-12",
-          "valor": 5.1
-        },
         {
           "data": "2026-11-13",
           "valor": 5.15
@@ -783,11 +779,15 @@
         {
           "data": "2026-12-24",
           "valor": 5.04
+        },
+        {
+          "data": "2026-12-28",
+          "valor": 5.04
         }
       ],
       "fonte_interna": "FRED / US Treasury",
-      "coletado_em": "2026-12-29T17:32-03:00"
+      "coletado_em": "2026-12-29T21:45-03:00"
     }
   },
-  "consultado_em": "2026-12-29T17:32-03:00"
+  "consultado_em": "2026-12-29T21:45-03:00"
 }
