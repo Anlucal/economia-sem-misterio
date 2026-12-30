@@ -1,87 +1,87 @@
 {
-  "titulo": "Mercado revisa inflação e crescimento no Brasil para 2026 e 2027; cenário global mostra incertezas",
-  "resumo_executivo": "Com base em manchetes recentes, o mercado brasileiro elevou previsões de inflação para 2026 e 2027, enquanto reduziu expectativas de crescimento econômico e de juros no período. No plano global, indicadores econômicos e conflitos geopolíticos aumentam a incerteza para 2027. O resumo reflete análises a partir das manchetes disponíveis, sem acesso ao conteúdo completo ou confirmação independente.",
-  "mundo": "Em 2027, a agenda econômica global apresenta datas-chave para investidores, com indicadores que influenciam mercados. O dólar tem leve alta diante de tensões políticas, especialmente entre EUA e Cuba, e os conflitos mundiais agravam o grau de incerteza. O ouro é apontado como possível ativo com recuperação de valor no próximo ano, diante do cenário internacional incerto.",
-  "brasil": "Para 2026, o Brasil deve registrar alta na inflação estimada e redução nas previsões de crescimento do PIB. O IBGE projeta crescimento ao redor de 1,67%, com inflação próxima a 5,21%. O mercado também revisou para baixo a expectativa das taxas de juros em 2027. Essas mudanças indicam ajustes na percepção dos agentes econômicos sobre o desempenho do país para os próximos anos.",
-  "impacto_pessoal": "A elevação da inflação e o ajuste nas taxas de juros podem afetar o custo de vida e o retorno dos investimentos no Brasil. Redução do crescimento econômico sugere cautela em decisões financeiras pessoais e empresariais. No cenário global, incertezas ligadas a conflitos e flutuações cambiais podem influenciar os preços de commodities e investimentos internacionais.",
+  "titulo": "Último pregão do ano, contas públicas e agenda de emprego e juros",
+  "resumo_executivo": "Manchetes coletadas até a manhã de 30/12 apontam atenção às contas públicas e aos últimos indicadores do ano. O Tesouro divulgou ontem déficit primário de R$ 9,1 bilhões em novembro; a B3 realiza hoje seu último pregão de 2026. O Caged e a ata do Fed estão previstos para mais tarde. O resumo usa manchetes e fontes diretas da edição, sem leitura integral de todas as notícias.",
+  "brasil": "O resultado primário do Governo Central melhorou ante novembro do ano anterior, mas permaneceu deficitário. As projeções do Focus não são resultados garantidos. A publicação dos dados de emprego formal está prevista para 10h30.",
+  "mundo": "A divulgação da ata da última reunião do Fed está na agenda, e não é uma nova decisão sobre juros. Cotações e perspectivas dos mercados devem ser avaliadas pelas datas de referência.",
+  "impacto_pessoal": "Compare o reajuste de aluguel ao índice e ao período previstos no contrato. Um déficit menor não significa redução automática de juros ou de dívida.",
   "pontos_atencao": [
-    "Elevação da previsão de inflação para 2026 e 2027 no Brasil",
-    "Revisão para baixo das expectativas de crescimento econômico e taxas de juros",
-    "Tensões geopolíticas globais aumentam a incerteza dos mercados em 2027",
-    "Principais indicadores econômicos e agenda global impactarão investidores no próximo ano"
+    "Último pregão da B3 em 2026",
+    "Novo Caged e ata Fed ainda na agenda",
+    "Não confundir PTAX oficial com dólar à vista",
+    "Não usar cotações intradiárias como fechamento anual"
   ],
-  "atualizado_em": "2026-12-29T17:32-03:00",
-  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
+  "atualizado_em": "2026-12-30T08:27-03:00",
+  "base": "Manchetes RSS e fontes diretas da edição editorial; sem leitura integral de todas as matérias.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Mercado eleva previsão de inflação e reduz expectativa de crescimento econômico em 2026 - Rádio Peão Brasil",
-      "fonte": "Rádio Peão Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmRPdUxXdGNtQzYyM1pkdUY2b1dMUUlMcVV1VlBSUUJXYzBfbktnSFhtZUh0dndfQ1pMZEFtZEo3S0plZEo1OVlyREhKNFBXNkVzMDNjU3otVGJUblRYcE9vSkZqMm9RaTRKYWx3VW92X0NJQTdZTkdzSExXb0h1QlhSMm95UnpKMHY4NnAzLVplRW4tUW1QaTlPdzR4SUduQUNCZVBKM3U3MUd6WjhZczVDUXRqOEJneHEw?oc=5",
-      "publicado": "Tue, 29 Dec 2026 13:24:17 GMT"
+      "titulo": "Último pregão de 2026 tem divulgação do Caged e ata do Fed na agenda",
+      "url": "https://www.moneytimes.com.br/caged-e-ata-do-federal-reserve-fecham-semana-antes-do-ano-novo-ibovespa-em-dolar-sobe-hoje-30-rens/",
+      "fonte": "Money Times",
+      "publicado": "30/12/2026"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Déficit primário do Governo Central cai para R$ 9,1 bilhões em novembro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+      "fonte": "Agência Brasil",
+      "publicado": "Tue, 29 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Selic em 13,75%: o que o Copom revelou sobre a credibilidade? - Nord Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTVzNFMtS2gzMDR3UWczWFlJOUczcklTbS0wU3p2MU1OUk0yYVluTF9oZUdXdVZqeHFYVWhXTTFGbzBlVDZsV0ZOODlLQ0xtc01TdnRTQ3dBMlhJQjRXNHJLU0F3dUt2WG9JS2tLZ0NWSi1BRU1yRlhxS1dPNVBPbzZ5a21sNUM0cUx5QTlMWTlMLVFUazJ0bUF1YW1hc1BFdlpn0gGoAUFVX3lxTE9xOG0tNFJWb1d1YklsbGVFSnlKR2lXeUdRbEtwdEVFTm9CYzdibndVNzA5Um82TUNvRWxPSi1JempfTTQ2blJRc2ZIMlZCdmxrX0ZOYXBUd0lITzdzakRUR2t1N1lmTEhkWHBObVhyOE1wd1Vhc2FwYVVSSUxlMnB0eGNJeXRpRVhmRlAwTm5vVVBFemdGZkJDNFBKR3JZazV0azlCbWE0eQ?oc=5",
+      "fonte": "Nord Investimentos",
+      "publicado": "Tue, 29 Dec 2026 23:42:33 GMT"
     },
     {
       "area": "Brasil",
       "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros - MundoCoop",
-      "fonte": "MundoCoop",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVJTVzV3UG5vUWZpWmtySGwxQlQ4ZzJiSG5EU0NwY0tGUEtNS3JRRk5LeGxKZ2lSNl95eDRFdUZNcW9zZndvbXh5ODFPNEdvNXB0UVgxSmZIY3Jwb2pGcTBWUFF1VjVlNUhDam14Z2NHT1g0em5IemUxM1NmSWNaWFh5X01OalBMaHIxWUlPZjBlOWZqSXNaZkwtOExMZmxjLTV6MHBCcm9RZVJSX1A0?oc=5",
+      "fonte": "MundoCoop",
       "publicado": "Tue, 29 Dec 2026 13:00:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Acessa.com",
-      "fonte": "Acessa.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEs5S2dWbDIzT2Fmd1dOSVZTSFhQLVM4akNKZzJDaEk1ME9FYmRnaGxqQnR2TXpPTXVqM1NpaGdFVWtiSFllQ18tcDRybjRXc3U3OVVzM3p1anNTWWpMbDdicU41N3c5WkhCbHdMQ0prOFN0WEMzVi00bFdSYTVZSkVrSHNHWDZ1enFXUk9xZ3R3eE5KbHZXbnVDU0o5WGQzRms5ZjA0ZWJ3NXcxNVFoc3gtTjVoOEZBbFhvaldR0gHDAUFVX3lxTE41RURwS2g1MVBMSmZNT01Jc2ZMWlk0ZkNSek5GdXFyRUdETGZrWFdZUVFWX2VuZENCdVBjWUlLcjM1NGw2aS1Vc0ZWSlJHQVpHRVl0X3hOUkFvcnM0U3c3djctM3pHRUdFTXdnQVU4alB6MUhCR213dks1Ym5UOENQbzJ3WUROV2xMYUVZUDZVN1lFdm5kdVp6cThIU1BXVDJ3T0V0dW5xMjBxaUlzZ1VuMEQxT2NtclVrRGpuVmUyVlZIYw?oc=5",
-      "publicado": "Tue, 29 Dec 2026 00:22:30 GMT"
+      "titulo": "Mercado eleva previsão de inflação e reduz expectativa de crescimento econômico em 2026 - Rádio Peão Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmRPdUxXdGNtQzYyM1pkdUY2b1dMUUlMcVV1VlBSUUJXYzBfbktnSFhtZUh0dndfQ1pMZEFtZEo3S0plZEo1OVlyREhKNFBXNkVzMDNjU3otVGJUblRYcE9vSkZqMm9RaTRKYWx3VW92X0NJQTdZTkdzSExXb0h1QlhSMm95UnpKMHY4NnAzLVplRW4tUW1QaTlPdzR4SUduQUNCZVBKM3U3MUd6WjhZczVDUXRqOEJneHEw?oc=5",
+      "fonte": "Rádio Peão Brasil",
+      "publicado": "Tue, 29 Dec 2026 13:24:17 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Contadores.cnt.br",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDRIZnBrWVd1OFVLeTk2bF9Gdkw1VlVKYW9YYU53U1lEVFFKV19GaXdYSEQ3b1dTa3EtRzZtM3JWRnBDZmRKTDFGTXZUR2RtWUxHdFd0d3ZUa2V5UDVFWnZLaDVDdDVxNFVpVUF0SzdvNm9NdjhwbDBYTHl2NXpRNFBIUzNzZmxLemx1NGhtdEZjbk1WX0dyMEItMlk1VWZSbVZ3RHN1LU1wWFc1d19MSC1YT3BzNzE4ZEVEUHNnODU1Tl9zelA1SV9QV0JzSnRrYU1B?oc=5",
+      "fonte": "Contadores.cnt.br",
+      "publicado": "Tue, 29 Dec 2026 11:27:55 GMT"
     },
     {
       "area": "Brasil",
       "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
-      "fonte": "Nord Investimentos",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
-      "publicado": "Tue, 29 Dec 2026 01:43:08 GMT"
+      "fonte": "Nord Investimentos",
+      "publicado": "Tue, 29 Dec 2026 23:45:02 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "PIB do Brasil deve crescer 1,67% em 2026, enquanto inflação chega a 5,21%, aponta Focus - Sucesso FM",
-      "fonte": "Sucesso FM",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODJObmlEV25mUm5NeFB5VnBlc2hoZ0RtWURoOHNWcmlQU05ZX2ptc2ZpTE1HRjJTQXBwMFJpaWpQUlFCV1R4M29jR3pGbC1wVlo3c1JzOXFDemJZTTRUdGREYXFSUGw2ME04V1hfaGRQTzRvYk9Pd2JsNG5kaV9jcU5IQTN2RnU0UEdudkFzb05KQmlnSXVnakloVWJfMEVVS2R3SC03SEoxS0o2bmRORzRsRWkzNnVaN0FF?oc=5",
-      "publicado": "Tue, 29 Dec 2026 16:23:25 GMT"
+      "area": "Mundo",
+      "titulo": "Último pregão do ano tem ata do Fed e Caged - Portal Terra da Luz",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkVtSVNNcGJ4OUlwUEwxOGFVSEhodVRrUXRucElRVVRfM0dNT2hWRXJ3ZFM5UkktQm1mRWJMWkFBSkdaV1lmTm1rU2ZYZDRURTd1Yk1FcGRicno2a0hHRktvQUdUcWxMY19QNGNMbUQ5Qi1MRk4xVm1GakFCUlgyVG95SVl3TldGTDJQZUxkTE9PR2pNWXVCeEc3WWxmLTkyTGVGVQ?oc=5",
+      "fonte": "Portal Terra da Luz",
+      "publicado": "Wed, 30 Dec 2026 10:59:56 GMT"
     },
     {
       "area": "Mundo",
       "titulo": "Como ler a agenda de indicadores econômicos que move a bolsa e os juros - Safra",
-      "fonte": "Safra",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16dnprZHpHM1pYNTNQNWlHcFhsUTNrZGx4emJ6b2JmeEtZSGl2MDhDb0VJbnRqZDRRbTc5VjBNN2l4SDNJSl93UjgzWXp4NERCSEdaNk1wWU9icllqaV9HZE1rVHg5SXAyRzR5Q2J2bXRBTk4xXy14X3dvR0JucTQ?oc=5",
+      "fonte": "Safra",
       "publicado": "Tue, 29 Dec 2026 17:19:47 GMT"
     },
     {
       "area": "Mundo",
       "titulo": "Calendário Econômico de 2027: confira as principais datas para o investidor - InfoMoney",
-      "fonte": "InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTJ3cjRLSXNZNnpkbzdVcEV0c0E5eU9keThRTFBuU19VUWwxYnZlVmVMMF9POWFMRzE4cHVKdEdFVEJUamR2OFFsUEFwY0czOEItaEF6WEc1V1RvRTZTYWZSb0lJSlU4a3pQLVZHelVQekE5ZXlicE1aSGNnMlppOTd3eEhTRDBPakNsRjhNV0VaUTJER1A4c0puVTRHN2l5ekhId2VsZlB1blN4ZlNHZU5QQdIBuAFBVV95cUxOMk5BXzFPbXdvcW96bFJGYlFTZS1FZG1qOUhrZ2t5d3AwZF9BRU9lVTZvbXNsVFh4aEdPeUp1THBvTTNQTEJ2UkV1aU5zUU41bjNReVdyMTJpRC1icnVlSDVlOGtjS3JQVGRiMVpZZWJMc05TQ041SjBOcTJXck52Nk11djAtdXhBbHdvQnBETXFYTXdicEJKcnFCS3JuNlV0QWJYSlhocG5rU0FoZU9nRXNtZTJqdWE1?oc=5",
+      "fonte": "InfoMoney",
       "publicado": "Tue, 29 Dec 2026 17:43:06 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Dólar tem leve alta em meio à crise entre EUA e Cuba - UOL Economia",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzJGUVVneUI5a0kwSnViLWJ5VTZNSTN6OEg1Y3o2TWlMV2o1b1JieVE0ZGJhR0lZY25QVDMwbG1oczdVcnpXY2dqUlU2SnNUZzVkS29rSjFKZXdEQmxpYXREYWNOdHJCUUhZazJBSUFhc2tBb09SRWtXUDFnWXktOVFLVE5EMFR0TC1QazYycWV1QWNYdFBKLXR0NkptVzIzTTJmWTk0cVh0czBRWTgxSEtpcUcxQkM0SkVSYVZR?oc=5",
-      "publicado": "Tue, 29 Dec 2026 12:38:56 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Entenda como o ouro pode recuperar seu brilho em 2027 - Valor Investe",
-      "fonte": "Valor Investe",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdU9CQ0djN05nMklheTBNcnh5V0xxd3FGc3JrcU5RM2ZZeWNhSDdsaW5SUVh4bHFaNG5tQURHSjNOR2hjMDBZdlZhcUU2VjNMNEYyVUgyVlZJdGpGQmc2TWx5R1ZncFlUUExuQ1dyQ3ZUQjBrRlI0dU54QXNCenVSQzVkenpTdE85X1FLNDRWYnFFY0NSU3JJWUpqNzJpaVRvdzJUQnFhMzhwYWVrdUZoQlRxeE5xUkZPbkxLd291QmxZY3E2dHhrZXhyMEhxc2RaaEhIbk9pZzh3LWRMVVlz0gHuAUFVX3lxTFBWei1URzRkX3Z4UFh6a3lyX1pFXzh5REd0RWI5QUdvS19RSTNxRXJiZjJKYWhRSi10WHNzYm4zZUhCTDBKVDBzM05IVkVTWldPV1RwbUZrbEtFaHpFb0NIMFpTaV9iQmx5WktlLU9DZnozUmtaWk1IUEVRaV8zWkNMWmtkRWdZZUlQV2xzQW4yZG1KN1huUE5Da2pSa1M1dXEzVU5pWGUzcG1iakk2LWZTRzlrd1ZWeF80NXhjLW51dllOUHJMVGFsVWZhZXpJcTZGclNGTWFMbE5ocVN1eUQ2T1I4UlZsOWtpSmNPQVE?oc=5",
-      "publicado": "Tue, 29 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Conflitos mundiais se intensificam e elevam grau de incerteza para 2027 - Gente Seguradora",
-      "fonte": "Gente Seguradora",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1VfdjJwdkY1RHA2N2EzclRIQzA2a2lGUExXNUh5aHJ6a2M1VjlKb3k1VzgyYVVCWHNaS2h5bTYxOFdueVFzSnl0TjZvNkdCVkREVXoydFA3MzhxVV93TmFZUlNqU3NjNjk4eDFSaVBFQm9jN3BSYUd4eW81cVllbUpZT25Tdi00Ri1jNW9vVVlud1RFRUxIWkg5b3NvbnJBOWVaVlhB?oc=5",
-      "publicado": "Tue, 29 Dec 2026 13:39:04 GMT"
     }
   ]
 }
