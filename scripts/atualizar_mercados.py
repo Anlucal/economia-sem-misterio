@@ -5,6 +5,7 @@ import datetime as dt
 import io
 import json
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
@@ -28,28 +29,37 @@ def market_date(value):
             pass
     return None
 
-def equity_history(key, points, collected_day):
+COMMODITIES = {"ouro": "GC=F", "brent": "BZ=F"}
+DAILY_MARKETS = ("ibovespa", "sp500", *COMMODITIES)
+
+def daily_history(key, points, collected_day):
     # The latest daily candle may still be intraday. Only previous calendar
     # days from a successful daily-source fetch enter the daily chart.
     # This intentionally does not promise the same-day close even after hours.
-    if key not in ("ibovespa", "sp500"):
+    if key not in DAILY_MARKETS:
         return points, None
     day = market_date(points[-1]["data"])
     if day is None or day >= collected_day:
         return [p for p in points if (market_date(p["data"]) or collected_day) < collected_day], "provisoria"
     return points, "historica"
 
-def save(key, points, unit, source, decimals=2):
+def save(key, points, unit, source, decimals=2, symbol=None):
     points = [p for p in points if p.get("valor") is not None]
     if not points:
         raise ValueError("sem cotações válidas")
     last = points[-1]
     prev = points[-2]["valor"] if len(points)>1 else None
     change = round((last["valor"]/prev-1)*100, 2) if prev not in (None, 0) else None
-    history, quote_type = equity_history(key, points, now.date())
+    # The commodity futures trade overnight. Use the exchange's civil date
+    # (New York, as reported by the Yahoo contract series), not B3 hours.
+    # Only a fresh retrieval of a prior trading date may enter history.
+    cutoff = min(now.date(), now.astimezone(ZoneInfo("America/New_York")).date()) if key in COMMODITIES else now.date()
+    history, quote_type = daily_history(key, points, cutoff)
     state["mercados"][key] = {"valor": last["valor"], "unidade": unit,
         "referencia": last["data"], "variacao": change, "decimais": decimals,
         "historico": history[-30:], "fonte_interna": source, "coletado_em": now.isoformat(timespec="minutes")}
+    if symbol:
+        state["mercados"][key]["instrumento"] = symbol
     if quote_type:
         state["mercados"][key]["tipo_cotacao"] = quote_type
     print("OK", key, last["data"], last["valor"])
@@ -57,9 +67,15 @@ def save(key, points, unit, source, decimals=2):
 def yahoo(symbol):
     url = "https://query1.finance.yahoo.com/v8/finance/chart/" + quote(symbol, safe="") + "?range=2mo&interval=1d"
     data = json.loads(read(url))["chart"]["result"][0]
+    tz = dt.timezone.utc
+    if symbol in COMMODITIES.values():
+        meta = data["meta"]
+        if meta.get("symbol") != symbol or meta.get("instrumentType") != "FUTURE" or meta.get("exchangeTimezoneName") != "America/New_York":
+            raise ValueError("instrumento futuro ou fuso da fonte não confirmado")
+        tz = ZoneInfo(meta["exchangeTimezoneName"])
     timestamps = data["timestamp"]
     closes = data["indicators"]["quote"][0]["close"]
-    return [{"data":dt.datetime.fromtimestamp(t,dt.timezone.utc).strftime("%d/%m/%Y"),
+    return [{"data":dt.datetime.fromtimestamp(t,tz).strftime("%d/%m/%Y"),
              "valor":round(float(v),5)} for t,v in zip(timestamps,closes) if v is not None]
 
 def stooq(symbol):
@@ -77,15 +93,27 @@ for key,symbol,unit in [
             points=yahoo(symbol)
         except Exception as exc:
             print("Yahoo indisponível", key, str(exc))
-            fallback={"ibovespa":"^bvsp","sp500":"^spx","ouro":"xauusd","brent":"brent"}
+            if key in COMMODITIES:
+                # Spot gold / Brent from an unidentified series is not a substitute
+                # for GC=F / BZ=F futures. Retain the last verified instrument.
+                raise
+            fallback={"ibovespa":"^bvsp","sp500":"^spx"}
             points=stooq(fallback[key])
-        save(key,points,unit,"Yahoo Finance / Stooq")
+            source = "Stooq"
+        else:
+            source = "Yahoo Finance"
+        save(key,points,unit,source,symbol=symbol if key in COMMODITIES else None)
     except Exception as exc:
         print("Falha",key,str(exc),"- dado anterior preservado")
         if key in state["mercados"]:
             old = state["mercados"][key]
             old["status"] = "desatualizado"
-            if key in ("ibovespa", "sp500") and not old.get("tipo_cotacao"):
+            if key in COMMODITIES and old.get("instrumento") != COMMODITIES[key]:
+                # Legacy data may mix spot and future series. Unknown provenance
+                # must not be presented as a verified futures quotation.
+                old["tipo_cotacao"] = "provisoria"
+                old["historico"] = []
+            elif key in DAILY_MARKETS and not old.get("tipo_cotacao"):
                 # Legacy cached rows have no verified close provenance.
                 old_day = market_date(old.get("referencia"))
                 if old_day is not None:
