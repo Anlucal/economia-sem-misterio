@@ -1,87 +1,44 @@
 {
-  "titulo": "Perspectivas econômicas para 2027: Selic, inflação e mercado global",
-  "resumo_executivo": "Análise baseada em manchetes recentes indica incertezas quanto à trajetória da Selic e inflação no Brasil para 2027, com previsões de alta da inflação e revisão para baixo do crescimento econômico. No cenário global, o Federal Reserve dos EUA apresenta divisões internas sobre juros e perspectiva econômica de longo prazo, enquanto bolsas e moedas refletem movimentos mistos ante estímulos. Não há dados completos para confirmar tendências definitivas, somente indicações das expectativas de mercado.",
-  "mundo": "Nos Estados Unidos, a ata do Fed revela divergências internas sobre a política de juros e uma nova visão para o crescimento econômico de longo prazo. Os mercados financeiros globais mostram reações variadas, com bolsas asiáticas subindo graças a estímulos, enquanto o Ibovespa busca alta e o dólar recua. A análise sugere um ano de crescimento limitado e juros firmes globalmente, segundo manchetes.",
-  "brasil": "No Brasil, o mercado financeiro ajusta para cima as expectativas de inflação e reduz projeções de crescimento para 2027. O Copom mantém a taxa Selic em 13,75%, com reflexos variados nos investimentos locais. As manchetes indicam que o cenário econômico enfrenta desafios, incluindo controle de contas públicas e impacto da alta dos juros, mas faltam detalhes para avaliação completa.",
-  "impacto_pessoal": "Para o cidadão brasileiro, as projeções de inflação maior e juros elevados podem influenciar custos de empréstimos, investimentos e consumo. A Selic alta indica maior custo do crédito, que pode afetar financiamentos pessoais e empresariais. A compreensão das incertezas no cenário econômico global e local é essencial para tomada de decisões financeiras cuidadosas em 2027.",
+  "titulo": "Fechamento brasileiro de 2026 e perspectivas de juros",
+  "resumo_executivo": "O Ibovespa encerrou 30/12 aos 168.104 pontos, alta anual de 4,33%. O Caged de novembro registrou saldo negativo de 12.751 vínculos.",
+  "brasil": "Caged e PNAD medem conceitos diferentes: fluxo mensal de vínculos formais e desocupação trimestral da força de trabalho.",
+  "mundo": "Ata do Fed publicada em 30/12 sinaliza possibilidade de novas altas, sem nova decisão naquela data.",
+  "impacto_pessoal": "Juros elevados podem manter o crédito caro; o retorno real depende da inflação do mesmo período.",
   "pontos_atencao": [
-    "Previsões indicam elevação da inflação e menor crescimento no Brasil em 2027.",
-    "Selic mantida em 13,75% com debates sobre credibilidade do Copom.",
-    "Atas do Fed mostram divisões sobre política de juros e visão econômica futura.",
-    "Mercados globais reagindo a estímulos e perspectivas econômicas limitadas."
+    "B3 fechada em 31/12 e 01/01",
+    "PTAX de 30/12 não equivale ao dólar à vista",
+    "Projeções de juros não são promessas"
   ],
-  "atualizado_em": "2026-12-30T14:59-03:00",
-  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
+  "atualizado_em": "2026-12-31T08:15-03:00",
+  "base": "Fontes oficiais e reportagens verificadas, com datas originais.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "O que esperar da Selic em 2027? Confira as projeções - BPMoney",
-      "fonte": "BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXQ0dtSWN6WGdPVTRhdEV1a29ZbFUwYlNpTTZXVy1JUXlJY0pkNE5jOTBnaW9NNHF6WXVleGkzZnNnZDdRRDFGWEt6UGdPemU1V1V2RmVFLVlxb1I1TklhNG4tQ2FLNFpfZlg2RGVjY1Y?oc=5",
-      "publicado": "Wed, 30 Dec 2026 12:00:00 GMT"
+      "titulo": "Novo Caged: saldo de -12.751 vínculos em novembro",
+      "fonte": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/brasil-registra-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro-de-2026",
+      "publicado": "2026-12-30"
     },
     {
       "area": "Brasil",
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - MT Econômico",
-      "fonte": "MT Econômico",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUJFMnZ0Mm9xX3JCbGpwcU1IS09GQUFWRk1VMGNtRmRpelJVR1k5X194VzNGZ1lVZlZzeDFxQzYwRGNKZFNiSE8yX2F3eVRaT2ZQS3pZWHkwVnl3dkY0c2NhMm1QUzJQUEVlRHd4RTlmTW9OUjVIOGpObXExZlRXZHpVVGM1cFFEWE04czhHNFBfb1lTSk1uQlZaRk1GVlpFWWhZZExfcXNlbXBKVnhmQUxVejY?oc=5",
-      "publicado": "Tue, 29 Dec 2026 20:26:29 GMT"
+      "titulo": "Ibovespa encerra 2026 com alta de 4,33% no último pregão de 30/12",
+      "fonte": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-ultimo-pregao-do-ano-em-queda-com-mercado-a-espera-de-ata-do-fed.shtml",
+      "publicado": "2026-12-30"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ata do Fed de 30/12 sinaliza possibilidade de novas altas",
+      "fonte": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+      "publicado": "2026-12-30"
     },
     {
       "area": "Brasil",
-      "titulo": "Taxa Selic hoje: confira o valor atual e o impacto nos seus investimentos - Nord Investimentos",
-      "fonte": "Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG1nTk9RaFJwUFVzRVM0YUMyS2pmQ0dqU3RxS21VOGtDY1paODhHMEdYTV9qazY3VkF3ZFhpeWVUTjhoZk9mWm12ekZsQ1Y5MjBPQzBOSEtuemMtRUcxclNqZ00tZndDTEJHYTdYemlLc3IxVTdPTkloUHNfRndwbS1zTlNBTk02aE52aXZJV2g0QdIBlwFBVV95cUxQS0oxeU8tOXJRcDBoRVplNTZ0b3pkLUdiOHFNdFVuYVVyREUtUEgyell2T3ZyUk1HdWYtblM4VmpTU1UxWkZhNlREMFpJWVJQMHZuckp4ZkFoVWE5UEw3cFZUOWJxN213SFA5ZjhkdEp5amg0WnVBUUp4YkFQbXdnbXBxUG1MZF9BdlpjNkZUZFFNUkFVNWJZ?oc=5",
-      "publicado": "Tue, 29 Dec 2026 23:45:02 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Economia em 2027: inflação, juros, Selic e contas públicas no Brasil - Acionista.com.br",
-      "fonte": "Acionista.com.br",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUkhXemNIZTNibFpocU5mQlgxbUlOQmRORlhUNGJjQjgzREd2ZEtuMmxRNndOQ1NKdld0bnlMRW9UaTFzOUJ0VjhXYU01bGZYT2NKdnJ4a0FoaDhpVTUwM0JnNVg2YnFURGtrY1RIUTAxRDB0dHgyNkJabEpNemQ0MEF5ckh6NE1Uam9ud1E0eDJTTl9VUXc?oc=5",
-      "publicado": "Wed, 30 Dec 2026 15:04:26 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Selic em 13,75%: o que o Copom revelou sobre a credibilidade? - Nord Investimentos",
-      "fonte": "Nord Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTVzNFMtS2gzMDR3UWczWFlJOUczcklTbS0wU3p2MU1OUk0yYVluTF9oZUdXdVZqeHFYVWhXTTFGbzBlVDZsV0ZOODlLQ0xtc01TdnRTQ3dBMlhJQjRXNHJLU0F3dUt2WG9JS2tLZ0NWSi1BRU1yRlhxS1dPNVBPbzZ5a21sNUM0cUx5QTlMWTlMLVFUazJ0bUF1YW1hc1BFdlpn0gGoAUFVX3lxTE9xOG0tNFJWb1d1YklsbGVFSnlKR2lXeUdRbEtwdEVFTm9CYzdibndVNzA5Um82TUNvRWxPSi1JempfTTQ2blJRc2ZIMlZCdmxrX0ZOYXBUd0lITzdzakRUR2t1N1lmTEhkWHBObVhyOE1wd1Vhc2FwYVVSSUxlMnB0eGNJeXRpRVhmRlAwTm5vVVBFemdGZkJDNFBKR3JZazV0azlCbWE0eQ?oc=5",
-      "publicado": "Tue, 29 Dec 2026 23:42:33 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ata do Fed deve expor divisão sobre juros e nova visão de longo prazo da economia dos EUA - BPMoney",
-      "fonte": "BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0gzQlhFYXl4dTRHZWswazNrRFEwTUk0bmFmVmo2clBiRUVkVkhPX2F2ekxIR3hRSnpaSjRoQjVYOUhQRTJSdU4tXzVzRnVFN2xYS2V3VW15UEtIOGFsT0tvZ3RkQ1FaUUkwRzRLQXdfc0FleFNzaG1IZ3ZvTmFsVnRBSGhKOHBROGdFR0NicXFSZw?oc=5",
-      "publicado": "Wed, 30 Dec 2026 12:05:45 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ibovespa busca alta no último pregão de 2026, dólar recua e mercados chineses avançam com estímulos - Portal do Agronegócio",
-      "fonte": "Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcXk5ZmNrS0IxWUdzNlNjeXNqR1F5VE9jR2lxWThiYlFEdUdLeHFodW53OUtoN09BM1lrWWpTZnpVR0p5VG1Bc3A3R0FmcHBnTUp4d0hpZHlLeHJ1ck53Wk9Bd1MxMjl4QzdvaTJ0cDc5S2xMck91NHJERG9qeVdoUXZORURvZXM4cVhLakJjVWh0U0dISVlaRTVxVUZfR1VELTdyRmltYi1QeFlHcUZlb2ZJNmFfS2hRc0pKaFRWcjVKbDE5NmlrZTRqeEtYdkRFMTIzdjRkRzl2ZUJUOUJYQkNIOVBCdWg5UVB1REZOd1NTOTBPMktIWkN1a2I5VTJQM3dibg?oc=5",
-      "publicado": "Wed, 30 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Economia em 2027: um ano de crescimento limitado e juros firmes - Acionista.com.br",
-      "fonte": "Acionista.com.br",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2d4NTdDVl82R1ZwNnB5c2ZrNVFia05lX01OaU5vdndpWkJPcGozbGdNcnVPd0pKek00QzJSUElOR2NtTkNsbk5PNXg0aDRLMmdXdkNsYzBvWDN2WTlST01oZFo4eXBxeTA4T2hNb2Q5VXFEQm9nSWZMRVdLUmpkZS1aaHRXREJ3RXBPeFlfOA?oc=5",
-      "publicado": "Wed, 30 Dec 2026 17:04:27 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUQ?oc=5",
-      "publicado": "Wed, 30 Dec 2026 08:52:50 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ibovespa busca alta no último pregão de 2026, dólar recua e mercados chineses avançam com estímulos - Estação Livre MT",
-      "fonte": "Estação Livre MT",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcm1QYWFiU3FGZmZRaUl4bXVtaWF1Qk1fX1RKWktOVGZuWUEycXJuQWdJSnBlOUd2R2RIVGY0eTYtZTlZQTAtZ3VWa1E0cDR2bkUtV0paeVhCM1VFXzFFekthOVpNRkRtci1LS3lNc2ZpTmFhZ2s5TjhIRkRrUHFrdkZQSWVBZXRkdjktY3VoSm1vZ19DVC0zRHE5dVpGZ3FxWF9Uc25TUHA3TzE4R2J3UGx6VW5VcG9zazlxZkZHSDltSGNKbXBlSw?oc=5",
-      "publicado": "Wed, 30 Dec 2026 14:07:00 GMT"
+      "titulo": "Linha de crédito para aéreas em 2027 prevê até R$ 3 bilhões",
+      "fonte": "Folha",
+      "url": "https://c-level.folha.uol.com.br/negocios/2026/12/linha-de-credito-do-governo-para-socorrer-aereas-preve-ate-r-972-milhoes-por-companhia.shtml",
+      "publicado": "2026-12-31"
     }
   ]
 }
