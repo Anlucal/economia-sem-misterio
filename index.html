@@ -159,6 +159,26 @@ const br=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});const tb
     const iso = matched ? matched[3]+'-'+matched[2]+'-'+matched[1] : '';
     return {section, order, iso, date: matched ? matched[0] : '', title: section.querySelector('h2')?.textContent.trim() || 'Briefing econômico', search: normalize(section.textContent)};
   }).sort((a,b) => b.iso.localeCompare(a.iso) || a.order-b.order);
+  // Ensure "Ouvir briefing" remains available even if a new editorial
+  // section was published without its own audio button.
+  for(const {section} of entries){
+    const hasAudio=[...section.querySelectorAll('button')].some(b=>b.id==='audio'||/ouvir/i.test(b.textContent));
+    if(hasAudio)continue;
+    const bar=el('p');
+    const button=el('button',{type:'button'},'Ouvir briefing');
+    const notice=el('small',{'role':'status','aria-live':'polite'});
+    button.addEventListener('click',()=>{
+      if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){
+        notice.textContent='Áudio indisponível neste navegador.';return;
+      }
+      speechSynthesis.cancel();
+      const u=new SpeechSynthesisUtterance([...section.children].filter(n=>n!==bar).map(n=>n.innerText).join(' '));
+      u.lang='pt-BR';
+      u.onerror=()=>{notice.textContent='Não foi possível reproduzir o áudio.'};
+      notice.textContent='';speechSynthesis.speak(u);
+    });
+    bar.append(button,notice);section.append(bar);
+  }
   const [latest, ...archive] = entries;
   const wrappers = new Set(editorial.map(s=>s.closest('details')).filter(Boolean));
   const nonEditorial = [...main.querySelectorAll('section')].filter(s=>!editorial.includes(s));
