@@ -195,14 +195,10 @@
       "nome": "CDI diário",
       "valor": 0.050788,
       "unidade": "% a.d.",
-      "referencia": "29/12/2026",
+      "referencia": "30/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/12-taxa-de-juros---cdi",
       "historico": [
-        {
-          "data": "16/11/2026",
-          "valor": 0.050788
-        },
         {
           "data": "17/11/2026",
           "valor": 0.050788
@@ -318,6 +314,10 @@
         {
           "data": "29/12/2026",
           "valor": 0.050788
+        },
+        {
+          "data": "30/12/2026",
+          "valor": 0.050788
         }
       ],
       "serie_sgs": 12,
@@ -327,14 +327,10 @@
       "nome": "Dólar PTAX venda (fechamento)",
       "valor": 5.6768,
       "unidade": "R$/US$",
-      "referencia": "30/12/2026",
+      "referencia": "31/12/2026",
       "fonte": "Banco Central do Brasil",
       "url_fonte": "https://dadosabertos.bcb.gov.br/dataset/1-taxa-de-cambio---livre---dolar-americano-venda---diario",
       "historico": [
-        {
-          "data": "17/11/2026",
-          "valor": 5.7851
-        },
         {
           "data": "18/11/2026",
           "valor": 5.8102
@@ -450,11 +446,15 @@
         {
           "data": "30/12/2026",
           "valor": 5.6768
+        },
+        {
+          "data": "31/12/2026",
+          "valor": 5.6768
         }
       ],
       "serie_sgs": 1,
       "status": "consultado"
     }
   },
-  "consultado_em": "2026-12-31T08:26-03:00"
+  "consultado_em": "2026-12-31T15:08-03:00"
 }

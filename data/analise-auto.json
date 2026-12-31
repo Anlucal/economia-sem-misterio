@@ -1,44 +1,87 @@
 {
-  "titulo": "Fechamento brasileiro de 2026 e perspectivas de juros",
-  "resumo_executivo": "O Ibovespa encerrou 30/12 aos 168.104 pontos, alta anual de 4,33%. O Caged de novembro registrou saldo negativo de 12.751 vínculos.",
-  "brasil": "Caged e PNAD medem conceitos diferentes: fluxo mensal de vínculos formais e desocupação trimestral da força de trabalho.",
-  "mundo": "Ata do Fed publicada em 30/12 sinaliza possibilidade de novas altas, sem nova decisão naquela data.",
-  "impacto_pessoal": "Juros elevados podem manter o crédito caro; o retorno real depende da inflação do mesmo período.",
+  "titulo": "Perspectivas Econômicas 2027: Juros altos persistem no Brasil; Fed avalia aumentos nos EUA",
+  "resumo_executivo": "Com base em manchetes coletadas em dezembro de 2026, a economia global e brasileira enfrenta incertezas. No Brasil, juros elevados mantêm a cautela dos economistas para 2027, enquanto o mercado revisa para cima as expectativas de inflação e para baixo as de crescimento econômico. Nos EUA, o Federal Reserve discute a persistência da inflação, com maioria dos membros considerando necessária a continuidade das altas nas taxas de juros. As análises aqui refletem informações das manchetes, sem acesso ao conteúdo completo dos artigos.",
+  "mundo": "Nos Estados Unidos, o Federal Reserve demonstrou preocupação com a inflação persistente, que pode estar criando raízes no país, segundo a ata divulgada. Em resposta, a maioria dos membros do Fed avalia que a continuidade do aumento da taxa de juros em 2027 é necessária. O Morgan Stanley projeta que os juros possam chegar a 5%. A ata destaca apoio unânime à alta realizada em dezembro e sugere que outras elevações podem ocorrer, embora detalhes específicos não tenham sido informados nas manchetes.",
+  "brasil": "No Brasil, a situação econômica segue marcada por juros altos, que geram cautela quanto à atividade econômica no Espírito Santo e possivelmente outras regiões. O mercado financeiro aumentou a previsão para a inflação e reduziu a expectativa de crescimento econômico, refletindo preocupações sobre o cenário econômico em 2027. Debates sobre o papel de figuras influentes na economia brasileira, como Trabuco, também ganham espaço, indicando interesse em decisões e estratégias para o futuro do país.",
+  "impacto_pessoal": "Para o cidadão comum e investidores, o ambiente de juros elevados pode significar custos maiores para financiamentos e crédito, assim como impacto no consumo e investimentos. A elevação das expectativas inflacionárias pode afetar o poder de compra. Internacionalmente, o aumento dos juros nos EUA tende a influenciar fluxos de capital e condições financeiras globais, incluindo o Brasil, o que exige atenção de quem atua no mercado financeiro ou planeja despesas de longo prazo.",
   "pontos_atencao": [
-    "B3 fechada em 31/12 e 01/01",
-    "PTAX de 30/12 não equivale ao dólar à vista",
-    "Projeções de juros não são promessas"
+    "Persistência da inflação nos EUA e impacto das decisões do Fed nas taxas de juros.",
+    "A manutenção de juros elevados no Brasil e sua influência na atividade econômica e consumo.",
+    "Revisões para cima nas expectativas de inflação e para baixo no crescimento econômico brasileiro.",
+    "Discussões sobre lideranças e estratégias econômicas relevantes no cenário brasileiro."
   ],
-  "atualizado_em": "2026-12-31T08:15-03:00",
-  "base": "Fontes oficiais e reportagens verificadas, com datas originais.",
+  "atualizado_em": "2026-12-31T15:08-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Novo Caged: saldo de -12.751 vínculos em novembro",
-      "fonte": "MTE",
-      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/brasil-registra-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro-de-2026",
-      "publicado": "2026-12-30"
+      "titulo": "Juros altos mantêm cautela no ES em 2027, dizem economistas - ES Brasil",
+      "fonte": "ES Brasil",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ad2RQakNOd0JXN1o0M1RfN0IxY2FYMi13VTl1d0JSWXRlZkJoUWZkTllBRUx2ZWplZE1kV2FIaFFENGIzTk9PRnptVE1kMU9jakNnR1dNSEZ4OFYzdWUtNk1NVzZWWWhtNlQ5dEFBazRFa1pPQ2c?oc=5",
+      "publicado": "Thu, 31 Dec 2026 14:39:27 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Ibovespa encerra 2026 com alta de 4,33% no último pregão de 30/12",
-      "fonte": "Folha",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-ultimo-pregao-do-ano-em-queda-com-mercado-a-espera-de-ata-do-fed.shtml",
-      "publicado": "2026-12-30"
+      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - diariodigital.com.br",
+      "fonte": "diariodigital.com.br",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnJBdGx1SWlwXzVNaDBLMUVCNTl2VUtQeDhFdXJQWEVxcF9KUEl2d0tMZlJYSDN1VnNmVnJOdXJrekVaMzFOVFBfV0h3dHJxVUREdjIzd3U3UVRLbVVDQVpyWWRGUTFxNW5sTlc2dlhXZkE1Wm95R2ZPRkU4U2tTaDNTRWZIb1BzV2h4dFREWGFHVHBTcjg4RU9jdVFTZU5WYjR4aGprRUV2UGF6RXpPeNIBsAFBVV95cUxPY0dkN3RKS0dqNTZYay0zRkFrYXlzZEFyYzY4R2YyUjFnMjdMaWxiXy1LSzlUdERRanRwUUczdno3c21ielBCazk1MmhZSmhWUEQyYmVXbTNzUkpZTUVkSmRuNnBvSDMtQm1HVE1ZWXpEa3BZbUpkUTV3OGNlZmJ0VEtERkhiU0pmVm5ORGZmS2l3dHVIT0lTZU43OFlqOWNQZ0hTV3ZOSmFoRWNQVjhqeA?oc=5",
+      "publicado": "Wed, 30 Dec 2026 20:10:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Trabuco: qual será seu papel na economia brasileira? - BPMoney",
+      "fonte": "BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHk2Ny1GUzVIXzJsczBNN2dOVzlMMGt6MjVwMi1pWVhSSF9rNENUS2Nlc2E5ZXlHOFNmdHB0ZkY0NlVxbnJ2ZjRZZ2dBSW51Y1JTTXNEbDZIZWxvSFU4czdQcXZzZXREZno5S0FaVm9yZWxsdnVISjhvZ21zbElQYkRDcTBkT0tCZ1lN?oc=5",
+      "publicado": "Thu, 31 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Carta anual: O preço das expectativas - Revista Aldeia",
+      "fonte": "Revista Aldeia",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkpINElucVV4MEs5c1J0QVFGNEpGRkYwV0QzdnVyNVJ2eHdIR3BtdmloUTRHQ0pvS3ZRZUhGMk9fQjFfOEZGV0t2anVlLXJuSjhIQy02ajJCSlF5OTI4VHlNdmk0SjNuY2JVTE9vQWZoZzJObjl6QllSSHlyTWNUbktRNEpiRWhlOVNTaG1URm90QWRGbXJXb2wyUTBmZFM1RkZkVw?oc=5",
+      "publicado": "Wed, 30 Dec 2026 21:12:09 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Filho é preso após agredir mãe de 67 anos e ameaçar pais de morte com faca em SC - NSC Total",
+      "fonte": "NSC Total",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmJacFRBSzJXY3NITWdMZXZ2RGxlcFotTnZndXoxS1gzdVVzTHYxRFBaVHRTMWttUnh6a1hoQlE3NUIybE1lekdxSzlCcWRJMGZfWk9FcW5Ta3hRYUhaaTk3TERuSzhLbkgwX1I1eV9YbGRoMnVoR2g1b1ZNNEtGNG9IMVA4VFdiODZjejktcEM0SnFzanBhMVdBUHVFUTZpLTNQMkxnRnR5c0ZjRmdnVlMzYXlRd2JRNHc?oc=5",
+      "publicado": "Thu, 31 Dec 2026 13:21:27 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "Ata do Fed de 30/12 sinaliza possibilidade de novas altas",
-      "fonte": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
-      "publicado": "2026-12-30"
+      "titulo": "Ata: Fed teme que inflação esteja criando raízes nos EUA e abre espaço para altas maiores dos juros - Money Times",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGw5cU13V0oxRjBjcXdRU1JvZUloMGZpOUFHNDVza29UV01IbXN6TGQ2VHZ4VlRfSkkwQ2hHZHdwRGNVMGNVdldpZ0VJU2d5QUxBa1luVkZLLXcwdDVVWk1fekR1T1VVU3ByeEpQd0JDSTBlemYwd09aUEVZRkVhR0wtOG5pckxzVHdRc1pQS2o3YnBob2FQcFl1aTc5a0NIdXdVcmZ3ZjZuM3p0VGRrT1pmd3JhOGVCNDFUcDg1SGNMM3V0akIwVF9uOFJLS2c?oc=5",
+      "publicado": "Wed, 30 Dec 2026 19:34:00 GMT"
     },
     {
-      "area": "Brasil",
-      "titulo": "Linha de crédito para aéreas em 2027 prevê até R$ 3 bilhões",
-      "fonte": "Folha",
-      "url": "https://c-level.folha.uol.com.br/negocios/2026/12/linha-de-credito-do-governo-para-socorrer-aereas-preve-ate-r-972-milhoes-por-companhia.shtml",
-      "publicado": "2026-12-31"
+      "area": "Mundo",
+      "titulo": "Maioria dos membros do Fed considera necessária a continuidade da alta de juros nos EUA em 2027 - Folha de S.Paulo",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd09lVmgtWEZHZWd0VVJacHNTRUZCb0k2QkdnM3M5UFJ5X3JQTkhCTV9XMHlYQm5EUVFtTktibEZ4TTlzMEViZWRyZkl5cHpBbVFQQWRpam9SMlpCQjJONXcxUVkyMHBfcXBuQ2tmWkdMYWpsLXJTYm5MQVFDVzEwbG95NmdDOXRtdUNOM0lIeXYweW0takhTUjRzZkVJUEswX0twczQ1QWdIcjJvTEEzNHRWclpOQ2htRmltbWF5S1V6OW9uQWtDZGcyRUVPUjZCbkhwZW5yWGVtaDA4Z2Fmcw?oc=5",
+      "publicado": "Wed, 30 Dec 2026 20:40:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Com inflação persistente, Morgan Stanley espera juros dos EUA em 5% - ADVFN",
+      "fonte": "ADVFN",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjBEUFFrNFhzNDYzbUk1NG5vN3FFWmtmaTZKNThkdzdWNk1oN3JmS1c4VkJ0YTZ5YVBUa2tWLUVZLUFpMGluZjF5NDVxT19RZmZfRHR5NklfaU8xeXM5S1FlWEJFcXFEc2RNVnlTNWx1bC0wdUowSl96aVpFRlBPMjlnUjRKZmJiMGFYX0U5bw?oc=5",
+      "publicado": "Wed, 30 Dec 2026 21:19:45 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ata do Fed mostra apoio unânime ao aumento da taxa de juros em dezembro - Bloomberg Línea Brasil",
+      "fonte": "Bloomberg Línea Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3hZZ2ZFQUlZcWxmS2VCUGhuTkFDS2RqNkpfZVFaN0lja0ZqeTVQTFo1NnpCZ0JHeGJvRmNJQjcxZ0RJRmlZcUR5NzdmR3Q1NWlvWldjTFJrV3czMWlWclg3VTRpRWVTaUxoQkdoX2dzV0ZXVWgxRk5fakFJdUlRcEcxM0VsWndodmQzSjZFMHVrcC1TZ092S0htc29NSXpadWFwN2c2ZHA0cTVxOVdncDkycWZOd9IBygFBVV95cUxQSU1QU0tpa0tGV1lHQU5rZnRHS2dsWmR3bXBXd3FVbzRZY29iVDhQWmNTYi03VUoyQXk0STlmRnpMeVVSZ3R4UUEyb092NDlHVExyWW5Hbkd0TENNMUdkTmhmQWFtNTNNeFBLYXU3cmJZSVRMR3J2ZkVUcHk4N0RwT0Z1bXFTZUQxTjZSQzI5a3VrWEFOM3k0WkpoTWhhMjI2QVY2aVZJQzJBV3dieGtOUENvNlZxcDQxbnNmUEZMeGw1UnBwUkhpUkpB?oc=5",
+      "publicado": "Wed, 30 Dec 2026 19:38:27 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Ata do Fed aponta que novas altas de juros podem ser necessárias - Tribuna do Sertão",
+      "fonte": "Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREVDOGxHekhvRWVZUDdvRGZPMUxPdndYenJZRGJvaHVNZlVvS2xla25LalBmMjlFOHdjSGpsY0RXOENnOEtXcF9pYndvVTR0MVNZNW1qbzZEQzNvZ3hkRXQyWWlfemZwam1PR2pFNmptLURkM3hocG5oR3FDd2ZUYXE3Y1c1U1VObHFxVmxXUk5uN0lZU2ZvbGJqNjdoV050aGRTekpoS1haNG9PTzMtc2pvUzA1ZEtucnFBZ1VQUXpjdw?oc=5",
+      "publicado": "Wed, 30 Dec 2026 20:20:00 GMT"
     }
   ]
 }
