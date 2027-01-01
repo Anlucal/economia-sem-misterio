@@ -129,7 +129,7 @@
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2027-01-01T15:30-03:00",
+      "coletado_em": "2027-01-01T15:53-03:00",
       "tipo_cotacao": "historica"
     },
     "sp500": {
@@ -261,7 +261,7 @@
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2027-01-01T15:30-03:00",
+      "coletado_em": "2027-01-01T15:53-03:00",
       "tipo_cotacao": "historica"
     },
     "ouro": {
@@ -393,7 +393,7 @@
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2027-01-01T15:30-03:00",
+      "coletado_em": "2027-01-01T15:53-03:00",
       "instrumento": "GC=F",
       "tipo_cotacao": "historica"
     },
@@ -526,15 +526,15 @@
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2027-01-01T15:30-03:00",
+      "coletado_em": "2027-01-01T15:53-03:00",
       "instrumento": "BZ=F",
       "tipo_cotacao": "historica"
     },
     "bitcoin": {
-      "valor": 49068.61,
+      "valor": 49044.39,
       "unidade": "US$",
       "referencia": "01/01/2027",
-      "variacao": -1.79,
+      "variacao": -1.84,
       "decimais": 2,
       "historico": [
         {
@@ -655,11 +655,11 @@
         },
         {
           "data": "01/01/2027",
-          "valor": 49068.61
+          "valor": 49044.39
         }
       ],
       "fonte_interna": "CoinGecko",
-      "coletado_em": "2027-01-01T15:30-03:00"
+      "coletado_em": "2027-01-01T15:53-03:00"
     },
     "treasury10": {
       "valor": 5.06,
@@ -790,8 +790,8 @@
         }
       ],
       "fonte_interna": "FRED / US Treasury",
-      "coletado_em": "2027-01-01T15:30-03:00"
+      "coletado_em": "2027-01-01T15:53-03:00"
     }
   },
-  "consultado_em": "2027-01-01T15:30-03:00"
+  "consultado_em": "2027-01-01T15:53-03:00"
 }
