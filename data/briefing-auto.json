@@ -1,76 +1,34 @@
 {
-  "atualizado_em": "2026-12-31T15:08-03:00",
+  "atualizado_em": "2027-01-01T08:15-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "Juros altos mantêm cautela no ES em 2027, dizem economistas - ES Brasil",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ad2RQakNOd0JXN1o0M1RfN0IxY2FYMi13VTl1d0JSWXRlZkJoUWZkTllBRUx2ZWplZE1kV2FIaFFENGIzTk9PRnptVE1kMU9jakNnR1dNSEZ4OFYzdWUtNk1NVzZWWWhtNlQ5dEFBazRFa1pPQ2c?oc=5",
-      "fonte": "ES Brasil",
-      "publicado": "Thu, 31 Dec 2026 14:39:27 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - diariodigital.com.br",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnJBdGx1SWlwXzVNaDBLMUVCNTl2VUtQeDhFdXJQWEVxcF9KUEl2d0tMZlJYSDN1VnNmVnJOdXJrekVaMzFOVFBfV0h3dHJxVUREdjIzd3U3UVRLbVVDQVpyWWRGUTFxNW5sTlc2dlhXZkE1Wm95R2ZPRkU4U2tTaDNTRWZIb1BzV2h4dFREWGFHVHBTcjg4RU9jdVFTZU5WYjR4aGprRUV2UGF6RXpPeNIBsAFBVV95cUxPY0dkN3RKS0dqNTZYay0zRkFrYXlzZEFyYzY4R2YyUjFnMjdMaWxiXy1LSzlUdERRanRwUUczdno3c21ielBCazk1MmhZSmhWUEQyYmVXbTNzUkpZTUVkSmRuNnBvSDMtQm1HVE1ZWXpEa3BZbUpkUTV3OGNlZmJ0VEtERkhiU0pmVm5ORGZmS2l3dHVIT0lTZU43OFlqOWNQZ0hTV3ZOSmFoRWNQVjhqeA?oc=5",
-      "fonte": "diariodigital.com.br",
-      "publicado": "Wed, 30 Dec 2026 20:10:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Trabuco: qual será seu papel na economia brasileira? - BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHk2Ny1GUzVIXzJsczBNN2dOVzlMMGt6MjVwMi1pWVhSSF9rNENUS2Nlc2E5ZXlHOFNmdHB0ZkY0NlVxbnJ2ZjRZZ2dBSW51Y1JTTXNEbDZIZWxvSFU4czdQcXZzZXREZno5S0FaVm9yZWxsdnVISjhvZ21zbElQYkRDcTBkT0tCZ1lN?oc=5",
-      "fonte": "BPMoney",
-      "publicado": "Thu, 31 Dec 2026 13:00:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Carta anual: O preço das expectativas - Revista Aldeia",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkpINElucVV4MEs5c1J0QVFGNEpGRkYwV0QzdnVyNVJ2eHdIR3BtdmloUTRHQ0pvS3ZRZUhGMk9fQjFfOEZGV0t2anVlLXJuSjhIQy02ajJCSlF5OTI4VHlNdmk0SjNuY2JVTE9vQWZoZzJObjl6QllSSHlyTWNUbktRNEpiRWhlOVNTaG1URm90QWRGbXJXb2wyUTBmZFM1RkZkVw?oc=5",
-      "fonte": "Revista Aldeia",
-      "publicado": "Wed, 30 Dec 2026 21:12:09 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Filho é preso após agredir mãe de 67 anos e ameaçar pais de morte com faca em SC - NSC Total",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmJacFRBSzJXY3NITWdMZXZ2RGxlcFotTnZndXoxS1gzdVVzTHYxRFBaVHRTMWttUnh6a1hoQlE3NUIybE1lekdxSzlCcWRJMGZfWk9FcW5Ta3hRYUhaaTk3TERuSzhLbkgwX1I1eV9YbGRoMnVoR2g1b1ZNNEtGNG9IMVA4VFdiODZjejktcEM0SnFzanBhMVdBUHVFUTZpLTNQMkxnRnR5c0ZjRmdnVlMzYXlRd2JRNHc?oc=5",
-      "fonte": "NSC Total",
-      "publicado": "Thu, 31 Dec 2026 13:21:27 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ata: Fed teme que inflação esteja criando raízes nos EUA e abre espaço para altas maiores dos juros - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGw5cU13V0oxRjBjcXdRU1JvZUloMGZpOUFHNDVza29UV01IbXN6TGQ2VHZ4VlRfSkkwQ2hHZHdwRGNVMGNVdldpZ0VJU2d5QUxBa1luVkZLLXcwdDVVWk1fekR1T1VVU3ByeEpQd0JDSTBlemYwd09aUEVZRkVhR0wtOG5pckxzVHdRc1pQS2o3YnBob2FQcFl1aTc5a0NIdXdVcmZ3ZjZuM3p0VGRrT1pmd3JhOGVCNDFUcDg1SGNMM3V0akIwVF9uOFJLS2c?oc=5",
-      "fonte": "Money Times",
-      "publicado": "Wed, 30 Dec 2026 19:34:00 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Maioria dos membros do Fed considera necessária a continuidade da alta de juros nos EUA em 2027 - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd09lVmgtWEZHZWd0VVJacHNTRUZCb0k2QkdnM3M5UFJ5X3JQTkhCTV9XMHlYQm5EUVFtTktibEZ4TTlzMEViZWRyZkl5cHpBbVFQQWRpam9SMlpCQjJONXcxUVkyMHBfcXBuQ2tmWkdMYWpsLXJTYm5MQVFDVzEwbG95NmdDOXRtdUNOM0lIeXYweW0takhTUjRzZkVJUEswX0twczQ1QWdIcjJvTEEzNHRWclpOQ2htRmltbWF5S1V6OW9uQWtDZGcyRUVPUjZCbkhwZW5yWGVtaDA4Z2Fmcw?oc=5",
+      "titulo": "Salário mínimo sobe para R$ 1.743",
       "fonte": "Folha de S.Paulo",
-      "publicado": "Wed, 30 Dec 2026 20:40:00 GMT"
+      "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml",
+      "publicado": "01/01/2027"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Petróleo e exportações podem sustentar PIB em 2027",
+      "fonte": "UOL",
+      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/petroleo-e-exportacao-devem-ajudar-o-pib-em-2027-mas-ha-risco-de-recessao.htm",
+      "publicado": "01/01/2027"
     },
     {
       "area": "Mundo",
-      "titulo": "Com inflação persistente, Morgan Stanley espera juros dos EUA em 5% - ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjBEUFFrNFhzNDYzbUk1NG5vN3FFWmtmaTZKNThkdzdWNk1oN3JmS1c4VkJ0YTZ5YVBUa2tWLUVZLUFpMGluZjF5NDVxT19RZmZfRHR5NklfaU8xeXM5S1FlWEJFcXFEc2RNVnlTNWx1bC0wdUowSl96aVpFRlBPMjlnUjRKZmJiMGFYX0U5bw?oc=5",
-      "fonte": "ADVFN",
-      "publicado": "Wed, 30 Dec 2026 21:19:45 GMT"
+      "titulo": "S&P 500 encerra 2026 com alta anual de 6,1%",
+      "fonte": "Associated Press",
+      "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+      "publicado": "31/12/2026"
     },
     {
-      "area": "Mundo",
-      "titulo": "Ata do Fed mostra apoio unânime ao aumento da taxa de juros em dezembro - Bloomberg Línea Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3hZZ2ZFQUlZcWxmS2VCUGhuTkFDS2RqNkpfZVFaN0lja0ZqeTVQTFo1NnpCZ0JHeGJvRmNJQjcxZ0RJRmlZcUR5NzdmR3Q1NWlvWldjTFJrV3czMWlWclg3VTRpRWVTaUxoQkdoX2dzV0ZXVWgxRk5fakFJdUlRcEcxM0VsWndodmQzSjZFMHVrcC1TZ092S0htc29NSXpadWFwN2c2ZHA0cTVxOVdncDkycWZOd9IBygFBVV95cUxQSU1QU0tpa0tGV1lHQU5rZnRHS2dsWmR3bXBXd3FVbzRZY29iVDhQWmNTYi03VUoyQXk0STlmRnpMeVVSZ3R4UUEyb092NDlHVExyWW5Hbkd0TENNMUdkTmhmQWFtNTNNeFBLYXU3cmJZSVRMR3J2ZkVUcHk4N0RwT0Z1bXFTZUQxTjZSQzI5a3VrWEFOM3k0WkpoTWhhMjI2QVY2aVZJQzJBV3dieGtOUENvNlZxcDQxbnNmUEZMeGw1UnBwUkhpUkpB?oc=5",
-      "fonte": "Bloomberg Línea Brasil",
-      "publicado": "Wed, 30 Dec 2026 19:38:27 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ata do Fed aponta que novas altas de juros podem ser necessárias - Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREVDOGxHekhvRWVZUDdvRGZPMUxPdndYenJZRGJvaHVNZlVvS2xla25LalBmMjlFOHdjSGpsY0RXOENnOEtXcF9pYndvVTR0MVNZNW1qbzZEQzNvZ3hkRXQyWWlfemZwam1PR2pFNmptLURkM3hocG5oR3FDd2ZUYXE3Y1c1U1VObHFxVmxXUk5uN0lZU2ZvbGJqNjdoV050aGRTekpoS1haNG9PTzMtc2pvUzA1ZEtucnFBZ1VQUXpjdw?oc=5",
-      "fonte": "Tribuna do Sertão",
-      "publicado": "Wed, 30 Dec 2026 20:20:00 GMT"
+      "area": "Brasil",
+      "titulo": "Mudanças tributárias do Simples Nacional adiadas parcialmente para março",
+      "fonte": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027/",
+      "publicado": "30/12/2026"
     }
   ]
 }
