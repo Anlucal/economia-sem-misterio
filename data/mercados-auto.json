@@ -1,7 +1,7 @@
 {
   "mercados": {
     "ibovespa": {
-      "valor": 168104,
+      "valor": 168104.0,
       "unidade": "pontos",
       "referencia": "30/12/2026",
       "variacao": -0.07,
@@ -9,140 +9,136 @@
       "historico": [
         {
           "data": "16/11/2026",
-          "valor": 169295
+          "valor": 169295.0
         },
         {
           "data": "17/11/2026",
-          "valor": 169817
+          "valor": 169817.0
         },
         {
           "data": "18/11/2026",
-          "valor": 167538
+          "valor": 167538.0
         },
         {
           "data": "19/11/2026",
-          "valor": 166376
+          "valor": 166376.0
         },
         {
           "data": "23/11/2026",
-          "valor": 164796
+          "valor": 164796.0
         },
         {
           "data": "24/11/2026",
-          "valor": 164090
+          "valor": 164090.0
         },
         {
           "data": "25/11/2026",
-          "valor": 166685
+          "valor": 166685.0
         },
         {
           "data": "26/11/2026",
-          "valor": 176800
+          "valor": 176800.0
         },
         {
           "data": "27/11/2026",
-          "valor": 176573
+          "valor": 176573.0
         },
         {
           "data": "30/11/2026",
-          "valor": 178348
+          "valor": 178348.0
         },
         {
           "data": "01/12/2026",
-          "valor": 174631
+          "valor": 174631.0
         },
         {
           "data": "02/12/2026",
-          "valor": 172625
+          "valor": 172625.0
         },
         {
           "data": "03/12/2026",
-          "valor": 170703
+          "valor": 170703.0
         },
         {
           "data": "04/12/2026",
-          "valor": 170285
+          "valor": 170285.0
         },
         {
           "data": "07/12/2026",
-          "valor": 168867
+          "valor": 168867.0
         },
         {
           "data": "08/12/2026",
-          "valor": 167726
+          "valor": 167726.0
         },
         {
           "data": "09/12/2026",
-          "valor": 168112
+          "valor": 168112.0
         },
         {
           "data": "10/12/2026",
-          "valor": 165566
+          "valor": 165566.0
         },
         {
           "data": "11/12/2026",
-          "valor": 165174
+          "valor": 165174.0
         },
         {
           "data": "14/12/2026",
-          "valor": 163550
+          "valor": 163550.0
         },
         {
           "data": "15/12/2026",
-          "valor": 162466
+          "valor": 162466.0
         },
         {
           "data": "16/12/2026",
-          "valor": 163610
+          "valor": 163610.0
         },
         {
           "data": "17/12/2026",
-          "valor": 165026
+          "valor": 165026.0
         },
         {
           "data": "18/12/2026",
-          "valor": 165061
+          "valor": 165061.0
         },
         {
           "data": "21/12/2026",
-          "valor": 167388
+          "valor": 167388.0
         },
         {
           "data": "22/12/2026",
-          "valor": 165945
+          "valor": 165945.0
         },
         {
           "data": "23/12/2026",
-          "valor": 166987
+          "valor": 166987.0
         },
         {
           "data": "28/12/2026",
-          "valor": 166997
+          "valor": 166997.0
         },
         {
           "data": "29/12/2026",
-          "valor": 168225
+          "valor": 168225.0
         },
         {
           "data": "30/12/2026",
-          "valor": 168104
+          "valor": 168104.0
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2026-12-31T21:43-03:00",
+      "coletado_em": "2027-01-01T15:30-03:00",
       "tipo_cotacao": "historica"
     },
     "sp500": {
-      "valor": 7265.61,
+      "valor": 7265.60986,
       "unidade": "pontos",
       "referencia": "31/12/2026",
       "variacao": -0.9,
       "decimais": 2,
       "historico": [
-        {
-          "data": "17/11/2026",
-          "valor": 7340.52979
-        },
         {
           "data": "18/11/2026",
           "valor": 7323.62988
@@ -261,24 +257,20 @@
         },
         {
           "data": "31/12/2026",
-          "valor": 7265.61
+          "valor": 7265.60986
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2027-01-01T08:15-03:00",
+      "coletado_em": "2027-01-01T15:30-03:00",
       "tipo_cotacao": "historica"
     },
     "ouro": {
-      "valor": 3588.8999,
+      "valor": 3596.69995,
       "unidade": "US$",
       "referencia": "31/12/2026",
-      "variacao": 1.56,
+      "variacao": 1.79,
       "decimais": 2,
       "historico": [
-        {
-          "data": "17/11/2026",
-          "valor": 3864.19995
-        },
         {
           "data": "18/11/2026",
           "valor": 3741.8999
@@ -394,24 +386,24 @@
         {
           "data": "30/12/2026",
           "valor": 3533.6001
+        },
+        {
+          "data": "31/12/2026",
+          "valor": 3596.69995
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2026-12-31T21:43-03:00",
+      "coletado_em": "2027-01-01T15:30-03:00",
       "instrumento": "GC=F",
-      "tipo_cotacao": "provisoria"
+      "tipo_cotacao": "historica"
     },
     "brent": {
-      "valor": 90.26,
+      "valor": 90.33,
       "unidade": "US$",
       "referencia": "31/12/2026",
-      "variacao": 3.71,
+      "variacao": 3.79,
       "decimais": 2,
       "historico": [
-        {
-          "data": "17/11/2026",
-          "valor": 93.14
-        },
         {
           "data": "18/11/2026",
           "valor": 91.95
@@ -527,18 +519,22 @@
         {
           "data": "30/12/2026",
           "valor": 87.03
+        },
+        {
+          "data": "31/12/2026",
+          "valor": 90.33
         }
       ],
       "fonte_interna": "Yahoo Finance",
-      "coletado_em": "2026-12-31T21:43-03:00",
+      "coletado_em": "2027-01-01T15:30-03:00",
       "instrumento": "BZ=F",
-      "tipo_cotacao": "provisoria"
+      "tipo_cotacao": "historica"
     },
     "bitcoin": {
-      "valor": 49355.92,
+      "valor": 49068.61,
       "unidade": "US$",
       "referencia": "01/01/2027",
-      "variacao": -1.21,
+      "variacao": -1.79,
       "decimais": 2,
       "historico": [
         {
@@ -659,11 +655,11 @@
         },
         {
           "data": "01/01/2027",
-          "valor": 49355.92
+          "valor": 49068.61
         }
       ],
       "fonte_interna": "CoinGecko",
-      "coletado_em": "2026-12-31T21:43-03:00"
+      "coletado_em": "2027-01-01T15:30-03:00"
     },
     "treasury10": {
       "valor": 5.06,
@@ -794,8 +790,8 @@
         }
       ],
       "fonte_interna": "FRED / US Treasury",
-      "coletado_em": "2026-12-31T21:43-03:00"
+      "coletado_em": "2027-01-01T15:30-03:00"
     }
   },
-  "consultado_em": "2026-12-31T21:43-03:00"
+  "consultado_em": "2027-01-01T15:30-03:00"
 }
