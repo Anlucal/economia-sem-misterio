@@ -1,44 +1,80 @@
 {
-  "titulo": "Juros, dívida e crescimento no início de 2027",
-  "resumo_executivo": "As reportagens de 02/01 destacam riscos fiscais e debate sobre reservas. O crescimento projetado para 2027 permanece baixo; projeções não são resultados.",
-  "mundo": "S&P 500 fechou 31/12 em 7.265,61 pontos. Não houve pregão de ações em 01/01.",
-  "brasil": "Segundo coluna do UOL de 02/01, a IFI projeta dívida bruta de 86,2% do PIB em 2027. A reportagem de 01/01 aponta crescimento de 0,6% no Focus e 0,7% na projeção do BC.",
-  "impacto_pessoal": "Juros elevados podem encarecer empréstimos. Compare o custo efetivo total e planeje despesas de início de ano.",
+  "titulo": "Alta global de juros dificulta queda da Selic em 2027 e volatilidade marca o início do ano",
+  "resumo_executivo": "Análise das manchetes recentes indica que o aumento das taxas de juros nos países ricos deve complicar a redução da Selic no Brasil em 2027. O Brasil saiu do topo dos maiores juros reais sem reduzir a Selic até o momento. Além disso, o Ibovespa apresenta comportamento histórico relevante para janeiro, ainda que dados específicos estejam ausentes. No cenário global, questões como a guerra no Irã e o bloqueio do estreito de Ormuz adicionam incertezas, influenciando mercados e câmbio, com dólar forte esperado.",
+  "mundo": "As taxas de juros altas nos países avançados dificultam o ajuste das taxas brasileiras. A guerra no Irã e bloqueios estratégicos no estreito de Ormuz têm impacto negativo nos mercados globais, mantendo a volatilidade. O dólar americano tende a se fortalecer frente a moedas como a do Vietnã, conforme previsões globais para 2027. No entanto, dados concretos sobre impactos econômicos globais permanecem limitados.",
+  "brasil": "No Brasil, a Selic permanece sem cortes apesar de o país ter deixado de ter as maiores taxas reais do mundo. O histórico do Ibovespa em janeiro pode indicar tendências, mas detalhes exatos não foram fornecidos. A pressão externa dos juros altos e riscos globais contribuem para o cenário de cautela econômica interna. Dados complementares sobre decisões do Banco Central ou efeitos específicos ainda faltam.",
+  "impacto_pessoal": "Para o consumidor e investidor brasileiro, indica-se atenção às decisões do Banco Central diante de juros globais elevados. A volatilidade dos mercados e o comportamento do Ibovespa em janeiro podem afetar investimentos e consumo. As incertezas globais, especialmente na energia e comércio, podem influenciar preços e economia doméstica, reforçando a importância de monitorar atualizações econômicas de fontes confiáveis.",
   "pontos_atencao": [
-    "Retomada dos pregões em 04/01",
-    "Evolução do crédito e das contas públicas",
-    "Próximos dados de inflação"
+    "Dificuldades para o corte da Selic em 2027 devido a juros elevados em países ricos",
+    "Brasil deixou topo dos maiores juros reais sem reduzir a Selic até o momento",
+    "Impactos da guerra no Irã e bloqueio do estreito de Ormuz nos mercados internacionais",
+    "Comportamento histórico do Ibovespa em janeiro e fortalecimento do dólar americano"
   ],
-  "atualizado_em": "2027-01-02T08:16-03:00",
-  "base": "Reportagens consultadas e histórico de mercado; datas de referência explícitas.",
+  "atualizado_em": "2027-01-02T14:05-03:00",
+  "base": "Somente títulos de notícias RSS; sem leitura integral ou checagem independente.",
   "fontes": [
     {
       "area": "Brasil",
-      "titulo": "Dívida e crescimento fraco desafiam economia em 2027",
-      "fonte": "UOL",
-      "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2027/01/02/divida-baixo-crescimento-e-pressao-por-gastos-desafiam-economia-de-lula-4.ghtm",
-      "publicado": "02/01/2027"
+      "titulo": "Alta de juros nos países ricos dificulta queda da Selic em 2027 - Poder360",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNoRU5CYkxBUXFjZ1VURDFCSnVSSjNyT2pOdHBqWElEWEVBVDZFQ3dSYnpMVzlidEttbGFhR3htVU9FT2Exa2FRcVpjS2hlc3JRQTRiS2E1Nk51cFh5UzNnTnhLWnB4NENlSDdJRnRscm9RQnVBY1BhTEpBOGlEa1JvYVdlS3pVUzRmT3UtckszTk9ZbkJiYktySmhpSjFxRS1wQmhQdDZYaFk?oc=5",
+      "publicado": "Sat, 02 Jan 2027 09:02:13 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Economistas propõem reavaliar reservas internacionais",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://www1.folha.uol.com.br/mercado/2027/01/economistas-propoem-rever-reservas-internacionais-e-dizem-que-cambio-virou-bet-de-luxo.shtml",
-      "publicado": "02/01/2027"
+      "titulo": "Como o Ibovespa costuma se comportar em janeiro? Confira o histórico - BPMoney",
+      "fonte": "BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1RMdVRrTUx2TzN5VmN2UWU4clM0YkRtSGJ3dmVMVGpaMFJiZFZPci1RUjlBcVB2YzF4OEVlLWd3VXplMHhLZDhLTUdnY3d4cmpmdldWNUdTX0NEVVoxQmlySHBZblVlUHhPcW9XNXNEYnhCMGxmQ1JVY0NmNVpGcGhGZFRxM3JhZGsyaTIybjNLMGtER1BQZ1cybHB2UEJzTkE?oc=5",
+      "publicado": "Fri, 01 Jan 2027 23:00:00 GMT"
     },
     {
       "area": "Brasil",
-      "titulo": "Petróleo e exportações podem apoiar PIB em 2027",
-      "fonte": "UOL",
-      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/petroleo-e-exportacao-devem-ajudar-o-pib-em-2027-mas-ha-risco-de-recessao.ghtm",
-      "publicado": "01/01/2027"
+      "titulo": "Por que o Brasil deixou o topo dos maiores juros reais do mundo sem cortar a Selic? - Terra",
+      "fonte": "Terra",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbHZCaDdSTFROdGxuNmIwTHpQdlYzMmNiLUhPeW1rRzhFVDB0Rlh5aXlsdXJZWE1lTS1wM2xDUDh5VWpLcVluN1k0WWxlbmEwV0xjVXlCaWFzc1RYY214VGtJZ0RzUThydEF6R09PSWRKUFBZaml6cTJYVFNONnlycVdmcHpFMnd4d0QxcEo0RzBrbnN5NDVTMThoSHJBZE9YYWQ3ei12UlRucnZBZnBiVVhPWFdrNDJ0QVYtYWpNcW9MTm82ZW1mMnI2S3c4d21LWk5kZ1BBeU1qNEhmMXByTXVyOHFhcGt5Q0FLNE9yYy1pLXRT?oc=5",
+      "publicado": "Sat, 02 Jan 2027 08:00:00 GMT"
+    },
+    {
+      "area": "Brasil",
+      "titulo": "Brasil deixa o topo dos juros reais sem cortar a Selic - BNT - Boca no Trombone",
+      "fonte": "BNT - Boca no Trombone",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZkYwZXNTMmZjV1ZYSE53SFVzU3oyLWpHVU1NSVpzSk1ZbDdFNXdpWlNtN2FURUdhU3lVdkVnOHprUjQwT3lTMkFfaTZwWTQtUXJ2STR5ektsS3ctbm1nSzJYeV9XdWRkZWstb0VpRUE5dVZrd29Bc0V6M1BiME9RQ25B?oc=5",
+      "publicado": "Sat, 02 Jan 2027 09:04:00 GMT"
     },
     {
       "area": "Mundo",
-      "titulo": "S&P 500 encerrou 31/12 em 7.265,61 pontos (referência histórica)",
-      "fonte": "Investing.com",
-      "url": "https://br.investing.com/indices/us-spx-500-historical-data",
-      "publicado": "31/12/2026"
+      "titulo": "Alta de juros nos países ricos dificulta queda da Selic em 2027 - Poder360",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNoRU5CYkxBUXFjZ1VURDFCSnVSSjNyT2pOdHBqWElEWEVBVDZFQ3dSYnpMVzlidEttbGFhR3htVU9FT2Exa2FRcVpjS2hlc3JRQTRiS2E1Nk51cFh5UzNnTnhLWnB4NENlSDdJRnRscm9RQnVBY1BhTEpBOGlEa1JvYVdlS3pVUzRmT3UtckszTk9ZbkJiYktySmhpSjFxRS1wQmhQdDZYaFk?oc=5",
+      "publicado": "Sat, 02 Jan 2027 09:02:13 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Como o Ibovespa costuma se comportar em janeiro? Confira o histórico - BPMoney",
+      "fonte": "BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1RMdVRrTUx2TzN5VmN2UWU4clM0YkRtSGJ3dmVMVGpaMFJiZFZPci1RUjlBcVB2YzF4OEVlLWd3VXplMHhLZDhLTUdnY3d4cmpmdldWNUdTX0NEVVoxQmlySHBZblVlUHhPcW9XNXNEYnhCMGxmQ1JVY0NmNVpGcGhGZFRxM3JhZGsyaTIybjNLMGtER1BQZ1cybHB2UEJzTkE?oc=5",
+      "publicado": "Fri, 01 Jan 2027 23:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "O mecanismo da dívida no G7 que o bloqueio do estreito de Ormuz acionou - Band",
+      "fonte": "Band",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUXVMSEg1dDhPR3dxY1Q4MUZSZ0l3WVM1SXpucVBQZlpVT2J6NUpEYXp0dDlDRlVyMTZiLWNhREVBRXVnbFNVQk9iRVc2cE9Ec0NhWkN2MUdjVVpjb3ZDRlFGemFyTHFocnBLRTdPX2FoUHdselR3MXcya3ZlYXNCQjlMTmFwRFVaczNXSlhCay1YbTV6WC1pcVc4Tlg0NXJqV1lGNFpEZw?oc=5",
+      "publicado": "Fri, 01 Jan 2027 21:00:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Guerra no Irã dificilmente deve acabar em breve. Quanto isso vai custar aos mercados globais? - BeInCrypto",
+      "fonte": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFZTSlllVlAtVkYtNlkwUEhuNVNHWjB5RlVVeFI5REhvWWdobWdDNGRONjBKbl9FbkhFMDc1N0dEbElvempqMUNJZ21hSGtmQ2pUbWswMWFMMlFQSVN4OHBUNVhpNVk2Mk1mTjhLMDhVV1ZIMDZ1aWVDQVhfeWQ1TWRhZWVSVlU?oc=5",
+      "publicado": "Sat, 02 Jan 2027 16:30:00 GMT"
+    },
+    {
+      "area": "Mundo",
+      "titulo": "Previsão das taxas de câmbio no Vietnã em 2027, com o fortalecimento do dólar americano no cenário internacional. - Vietnam.vn",
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTljcThHcmpHYzBfclVWNzVySXV3VGlTbjRtWlpibjk5clVYZU53YnhTeVlUUm5aMDBvTlZpdUVZZzROYXlNamtnel9WMWdWaVhSMXE3MWRpX2tKLWg0M3ByZUptOVE2MFdzYWtmYzNTUWdyWjdsTFJkeUJyMEVlX3NPRENXenJKV0VWcWJKYW01bjVicTlN?oc=5",
+      "publicado": "Sat, 02 Jan 2027 13:21:09 GMT"
     }
   ]
 }
