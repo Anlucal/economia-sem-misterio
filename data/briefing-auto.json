@@ -1,76 +1,34 @@
 {
-  "atualizado_em": "2027-01-01T15:30-03:00",
+  "atualizado_em": "2027-01-02T08:16-03:00",
   "tipo": "manchetes",
   "noticias": [
     {
       "area": "Brasil",
-      "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27 - Portal Terra da Luz",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5",
-      "fonte": "Portal Terra da Luz",
-      "publicado": "Fri, 01 Jan 2027 16:15:45 GMT"
+      "titulo": "Dívida e crescimento fraco desafiam economia em 2027",
+      "fonte": "UOL",
+      "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2027/01/02/divida-baixo-crescimento-e-pressao-por-gastos-desafiam-economia-de-lula-4.ghtm",
+      "publicado": "02/01/2027"
     },
     {
       "area": "Brasil",
-      "titulo": "Brasil entra em 2027 com juros altos e perspectiva de crescimento menor - Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOWNFZWVESi1TNEd5R3VNYXlkZW9ZbHBJZXdwWndSLUhOVUtWU3d1ek1iM3F6OE4wNlRrTXBRY1dRYy1qWGUtZEJxazF6bU9KWHN4TkVEYnNCbEZzdUc3b2lvd21MdUNZdHEwRzQ5R09zdlNELUtpcTdxMklLWTJTMWJBcVEydDBvcXM1SGZPX1BTYkVEMUhKenM0cTY4Zk96bHlRU1A0Z0x1WVlHOEpZVHBEaloySzh2WEYwUWtCTGVqUGtCbHNBTXcyR0ozWTQ?oc=5",
-      "fonte": "Tribuna do Sertão",
-      "publicado": "Thu, 31 Dec 2026 20:55:00 GMT"
+      "titulo": "Economistas propõem reavaliar reservas internacionais",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/mercado/2027/01/economistas-propoem-rever-reservas-internacionais-e-dizem-que-cambio-virou-bet-de-luxo.shtml",
+      "publicado": "02/01/2027"
     },
     {
       "area": "Brasil",
-      "titulo": "Aposta e especulação do financismo - Vermelho",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRUQwSk83RGZBNWdwRy1FNkRINzlINFVZVl9KWTVaQ2JhNkNfeFhPVDlLbjhOZXpyUkJVazdKZ2lhT0xYMFFDczhJUURjR2t3S2tWMHl2VmwtdU1xYkdJR0ljcFl5VC1lOW1kM2oybHdaYVZZ?oc=5",
-      "fonte": "Vermelho",
-      "publicado": "Thu, 31 Dec 2026 18:58:00 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Boletim Focus projeta alta de 0,60% do PIB em 2027, com Selic a 12,75% - Acia Araçatuba",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWE9VdDZVd0pyenVDaklxUnZpZnFRRHRxU0wtNDBoQWktdXR4WmhobnNEd2IyUzN5N21DbTlrZkNLVXZrVlptSzF3RWQ1elNPV1R5SmNqSkNnOHp3NmV5SVp4TzVKSGNZcmcxYXQ0eEpsc3V3MXdqYTdidlFUVHFlUERhTXBibHBnOUdtQ242V0phQQ?oc=5",
-      "fonte": "Acia Araçatuba",
-      "publicado": "Fri, 01 Jan 2027 10:17:48 GMT"
-    },
-    {
-      "area": "Brasil",
-      "titulo": "Inflação, crédito e poder de compra: o que esperar da economia em 2027 - Tribuna do Agreste",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUJydG5fcEh2NzNuTmpHYmZuQWQzV1ZOeVhaNWhBWHlDUUxVYUxwNk5UbmdyQkRzeklRc2xuUmpxTEFwZktJNTJJOENOdWxSbjZkYUdMQ2R6MWNDUl9ZNkVfckhJZW90b3F4cnF1blk0S0RDUWJqejI0M0l0ZmM5S2Z4NkJldTgtcnlBWlBCRHAyZFdvOGU5UFBwWVYyU05UalRHUXBha2MxRHRHVUhWc2NvdkNxQ1lHYUVDNnpQUWFOYThzS21xMDhiWEM?oc=5",
-      "fonte": "Tribuna do Agreste",
-      "publicado": "Thu, 31 Dec 2026 20:55:00 GMT"
+      "titulo": "Petróleo e exportações podem apoiar PIB em 2027",
+      "fonte": "UOL",
+      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/petroleo-e-exportacao-devem-ajudar-o-pib-em-2027-mas-ha-risco-de-recessao.ghtm",
+      "publicado": "01/01/2027"
     },
     {
       "area": "Mundo",
-      "titulo": "O que 10 anos de juros futuros contam sobre o Brasil e os desafios de 2027 - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal9yczBqbGFFLTIxYmJISTdyTF9PVnQtTnpaZ1RFOU1wcnhVUENRNnBzX0F3V3JVODA3Q2UzY0NWWUhBREVIeWc1UDd2SkdnUmRrcFJhanMtbjRfZ2VteHp0b0NwTGg2WFZwOUNQNVVYaUZBWU1vajlQSm5kWFZVcVdEWl9kbjN3c3NBZ2ctNWd0YWVuNU5pSm0yRWNMODh3ejItbTVUQjAtb2N5M2F4SzBfVG9vODVWTDBwVXltNV9XQ0FLQlVOZHdXNlFKMHRSOXRIWjAtM3pGdjRXNy1IUnV1U0tzbGtW?oc=5",
-      "fonte": "CNN Brasil",
-      "publicado": "Fri, 01 Jan 2027 06:46:32 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Riscos que podem inverter a direção dos mercados financeiros. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTzZtYUZiZS1XY2o3WWlVNHF5TjZCTW9GZzNsTDY0NmhUZk5GSzhKOUZzM2h5YXpXclQyYkh5Y0hvUUc1WkczT1I1alkyUng1MUwzdVJmVVQ0cm5rWmx6RTJVVEw1c2hWXzRrY3RYNXNiQUlROWpGWFVjakhlRVJNR2hFMGg2M2M?oc=5",
-      "fonte": "Vietnam.vn",
-      "publicado": "Fri, 01 Jan 2027 15:24:02 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Taxa de câmbio do dólar americano em 1º de janeiro de 2027: o preço do dólar americano nos bancos aumenta antes do feriado do Tet. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1pOMWVWcHVSaDdiWnpTWHB6Ym9CeGxKS1pMSjItU0J6bWRhR0NYcTFOVFNmSklGVW1IdUJjdzBINFluM1BjS1JGb3Z6UVdoNmRHUld5VmNiZ2RuZlRqN3ZuNGhVaUZBdnpUcFlYZnZBXy1JNk1jcDEtWVI2Z2pHSU95SFdJVDQzRlVuNzRmd2JCbVUtZ0J0VXNqcDREUmNtVVE?oc=5",
-      "fonte": "Vietnam.vn",
-      "publicado": "Fri, 01 Jan 2027 03:13:20 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Taxa do Treasury de 10 anos, referência global, termina 2026 no maior nível desde 1999 - Bloomberg Línea Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbzJuUU45d3RfYVVlNWZ0T0JDYzR2a05GTWhVaHM5dlFMc0JUS3lpM3IwM3pJMVNTalk4ZlFvOUJUZlRJNWROcDJ3UWlvR3NMX0wxdVFNcUI1ODdWTWZpRjdLeUVXdHl5dHVWaVlrT054R1BLdzdob25QbmJIcWUzV2FXM3pBeUhJXzBUNEI3cnJnNFFJM1ZrS2ZkWHFRRFp2N0NPa2hRdU5UZ1BpdnNOVm0xLWdhZmtHR2VjY1VxSzBPOGJ2TTFV0gHbAUFVX3lxTE5xbEFBVVVoaHFDQ2t0dnVwbnBtbms3Skhyekk4U1JwMWRCTGNPMHBnNTNXWTkwdm1xM08tWFprWTBqVUZ2TmoxME41QWpOLU05aFlheHdEV1lPME9ua3ZjeWN2VmtKS3RLMTRNTXJncVMtMTFJZnp1akFCVXZyMHhxUWc4ZWNySEdKa1pLcXNWUDZPN1JSRnN4QlFDWUlpSGo4b1FKdi1YdTRtUmxmcXB6eFV3ODllUHJlTGNwVVVqbm1WTGlVUFBJN3BmTDM0aFlnVDhWVmJ1ajlLSQ?oc=5",
-      "fonte": "Bloomberg Línea Brasil",
-      "publicado": "Thu, 31 Dec 2026 20:33:46 GMT"
-    },
-    {
-      "area": "Mundo",
-      "titulo": "Ouro cai 19,5% em 2026 depois de subir 65,2% em 2025 - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM1VsNmhYMDVlSmdLWW5FbGVNdGZDazB5LTdyVGpEZVBrQU9pZ0hOdm5lV1NtTkRCNV96LWxDZzN6d2Fucnpka1BTQlYtNGwtcDlyWUdleE1PWmVlSkV6QXdsN01iUGZuOHY1bk5XVmZXa0pVN3ZtTjZmYWR5SEZVVXpBVHpMU1A4bVRkSG1aZkZYV1B0Q08w?oc=5",
-      "fonte": "Poder360",
-      "publicado": "Thu, 31 Dec 2026 20:37:01 GMT"
+      "titulo": "S&P 500 encerrou 31/12 em 7.265,61 pontos (referência histórica)",
+      "fonte": "Investing.com",
+      "url": "https://br.investing.com/indices/us-spx-500-historical-data",
+      "publicado": "31/12/2026"
     }
   ]
 }
